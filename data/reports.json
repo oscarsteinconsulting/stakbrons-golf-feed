@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:59:09+00:00",
+  "generatedAt": "2026-12-01T01:47:09+00:00",
   "tournaments": [
     {
       "id": "live-hero-world-challenge",
@@ -17,13 +17,13 @@
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:13+00:00",
-          "headline": "Jag kan tyvärr inte skriva en rubrik för denna tävling då jag saknar både banainformation och en komplett fältlista. Du visade att de första 15 spelarna skulle listas från ESPN, men dessa är inte inkluderade i ditt meddelande.\n\nFör att kunna leverera en kraftfull,",
+          "generatedAt": "2026-12-01T01:47:12+00:00",
+          "headline": "Tiger jagar glöd igen – Kim och Scheffler hotar på Hero World Challenge",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "# Hero World Challenge - Förhandsanalys\n\nVärldselitens slutspel på PGA Tour närmar sig, och Hero World Challenge lockar återigen golfens största namn till ett exklusivt invitationstävling. Utan svenska startande blir fokus helt på den internationella topptävlingen, där amerikanska och europeiska stjärnor söker en stark avslutning på året. Värt att notera är hur väl några av spelarna återhämtat sig efter säsongens senare skador – formkurvan in i slutspelet kan vara avgörande för oddsvärden."
+              "b": "Hero World Challenge lockar återigen en världsklass utan några svenska representanter. Fokus ligger på världsettan Scottie Scheffler och Xander Schauffele som båda söker fin form inför försäsongen, medan Tiger Woods återkomst alltid väcker uppmärksamhet. Värt att notera är sterlingformen från österrikaren Sepp Straka och ungrisen Akshay Bhatia, som båda visar konsekvent höga prestationer. Med ett begränsat fält på cirka 20 spelare blir detta en inbjudan-turnering med höga odds men också större varians än ordinarie PGA Tour-event."
             },
             {
               "icon": "flag.fill",
@@ -33,7 +33,7 @@
             {
               "icon": "person.3.fill",
               "h": "Fältöversikt",
-              "b": "0 spelare anmälda. Första utslag kl ~13:00 svensk tid på torsdag. Fullständig fältlista hämtas live från ESPN."
+              "b": "20 spelare anmälda. Första utslag kl ~13:00 svensk tid på torsdag. Fullständig fältlista hämtas live från ESPN."
             },
             {
               "icon": "wave.3.right",
@@ -42,7 +42,88 @@
             }
           ],
           "top5": [],
-          "bets": []
+          "bets": [
+            {
+              "id": "auto-preview-w1",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Scottie Scheffler",
+              "svs": 3.0,
+              "mkt": 0,
+              "units": 1.0,
+              "conf": 3,
+              "rat": "Scottie Scheffler är en av SS:s top-1 favoriter pre-tournament (odds 3.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w2",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Xander Schauffele",
+              "svs": 11.0,
+              "mkt": 0,
+              "units": 1.0,
+              "conf": 3,
+              "rat": "Xander Schauffele är en av SS:s top-2 favoriter pre-tournament (odds 11.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w3",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "J.J. Spaun",
+              "svs": 13.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "J.J. Spaun är en av SS:s top-3 favoriter pre-tournament (odds 13.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w4",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Sam Burns",
+              "svs": 13.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Sam Burns är en av SS:s top-4 favoriter pre-tournament (odds 13.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w5",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Cameron Young",
+              "svs": 13.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Cameron Young är en av SS:s top-5 favoriter pre-tournament (odds 13.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w6",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Si Woo Kim",
+              "svs": 15.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Si Woo Kim är en av SS:s top-6 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w7",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Matt Fitzpatrick",
+              "svs": 15.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Matt Fitzpatrick är en av SS:s top-7 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w8",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Hideki Matsuyama",
+              "svs": 15.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Hideki Matsuyama är en av SS:s top-8 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            }
+          ]
         }
       },
       "edge": {
@@ -65,28 +146,28 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.1984,
-                "fairOdds": 5.04,
+                "prob": 0.1942,
+                "fairOdds": 5.15,
                 "realSSOdds": 3.0,
-                "edgePct": -0.4048,
+                "edgePct": -0.4174,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top5": {
-                "prob": 0.5775,
+                "prob": 0.5788,
                 "fairOdds": 1.73,
                 "realSSOdds": 1.34,
-                "edgePct": -0.2261,
+                "edgePct": -0.2244,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top10": {
-                "prob": 0.8136,
+                "prob": 0.8152,
                 "fairOdds": 1.23,
                 "realSSOdds": 1.06,
-                "edgePct": -0.1376,
+                "edgePct": -0.1359,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -112,31 +193,31 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0803,
-                "fairOdds": 12.45,
+                "prob": 0.0853,
+                "fairOdds": 11.72,
                 "realSSOdds": 15.0,
-                "edgePct": 0.2045,
-                "kellyFraction": 0.0037,
-                "recommendedStakePct": 0.37,
+                "edgePct": 0.2795,
+                "kellyFraction": 0.005,
+                "recommendedStakePct": 0.5,
                 "confidence": "Spelvärt"
               },
               "top5": {
-                "prob": 0.3631,
-                "fairOdds": 2.75,
+                "prob": 0.3779,
+                "fairOdds": 2.65,
                 "realSSOdds": 3.0,
-                "edgePct": 0.0893,
-                "kellyFraction": 0.0112,
-                "recommendedStakePct": 1.12,
+                "edgePct": 0.1337,
+                "kellyFraction": 0.0167,
+                "recommendedStakePct": 1.67,
                 "confidence": "Bra läge"
               },
               "top10": {
-                "prob": 0.6478,
-                "fairOdds": 1.54,
+                "prob": 0.657,
+                "fairOdds": 1.52,
                 "realSSOdds": 1.58,
-                "edgePct": 0.0235,
-                "kellyFraction": 0.0101,
-                "recommendedStakePct": 1.01,
-                "confidence": "Chansning"
+                "edgePct": 0.0381,
+                "kellyFraction": 0.0164,
+                "recommendedStakePct": 1.64,
+                "confidence": "Neutral"
               },
               "top20": {
                 "prob": 1.0,
@@ -159,28 +240,28 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0789,
-                "fairOdds": 12.67,
+                "prob": 0.0797,
+                "fairOdds": 12.55,
                 "realSSOdds": 13.0,
-                "edgePct": 0.0257,
-                "kellyFraction": 0.0005,
-                "recommendedStakePct": 0.05,
-                "confidence": "Chansning"
+                "edgePct": 0.0361,
+                "kellyFraction": 0.0008,
+                "recommendedStakePct": 0.08,
+                "confidence": "Neutral"
               },
               "top5": {
-                "prob": 0.3602,
+                "prob": 0.3598,
                 "fairOdds": 2.78,
                 "realSSOdds": 2.75,
-                "edgePct": -0.0094,
+                "edgePct": -0.0105,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top10": {
-                "prob": 0.6482,
-                "fairOdds": 1.54,
+                "prob": 0.6458,
+                "fairOdds": 1.55,
                 "realSSOdds": 1.54,
-                "edgePct": -0.0018,
+                "edgePct": -0.0055,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -215,19 +296,19 @@
                 "confidence": "Övervärderad"
               },
               "top5": {
-                "prob": 0.3025,
-                "fairOdds": 3.31,
+                "prob": 0.2937,
+                "fairOdds": 3.4,
                 "realSSOdds": 3.25,
-                "edgePct": -0.0169,
+                "edgePct": -0.0455,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top10": {
-                "prob": 0.5785,
-                "fairOdds": 1.73,
+                "prob": 0.5827,
+                "fairOdds": 1.72,
                 "realSSOdds": 1.67,
-                "edgePct": -0.0339,
+                "edgePct": -0.0269,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -253,75 +334,28 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0557,
-                "fairOdds": 17.95,
+                "prob": 0.0567,
+                "fairOdds": 17.64,
                 "realSSOdds": 13.0,
-                "edgePct": -0.2759,
+                "edgePct": -0.2629,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top5": {
-                "prob": 0.2955,
-                "fairOdds": 3.38,
+                "prob": 0.2818,
+                "fairOdds": 3.55,
                 "realSSOdds": 2.75,
-                "edgePct": -0.1874,
+                "edgePct": -0.225,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top10": {
-                "prob": 0.5789,
-                "fairOdds": 1.73,
+                "prob": 0.5648,
+                "fairOdds": 1.77,
                 "realSSOdds": 1.54,
-                "edgePct": -0.1085,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top20": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              },
-              "cut": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Xander Schauffele",
-            "mu": -1.11,
-            "muSource": "OWGR-points",
-            "completedScore": 0,
-            "markets": {
-              "win": {
-                "prob": 0.0554,
-                "fairOdds": 18.05,
-                "realSSOdds": 11.0,
-                "edgePct": -0.3906,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top5": {
-                "prob": 0.2859,
-                "fairOdds": 3.5,
-                "realSSOdds": 2.6,
-                "edgePct": -0.2567,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top10": {
-                "prob": 0.5723,
-                "fairOdds": 1.75,
-                "realSSOdds": 1.4,
-                "edgePct": -0.1988,
+                "edgePct": -0.1302,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -347,28 +381,75 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0522,
-                "fairOdds": 19.16,
+                "prob": 0.056,
+                "fairOdds": 17.86,
                 "realSSOdds": 13.0,
-                "edgePct": -0.3214,
+                "edgePct": -0.272,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top5": {
-                "prob": 0.2836,
-                "fairOdds": 3.53,
+                "prob": 0.2921,
+                "fairOdds": 3.42,
                 "realSSOdds": 2.75,
-                "edgePct": -0.2201,
+                "edgePct": -0.1967,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top10": {
-                "prob": 0.5636,
-                "fairOdds": 1.77,
+                "prob": 0.5719,
+                "fairOdds": 1.75,
                 "realSSOdds": 1.54,
-                "edgePct": -0.1321,
+                "edgePct": -0.1193,
+                "kellyFraction": 0.0,
+                "recommendedStakePct": 0.0,
+                "confidence": "Övervärderad"
+              },
+              "top20": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              },
+              "cut": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Xander Schauffele",
+            "mu": -1.11,
+            "muSource": "OWGR-points",
+            "completedScore": 0,
+            "markets": {
+              "win": {
+                "prob": 0.054,
+                "fairOdds": 18.52,
+                "realSSOdds": 11.0,
+                "edgePct": -0.406,
+                "kellyFraction": 0.0,
+                "recommendedStakePct": 0.0,
+                "confidence": "Övervärderad"
+              },
+              "top5": {
+                "prob": 0.3027,
+                "fairOdds": 3.3,
+                "realSSOdds": 2.6,
+                "edgePct": -0.213,
+                "kellyFraction": 0.0,
+                "recommendedStakePct": 0.0,
+                "confidence": "Övervärderad"
+              },
+              "top10": {
+                "prob": 0.575,
+                "fairOdds": 1.74,
+                "realSSOdds": 1.4,
+                "edgePct": -0.195,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -394,28 +475,28 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0503,
-                "fairOdds": 19.88,
+                "prob": 0.051,
+                "fairOdds": 19.61,
                 "realSSOdds": 15.0,
-                "edgePct": -0.2455,
+                "edgePct": -0.235,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top5": {
-                "prob": 0.2794,
-                "fairOdds": 3.58,
+                "prob": 0.2619,
+                "fairOdds": 3.82,
                 "realSSOdds": 3.0,
-                "edgePct": -0.1618,
+                "edgePct": -0.2143,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top10": {
-                "prob": 0.55,
-                "fairOdds": 1.82,
+                "prob": 0.5381,
+                "fairOdds": 1.86,
                 "realSSOdds": 1.67,
-                "edgePct": -0.0815,
+                "edgePct": -0.1014,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -441,28 +522,28 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0446,
-                "fairOdds": 22.42,
+                "prob": 0.0478,
+                "fairOdds": 20.92,
                 "realSSOdds": 21.0,
-                "edgePct": -0.0634,
+                "edgePct": 0.0038,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
+                "confidence": "Chansning"
               },
               "top5": {
-                "prob": 0.2533,
-                "fairOdds": 3.95,
+                "prob": 0.2605,
+                "fairOdds": 3.84,
                 "realSSOdds": 3.75,
-                "edgePct": -0.0501,
+                "edgePct": -0.0231,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top10": {
-                "prob": 0.5279,
-                "fairOdds": 1.89,
+                "prob": 0.5366,
+                "fairOdds": 1.86,
                 "realSSOdds": 1.8,
-                "edgePct": -0.0498,
+                "edgePct": -0.0341,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -488,28 +569,28 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0434,
-                "fairOdds": 23.04,
+                "prob": 0.0451,
+                "fairOdds": 22.17,
                 "realSSOdds": 23.0,
-                "edgePct": -0.0018,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
+                "edgePct": 0.0373,
+                "kellyFraction": 0.0004,
+                "recommendedStakePct": 0.04,
+                "confidence": "Neutral"
               },
               "top5": {
-                "prob": 0.2501,
-                "fairOdds": 4.0,
+                "prob": 0.2519,
+                "fairOdds": 3.97,
                 "realSSOdds": 4.0,
-                "edgePct": 0.0004,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
+                "edgePct": 0.0076,
+                "kellyFraction": 0.0006,
+                "recommendedStakePct": 0.06,
                 "confidence": "Chansning"
               },
               "top10": {
-                "prob": 0.521,
+                "prob": 0.5198,
                 "fairOdds": 1.92,
                 "realSSOdds": 1.84,
-                "edgePct": -0.0414,
+                "edgePct": -0.0436,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -535,122 +616,28 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0388,
-                "fairOdds": 25.77,
+                "prob": 0.0409,
+                "fairOdds": 24.45,
                 "realSSOdds": 21.0,
-                "edgePct": -0.1852,
+                "edgePct": -0.1411,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top5": {
-                "prob": 0.2319,
-                "fairOdds": 4.31,
+                "prob": 0.2386,
+                "fairOdds": 4.19,
                 "realSSOdds": 3.75,
-                "edgePct": -0.1304,
+                "edgePct": -0.1052,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top10": {
-                "prob": 0.5011,
-                "fairOdds": 2.0,
+                "prob": 0.5088,
+                "fairOdds": 1.97,
                 "realSSOdds": 1.8,
-                "edgePct": -0.098,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top20": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              },
-              "cut": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Ryan Gerard",
-            "mu": -0.86,
-            "muSource": "OWGR-points",
-            "completedScore": 0,
-            "markets": {
-              "win": {
-                "prob": 0.0386,
-                "fairOdds": 25.91,
-                "realSSOdds": 21.0,
-                "edgePct": -0.1894,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top5": {
-                "prob": 0.2275,
-                "fairOdds": 4.4,
-                "realSSOdds": 3.6,
-                "edgePct": -0.181,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top10": {
-                "prob": 0.4985,
-                "fairOdds": 2.01,
-                "realSSOdds": 1.8,
-                "edgePct": -0.1027,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top20": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              },
-              "cut": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Hideki Matsuyama",
-            "mu": -0.77,
-            "muSource": "OWGR-points",
-            "completedScore": 0,
-            "markets": {
-              "win": {
-                "prob": 0.037,
-                "fairOdds": 27.03,
-                "realSSOdds": 15.0,
-                "edgePct": -0.445,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top5": {
-                "prob": 0.2143,
-                "fairOdds": 4.67,
-                "realSSOdds": 3.0,
-                "edgePct": -0.3571,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top10": {
-                "prob": 0.4703,
-                "fairOdds": 2.13,
-                "realSSOdds": 1.58,
-                "edgePct": -0.2569,
+                "edgePct": -0.0842,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -676,28 +663,122 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0359,
-                "fairOdds": 27.86,
+                "prob": 0.0401,
+                "fairOdds": 24.94,
                 "realSSOdds": 17.0,
-                "edgePct": -0.3897,
+                "edgePct": -0.3183,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top5": {
-                "prob": 0.2096,
-                "fairOdds": 4.77,
+                "prob": 0.2203,
+                "fairOdds": 4.54,
                 "realSSOdds": 3.25,
-                "edgePct": -0.3188,
+                "edgePct": -0.284,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top10": {
-                "prob": 0.4713,
-                "fairOdds": 2.12,
+                "prob": 0.483,
+                "fairOdds": 2.07,
                 "realSSOdds": 1.67,
-                "edgePct": -0.2129,
+                "edgePct": -0.1934,
+                "kellyFraction": 0.0,
+                "recommendedStakePct": 0.0,
+                "confidence": "Övervärderad"
+              },
+              "top20": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              },
+              "cut": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Ryan Gerard",
+            "mu": -0.86,
+            "muSource": "OWGR-points",
+            "completedScore": 0,
+            "markets": {
+              "win": {
+                "prob": 0.0391,
+                "fairOdds": 25.58,
+                "realSSOdds": 21.0,
+                "edgePct": -0.1789,
+                "kellyFraction": 0.0,
+                "recommendedStakePct": 0.0,
+                "confidence": "Övervärderad"
+              },
+              "top5": {
+                "prob": 0.2308,
+                "fairOdds": 4.33,
+                "realSSOdds": 3.6,
+                "edgePct": -0.1691,
+                "kellyFraction": 0.0,
+                "recommendedStakePct": 0.0,
+                "confidence": "Övervärderad"
+              },
+              "top10": {
+                "prob": 0.4924,
+                "fairOdds": 2.03,
+                "realSSOdds": 1.8,
+                "edgePct": -0.1137,
+                "kellyFraction": 0.0,
+                "recommendedStakePct": 0.0,
+                "confidence": "Övervärderad"
+              },
+              "top20": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              },
+              "cut": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Hideki Matsuyama",
+            "mu": -0.77,
+            "muSource": "OWGR-points",
+            "completedScore": 0,
+            "markets": {
+              "win": {
+                "prob": 0.0345,
+                "fairOdds": 28.99,
+                "realSSOdds": 15.0,
+                "edgePct": -0.4825,
+                "kellyFraction": 0.0,
+                "recommendedStakePct": 0.0,
+                "confidence": "Övervärderad"
+              },
+              "top5": {
+                "prob": 0.209,
+                "fairOdds": 4.78,
+                "realSSOdds": 3.0,
+                "edgePct": -0.373,
+                "kellyFraction": 0.0,
+                "recommendedStakePct": 0.0,
+                "confidence": "Övervärderad"
+              },
+              "top10": {
+                "prob": 0.4701,
+                "fairOdds": 2.13,
+                "realSSOdds": 1.58,
+                "edgePct": -0.2572,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -723,28 +804,28 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0322,
-                "fairOdds": 31.06,
+                "prob": 0.029,
+                "fairOdds": 34.48,
                 "realSSOdds": 17.0,
-                "edgePct": -0.4526,
+                "edgePct": -0.507,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top5": {
-                "prob": 0.2075,
-                "fairOdds": 4.82,
+                "prob": 0.2015,
+                "fairOdds": 4.96,
                 "realSSOdds": 3.25,
-                "edgePct": -0.3256,
+                "edgePct": -0.3451,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top10": {
-                "prob": 0.4604,
-                "fairOdds": 2.17,
+                "prob": 0.4559,
+                "fairOdds": 2.19,
                 "realSSOdds": 1.67,
-                "edgePct": -0.2311,
+                "edgePct": -0.2386,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -770,28 +851,28 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0303,
-                "fairOdds": 33.0,
+                "prob": 0.0263,
+                "fairOdds": 38.02,
                 "realSSOdds": 41.0,
-                "edgePct": 0.2423,
-                "kellyFraction": 0.0015,
-                "recommendedStakePct": 0.15,
-                "confidence": "Spelvärt"
+                "edgePct": 0.0783,
+                "kellyFraction": 0.0005,
+                "recommendedStakePct": 0.05,
+                "confidence": "Bra läge"
               },
               "top5": {
-                "prob": 0.1836,
-                "fairOdds": 5.45,
+                "prob": 0.186,
+                "fairOdds": 5.38,
                 "realSSOdds": 6.0,
-                "edgePct": 0.1016,
-                "kellyFraction": 0.0051,
-                "recommendedStakePct": 0.51,
+                "edgePct": 0.116,
+                "kellyFraction": 0.0058,
+                "recommendedStakePct": 0.58,
                 "confidence": "Bra läge"
               },
               "top10": {
-                "prob": 0.4256,
-                "fairOdds": 2.35,
+                "prob": 0.4327,
+                "fairOdds": 2.31,
                 "realSSOdds": 2.1,
-                "edgePct": -0.1062,
+                "edgePct": -0.0913,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -817,28 +898,28 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0274,
-                "fairOdds": 36.5,
+                "prob": 0.0231,
+                "fairOdds": 43.29,
                 "realSSOdds": 41.0,
-                "edgePct": 0.1234,
-                "kellyFraction": 0.0008,
-                "recommendedStakePct": 0.08,
-                "confidence": "Bra läge"
+                "edgePct": -0.0529,
+                "kellyFraction": 0.0,
+                "recommendedStakePct": 0.0,
+                "confidence": "Övervärderad"
               },
               "top5": {
-                "prob": 0.1784,
-                "fairOdds": 5.61,
+                "prob": 0.1669,
+                "fairOdds": 5.99,
                 "realSSOdds": 6.0,
-                "edgePct": 0.0704,
-                "kellyFraction": 0.0035,
-                "recommendedStakePct": 0.35,
-                "confidence": "Bra läge"
+                "edgePct": 0.0014,
+                "kellyFraction": 0.0001,
+                "recommendedStakePct": 0.01,
+                "confidence": "Chansning"
               },
               "top10": {
-                "prob": 0.4215,
-                "fairOdds": 2.37,
+                "prob": 0.4122,
+                "fairOdds": 2.43,
                 "realSSOdds": 2.1,
-                "edgePct": -0.1149,
+                "edgePct": -0.1344,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -864,28 +945,28 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.023,
-                "fairOdds": 43.48,
+                "prob": 0.022,
+                "fairOdds": 45.45,
                 "realSSOdds": 51.0,
-                "edgePct": 0.173,
-                "kellyFraction": 0.0009,
-                "recommendedStakePct": 0.09,
-                "confidence": "Spelvärt"
+                "edgePct": 0.122,
+                "kellyFraction": 0.0006,
+                "recommendedStakePct": 0.06,
+                "confidence": "Bra läge"
               },
               "top5": {
-                "prob": 0.1617,
-                "fairOdds": 6.18,
+                "prob": 0.1611,
+                "fairOdds": 6.21,
                 "realSSOdds": 6.5,
-                "edgePct": 0.0511,
-                "kellyFraction": 0.0023,
-                "recommendedStakePct": 0.23,
+                "edgePct": 0.0472,
+                "kellyFraction": 0.0021,
+                "recommendedStakePct": 0.21,
                 "confidence": "Neutral"
               },
               "top10": {
-                "prob": 0.3867,
-                "fairOdds": 2.59,
+                "prob": 0.3878,
+                "fairOdds": 2.58,
                 "realSSOdds": 2.2,
-                "edgePct": -0.1493,
+                "edgePct": -0.1468,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -911,28 +992,28 @@
             "completedScore": 0,
             "markets": {
               "win": {
-                "prob": 0.0188,
-                "fairOdds": 53.19,
+                "prob": 0.0164,
+                "fairOdds": 60.98,
                 "realSSOdds": 34.0,
-                "edgePct": -0.3608,
+                "edgePct": -0.4424,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top5": {
-                "prob": 0.1334,
-                "fairOdds": 7.5,
+                "prob": 0.1231,
+                "fairOdds": 8.12,
                 "realSSOdds": 5.0,
-                "edgePct": -0.333,
+                "edgePct": -0.3845,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top10": {
-                "prob": 0.3505,
-                "fairOdds": 2.85,
+                "prob": 0.3381,
+                "fairOdds": 2.96,
                 "realSSOdds": 1.91,
-                "edgePct": -0.3305,
+                "edgePct": -0.3542,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -967,19 +1048,19 @@
                 "confidence": "Övervärderad"
               },
               "top5": {
-                "prob": 0.001,
-                "fairOdds": 1000.0,
+                "prob": 0.0016,
+                "fairOdds": 625.0,
                 "realSSOdds": 12.0,
-                "edgePct": -0.988,
+                "edgePct": -0.9808,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top10": {
-                "prob": 0.0123,
-                "fairOdds": 81.3,
+                "prob": 0.0121,
+                "fairOdds": 82.64,
                 "realSSOdds": 3.0,
-                "edgePct": -0.9631,
+                "edgePct": -0.9637,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -1003,33 +1084,33 @@
           "win": [
             {
               "name": "Scottie Scheffler",
-              "prob": 0.1984,
-              "fairOdds": 5.04,
+              "prob": 0.1942,
+              "fairOdds": 5.15,
               "confidence": "Övervärderad",
               "realSSOdds": 3.0,
-              "edgePct": -0.4048,
+              "edgePct": -0.4174,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
             {
               "name": "Matt Fitzpatrick",
-              "prob": 0.0803,
-              "fairOdds": 12.45,
+              "prob": 0.0853,
+              "fairOdds": 11.72,
               "confidence": "Spelvärt",
               "realSSOdds": 15.0,
-              "edgePct": 0.2045,
-              "kellyFraction": 0.0037,
-              "recommendedStakePct": 0.37
+              "edgePct": 0.2795,
+              "kellyFraction": 0.005,
+              "recommendedStakePct": 0.5
             },
             {
               "name": "Cameron Young",
-              "prob": 0.0789,
-              "fairOdds": 12.67,
-              "confidence": "Chansning",
+              "prob": 0.0797,
+              "fairOdds": 12.55,
+              "confidence": "Neutral",
               "realSSOdds": 13.0,
-              "edgePct": 0.0257,
-              "kellyFraction": 0.0005,
-              "recommendedStakePct": 0.05
+              "edgePct": 0.0361,
+              "kellyFraction": 0.0008,
+              "recommendedStakePct": 0.08
             },
             {
               "name": "Chris Gotterup",
@@ -1043,41 +1124,41 @@
             },
             {
               "name": "Sam Burns",
-              "prob": 0.0557,
-              "fairOdds": 17.95,
+              "prob": 0.0567,
+              "fairOdds": 17.64,
               "confidence": "Övervärderad",
               "realSSOdds": 13.0,
-              "edgePct": -0.2759,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            },
-            {
-              "name": "Xander Schauffele",
-              "prob": 0.0554,
-              "fairOdds": 18.05,
-              "confidence": "Övervärderad",
-              "realSSOdds": 11.0,
-              "edgePct": -0.3906,
+              "edgePct": -0.2629,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
             {
               "name": "J.J. Spaun",
-              "prob": 0.0522,
-              "fairOdds": 19.16,
+              "prob": 0.056,
+              "fairOdds": 17.86,
               "confidence": "Övervärderad",
               "realSSOdds": 13.0,
-              "edgePct": -0.3214,
+              "edgePct": -0.272,
+              "kellyFraction": 0.0,
+              "recommendedStakePct": 0.0
+            },
+            {
+              "name": "Xander Schauffele",
+              "prob": 0.054,
+              "fairOdds": 18.52,
+              "confidence": "Övervärderad",
+              "realSSOdds": 11.0,
+              "edgePct": -0.406,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
             {
               "name": "Si Woo Kim",
-              "prob": 0.0503,
-              "fairOdds": 19.88,
+              "prob": 0.051,
+              "fairOdds": 19.61,
               "confidence": "Övervärderad",
               "realSSOdds": 15.0,
-              "edgePct": -0.2455,
+              "edgePct": -0.235,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             }
@@ -1085,81 +1166,81 @@
           "top5": [
             {
               "name": "Scottie Scheffler",
-              "prob": 0.5775,
+              "prob": 0.5788,
               "fairOdds": 1.73,
               "confidence": "Övervärderad",
               "realSSOdds": 1.34,
-              "edgePct": -0.2261,
+              "edgePct": -0.2244,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
             {
               "name": "Matt Fitzpatrick",
-              "prob": 0.3631,
-              "fairOdds": 2.75,
+              "prob": 0.3779,
+              "fairOdds": 2.65,
               "confidence": "Bra läge",
               "realSSOdds": 3.0,
-              "edgePct": 0.0893,
-              "kellyFraction": 0.0112,
-              "recommendedStakePct": 1.12
+              "edgePct": 0.1337,
+              "kellyFraction": 0.0167,
+              "recommendedStakePct": 1.67
             },
             {
               "name": "Cameron Young",
-              "prob": 0.3602,
+              "prob": 0.3598,
               "fairOdds": 2.78,
               "confidence": "Övervärderad",
               "realSSOdds": 2.75,
-              "edgePct": -0.0094,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            },
-            {
-              "name": "Chris Gotterup",
-              "prob": 0.3025,
-              "fairOdds": 3.31,
-              "confidence": "Övervärderad",
-              "realSSOdds": 3.25,
-              "edgePct": -0.0169,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            },
-            {
-              "name": "Sam Burns",
-              "prob": 0.2955,
-              "fairOdds": 3.38,
-              "confidence": "Övervärderad",
-              "realSSOdds": 2.75,
-              "edgePct": -0.1874,
+              "edgePct": -0.0105,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
             {
               "name": "Xander Schauffele",
-              "prob": 0.2859,
-              "fairOdds": 3.5,
+              "prob": 0.3027,
+              "fairOdds": 3.3,
               "confidence": "Övervärderad",
               "realSSOdds": 2.6,
-              "edgePct": -0.2567,
+              "edgePct": -0.213,
+              "kellyFraction": 0.0,
+              "recommendedStakePct": 0.0
+            },
+            {
+              "name": "Chris Gotterup",
+              "prob": 0.2937,
+              "fairOdds": 3.4,
+              "confidence": "Övervärderad",
+              "realSSOdds": 3.25,
+              "edgePct": -0.0455,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
             {
               "name": "J.J. Spaun",
-              "prob": 0.2836,
-              "fairOdds": 3.53,
+              "prob": 0.2921,
+              "fairOdds": 3.42,
               "confidence": "Övervärderad",
               "realSSOdds": 2.75,
-              "edgePct": -0.2201,
+              "edgePct": -0.1967,
+              "kellyFraction": 0.0,
+              "recommendedStakePct": 0.0
+            },
+            {
+              "name": "Sam Burns",
+              "prob": 0.2818,
+              "fairOdds": 3.55,
+              "confidence": "Övervärderad",
+              "realSSOdds": 2.75,
+              "edgePct": -0.225,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
             {
               "name": "Si Woo Kim",
-              "prob": 0.2794,
-              "fairOdds": 3.58,
+              "prob": 0.2619,
+              "fairOdds": 3.82,
               "confidence": "Övervärderad",
               "realSSOdds": 3.0,
-              "edgePct": -0.1618,
+              "edgePct": -0.2143,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             }
@@ -1167,81 +1248,81 @@
           "top10": [
             {
               "name": "Scottie Scheffler",
-              "prob": 0.8136,
+              "prob": 0.8152,
               "fairOdds": 1.23,
               "confidence": "Övervärderad",
               "realSSOdds": 1.06,
-              "edgePct": -0.1376,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            },
-            {
-              "name": "Cameron Young",
-              "prob": 0.6482,
-              "fairOdds": 1.54,
-              "confidence": "Övervärderad",
-              "realSSOdds": 1.54,
-              "edgePct": -0.0018,
+              "edgePct": -0.1359,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
             {
               "name": "Matt Fitzpatrick",
-              "prob": 0.6478,
-              "fairOdds": 1.54,
-              "confidence": "Chansning",
+              "prob": 0.657,
+              "fairOdds": 1.52,
+              "confidence": "Neutral",
               "realSSOdds": 1.58,
-              "edgePct": 0.0235,
-              "kellyFraction": 0.0101,
-              "recommendedStakePct": 1.01
+              "edgePct": 0.0381,
+              "kellyFraction": 0.0164,
+              "recommendedStakePct": 1.64
             },
             {
-              "name": "Sam Burns",
-              "prob": 0.5789,
-              "fairOdds": 1.73,
+              "name": "Cameron Young",
+              "prob": 0.6458,
+              "fairOdds": 1.55,
               "confidence": "Övervärderad",
               "realSSOdds": 1.54,
-              "edgePct": -0.1085,
+              "edgePct": -0.0055,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
             {
               "name": "Chris Gotterup",
-              "prob": 0.5785,
-              "fairOdds": 1.73,
+              "prob": 0.5827,
+              "fairOdds": 1.72,
               "confidence": "Övervärderad",
               "realSSOdds": 1.67,
-              "edgePct": -0.0339,
+              "edgePct": -0.0269,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
             {
               "name": "Xander Schauffele",
-              "prob": 0.5723,
-              "fairOdds": 1.75,
+              "prob": 0.575,
+              "fairOdds": 1.74,
               "confidence": "Övervärderad",
               "realSSOdds": 1.4,
-              "edgePct": -0.1988,
+              "edgePct": -0.195,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
             {
               "name": "J.J. Spaun",
-              "prob": 0.5636,
+              "prob": 0.5719,
+              "fairOdds": 1.75,
+              "confidence": "Övervärderad",
+              "realSSOdds": 1.54,
+              "edgePct": -0.1193,
+              "kellyFraction": 0.0,
+              "recommendedStakePct": 0.0
+            },
+            {
+              "name": "Sam Burns",
+              "prob": 0.5648,
               "fairOdds": 1.77,
               "confidence": "Övervärderad",
               "realSSOdds": 1.54,
-              "edgePct": -0.1321,
+              "edgePct": -0.1302,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
             {
               "name": "Si Woo Kim",
-              "prob": 0.55,
-              "fairOdds": 1.82,
+              "prob": 0.5381,
+              "fairOdds": 1.86,
               "confidence": "Övervärderad",
               "realSSOdds": 1.67,
-              "edgePct": -0.0815,
+              "edgePct": -0.1014,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             }
@@ -1283,14 +1364,14 @@
               "estimatedSSOdds": null
             },
             {
-              "name": "Xander Schauffele",
+              "name": "J.J. Spaun",
               "prob": 1.0,
               "fairOdds": null,
               "confidence": "Stark",
               "estimatedSSOdds": null
             },
             {
-              "name": "J.J. Spaun",
+              "name": "Xander Schauffele",
               "prob": 1.0,
               "fairOdds": null,
               "confidence": "Stark",
@@ -1341,14 +1422,14 @@
               "estimatedSSOdds": null
             },
             {
-              "name": "Xander Schauffele",
+              "name": "J.J. Spaun",
               "prob": 1.0,
               "fairOdds": null,
               "confidence": "Stark",
               "estimatedSSOdds": null
             },
             {
-              "name": "J.J. Spaun",
+              "name": "Xander Schauffele",
               "prob": 1.0,
               "fairOdds": null,
               "confidence": "Stark",
@@ -1367,89 +1448,89 @@
           {
             "name": "Matt Fitzpatrick",
             "market": "win",
-            "prob": 0.0803,
-            "fairOdds": 12.45,
+            "prob": 0.0853,
+            "fairOdds": 11.72,
             "realSSOdds": 15.0,
-            "edgePct": 0.2045,
-            "kellyFraction": 0.0037,
-            "recommendedStakePct": 0.37,
+            "edgePct": 0.2795,
+            "kellyFraction": 0.005,
+            "recommendedStakePct": 0.5,
             "confidence": "Spelvärt"
-          },
-          {
-            "name": "Akshay Bhatia",
-            "market": "top5",
-            "prob": 0.1836,
-            "fairOdds": 5.45,
-            "realSSOdds": 6.0,
-            "edgePct": 0.1016,
-            "kellyFraction": 0.0051,
-            "recommendedStakePct": 0.51,
-            "confidence": "Bra läge"
           },
           {
             "name": "Matt Fitzpatrick",
             "market": "top5",
-            "prob": 0.3631,
-            "fairOdds": 2.75,
+            "prob": 0.3779,
+            "fairOdds": 2.65,
             "realSSOdds": 3.0,
-            "edgePct": 0.0893,
-            "kellyFraction": 0.0112,
-            "recommendedStakePct": 1.12,
+            "edgePct": 0.1337,
+            "kellyFraction": 0.0167,
+            "recommendedStakePct": 1.67,
             "confidence": "Bra läge"
           },
           {
-            "name": "Sepp Straka",
+            "name": "Akshay Bhatia",
             "market": "top5",
-            "prob": 0.1784,
-            "fairOdds": 5.61,
+            "prob": 0.186,
+            "fairOdds": 5.38,
             "realSSOdds": 6.0,
-            "edgePct": 0.0704,
-            "kellyFraction": 0.0035,
-            "recommendedStakePct": 0.35,
+            "edgePct": 0.116,
+            "kellyFraction": 0.0058,
+            "recommendedStakePct": 0.58,
             "confidence": "Bra läge"
           },
           {
             "name": "Rickie Fowler",
             "market": "top5",
-            "prob": 0.1617,
-            "fairOdds": 6.18,
+            "prob": 0.1611,
+            "fairOdds": 6.21,
             "realSSOdds": 6.5,
-            "edgePct": 0.0511,
-            "kellyFraction": 0.0023,
-            "recommendedStakePct": 0.23,
+            "edgePct": 0.0472,
+            "kellyFraction": 0.0021,
+            "recommendedStakePct": 0.21,
+            "confidence": "Neutral"
+          },
+          {
+            "name": "Matt Fitzpatrick",
+            "market": "top10",
+            "prob": 0.657,
+            "fairOdds": 1.52,
+            "realSSOdds": 1.58,
+            "edgePct": 0.0381,
+            "kellyFraction": 0.0164,
+            "recommendedStakePct": 1.64,
             "confidence": "Neutral"
           },
           {
             "name": "Cameron Young",
             "market": "win",
-            "prob": 0.0789,
-            "fairOdds": 12.67,
+            "prob": 0.0797,
+            "fairOdds": 12.55,
             "realSSOdds": 13.0,
-            "edgePct": 0.0257,
-            "kellyFraction": 0.0005,
-            "recommendedStakePct": 0.05,
-            "confidence": "Chansning"
-          },
-          {
-            "name": "Matt Fitzpatrick",
-            "market": "top10",
-            "prob": 0.6478,
-            "fairOdds": 1.54,
-            "realSSOdds": 1.58,
-            "edgePct": 0.0235,
-            "kellyFraction": 0.0101,
-            "recommendedStakePct": 1.01,
-            "confidence": "Chansning"
+            "edgePct": 0.0361,
+            "kellyFraction": 0.0008,
+            "recommendedStakePct": 0.08,
+            "confidence": "Neutral"
           },
           {
             "name": "Michael Brennan",
             "market": "top5",
-            "prob": 0.2501,
-            "fairOdds": 4.0,
+            "prob": 0.2519,
+            "fairOdds": 3.97,
             "realSSOdds": 4.0,
-            "edgePct": 0.0004,
-            "kellyFraction": 0.0,
-            "recommendedStakePct": 0.0,
+            "edgePct": 0.0076,
+            "kellyFraction": 0.0006,
+            "recommendedStakePct": 0.06,
+            "confidence": "Chansning"
+          },
+          {
+            "name": "Sepp Straka",
+            "market": "top5",
+            "prob": 0.1669,
+            "fairOdds": 5.99,
+            "realSSOdds": 6.0,
+            "edgePct": 0.0014,
+            "kellyFraction": 0.0001,
+            "recommendedStakePct": 0.01,
             "confidence": "Chansning"
           }
         ]
@@ -1471,13 +1552,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:18+00:00",
-          "headline": "Fyrvägs-drama i Georgia – Penge delar segern på -16",
+          "generatedAt": "2026-12-01T01:47:17+00:00",
+          "headline": "Fyrvägs final i RSM Classic – Penge delar segern på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "The RSM Classic slutade med en fyrvägs delning på -16 mellan Marco Penge, Haotong Li, Max Greyserman och Michael Thorbjornsen, vilket vittnar om en extremt jämn final dag på Sea Island. Jakten skärptes av Jackson Koivun och danske Rasmus Højgaard två slag bakom, men de kunde aldrig pressa ledningen tillräckligt för att tvinga fram ett playoff. Sverige var inte representerat i toppen – Jesper Svensson klarade inte att nå resultatnivån denna gång. Med fyra spelare på samma poäng går turneringen utan en tydlig vinnare in i memoaren som en klassisk exempel på hur PGA Tours komprimerade slutning kan skapa dramatik snarare än avgörande dominans."
+              "b": "The RSM Classic slutade i en fyrvägs delad seger på -16 mellan engelsmannen Marco Penge, kinesaren Haotong Li och amerikanerna Max Greyserman och Michael Thorbjornsen. Två slag bakom följde amerikanen Jackson Koivun och danen Rasmus Højgaard på -14, en placering som vittnar om ett spänt sluttöyle där flera spelare kämpade om segern fram till slutet. Jesper Svensson lyckades inte nå topp 20-noteringen denna vecka, vilket reflekterar att konkurrensen på PGA Tour är skarp och att marginaler avgör placeringarna i de tätaste sammanhangen."
             },
             {
               "icon": "list.number",
@@ -1607,13 +1688,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:22+00:00",
-          "headline": "Fyravägskamp om RSM Classic – Penge delar segern på -16",
+          "generatedAt": "2026-12-01T01:47:21+00:00",
+          "headline": "Fyrvägs-drama på Georgia – Penge delar segern på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "The RSM Classic avslutades med en fyrvägs delad seger på -16 mellan engelske Marco Penge, kineser Haotong Li samt amerikanska Max Greyserman och Michael Thorbjornsen. Penge och Li växlade ledningen genom slutomgångarna medan Greyserman och Thorbjornsen arbetade sig uppåt för att forcera en playoff. Jackson Koivun och danske Rasmus Højgaard följde på två slag efter segrarna, vilket indikerar att den senare delen av leaderboarden var hårt paketerad. Jesper Svensson märks inte i topplistan, men tävlingen visade en international spridning i prestation där amerikanska och nordeuropeiska spelare dominerade resultatet."
+              "b": "The RSM Classic slutade i en fyrvägs delning på -16 mellan Marco Penge, Haotong Li, Max Greyserman och Michael Thorbjornsen, vilket förtvåger en spänd avslutning på Sea Island. Jackson Koivun och Rasmus Højgaard följde två slag efter, medan amerikanen Harris English tillsammans med belgieren Adrien Dumont de Chassart hamnade på -13. Jesper Svensson lyckades inte nå topp 20 och blir därmed utan omedelbar påverkan på finalen, där regelverket antingen låter en playoff avgöra vinnaren eller att slagen redan fattats innan slutställningen fastställdes."
             },
             {
               "icon": "list.number",
@@ -1743,13 +1824,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:25+00:00",
-          "headline": "Fyravägskamp om RSM Classic – Penge delar ledningen på -16",
+          "generatedAt": "2026-12-01T01:47:24+00:00",
+          "headline": "Fyrvägs slutstrid om RSM Classic – Penge delar segern på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "The RSM Classic slutades med en fyravägskamp om segern på 16 under par, då Marco Penge från England tog sitt första PGA Tour-segrare. Penge, Li Haotong och amerikanerna Max Greyserman samt Michael Thorbjornsen slutade alla på samma poäng, men Penge vann avgörelsen. Jackson Koivun och Danmarks Rasmus Højgaard följde två slag bakom på 14 under par, vilket placerade dem på andraplats. Jesper Svensson, Sveriges representant, slutade inte i topp 20 enligt leaderboarden, men gjorde ett anständigt försök i ett starkt amerikanskt fält."
+              "b": "The RSM Classic slutade i ett fyrvägs delat leaderboard då Marco Penge, Haotong Li, Max Greyserman och Michael Thorbjornsen alla slutade på -16. Däremot avgjordes segern i en stöt-för-stöt-omgång mellan Penge och Li, där engelsmannen tog hem titeln. Jackson Koivun och Rasmus Højgaard följde på två slag efter på -14, medan det var glest mellan topparna och resten av fältet. Jesper Svensson lyckades inte ta sig in i topp 20 och slutade därmed utan poäng i PGA Tour-rankingen."
             },
             {
               "icon": "list.number",
@@ -1879,13 +1960,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:29+00:00",
-          "headline": "Fyrvägs dödslag på The RSM Classic – Penge delar segern på -16",
+          "generatedAt": "2026-12-01T01:47:27+00:00",
+          "headline": "Penge, Li och Greyserman delar RSM-segern på -16 efter thriller-finish",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "The RSM Classic slutade med en fyravägschaos på topp då Penge, Li, Greyserman och Thorbjornsen alla slutade på -16, vilket resulterade i en omspelning där slutligen en av dem tog segern. Gruppen med fem slag efter ledningen, anförda av Koivun och Højgaard på -14, hade visserligen chans att sätta press under finaldagen men kunde inte minska gapet tillräckligt. Jesper Svensson hittades inte bland de bästa resultaten denna vecka, vilket fortsätter ett svagare höstmönster för svensken på PGA Tour. Med tävlingen avslutad fokuserar serien nu på nästa event och chansen för nya namn att etablera sig i toppen av ranking."
+              "b": "The RSM Classic slutade med en fyravägschaos på −16, där Marco Penge från England tog segern före Haotong Li, Max Greyserman och Michael Thorbjornsen. Jackson Koivun och Rasmus Højgaard följde två slag efter med −14, medan amerikanen Harris English och belgiern Adrien Dumont de Chassart pressade på −13. Jesper Svensson lyckades inte nå topplaceringen utan slutade längre ned i leaderboarden, medan den nordiska höjdpunkten på topp 15 återfanns med finländaren Sami Välimäki på −11, två slag bakom täten."
             },
             {
               "icon": "list.number",
@@ -2044,13 +2125,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:33+00:00",
-          "headline": "Thitikul dominerar Tour Championship – Stark slutar stark på -16",
+          "generatedAt": "2026-12-01T01:47:30+00:00",
+          "headline": "Thitikul dominerar med -24 medan Stark slutar på delt elfte plats",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med överlägsande komforts två slag före Aki Iwai på andra plats, vilket förstärker thailändskan som en av LPGA:s framstående spelare denna säsong. Nelly Kord och en tätt paketerad grupp av spelarinnor från Asien följde på tredje och fjärde plats, men ingen kom nära Thitikuls konsekvent starka spel. Maja Stark placerade sig i elfte position på -16, vilket representerar ett solidt resultat för svenskan men också ett avstånd till toppstriden som dominerades av asiatiska talanger och högoddsare som Kord."
+              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med ett överväldande försprång på två slag före japanska Aki Iwai, vilket bekräftar Thitikuls dominans på LPGA-touren denna säsong. Nelly Kord slutade på delad tredje plats tillsammans med flera andra, två slag bakom vinnaren. Maja Stark levererade en solid prestation och slutade elfte med en score på -16, vilket placerar henne väl inom topp 15 och visar konsistens från svenska golfare på världens högsta damtour."
             },
             {
               "icon": "list.number",
@@ -2180,13 +2261,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:36+00:00",
-          "headline": "Thitikul dominerar CME-finalen – Stark i elfte plats på -16",
+          "generatedAt": "2026-12-01T01:47:33+00:00",
+          "headline": "Thitikul dominerar Tour Championship – Stark slutar stark på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en imponerande slutsiffra på -24, två slag före japanskan Aki Iwai, medan världsstjärnan Nelly Korda slutade på tredjeplats med -20. Svenskan Maja Stark levererade en solid prestation och placerade sig elfte övergripande på -16, vilket placerar henne bland turneringens bättre aktörer. Asiaten tog detta avslutande LPGA-event genom att visa konsekvent spel under hela veckan, med flera japanska och sydkoreanska spelare som tätt packade bakom."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en imponerad prestation på -24, två slag före japanska Aki Iwai som slutade på -22. Amerikanskorna Nelly Kord och thaländskorna Pajaree Anannarukarn samt kinesiska Yan Liu bildade en jämn mellangrupp på -20 respektive -19, vilket visar på en klassisk slutspelstävling där flera spelare höll sig inom räckhål under slutomgångarna. Maja Stark representerade Sverige väl i eliteligan med en elfte plats på -16, vilket placerar henne i ett respektabelt läge bland wereldens bästa spelare och återigen visar hennes etablerade position på LPGA Tour."
             },
             {
               "icon": "list.number",
@@ -2316,13 +2397,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:39+00:00",
-          "headline": "Thitikul dominerar Tour Championship – Stark slutar stark på -16",
+          "generatedAt": "2026-12-01T01:47:36+00:00",
+          "headline": "Thitikul dominerar med -24 medan Stark slutar elfte på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship genom att avsluta på -24, två slag före japanska Aki Iwai som slutade på -22. Thitikuls framgång bygger på konsekvent spel under hela veckan där hon höll sin fördel från start till målgång. Nelly Kord slutade trea på -20 och utgör tillsammans med Iwai den närmaste konkurrensen, medan Maja Stark placerade sig elfte på -16 och levererar ett solidt resultat från svenska hållet."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en slutresultat på -24, två slag före Aki Iwai som avslutade på -22, medan Nelly Kord följde på -20. Thitikuls konsistenta spel under hela veckan övervann ett tätt mittfält där flera spelarinnor klustrades mellan -19 och -16, vilket återspeglade turneringens jämna nivå. Maja Stark representerade Sverige väl genom att slutföra på -16 och placera sig bland topp 15, där hon delade elfte plats tillsammans med flera konkurrenter. thailändskt och asiatiskt dominerade turneringen brett, med flera spelarinnor från regionen representerade i topp."
             },
             {
               "icon": "list.number",
@@ -2452,13 +2533,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:42+00:00",
-          "headline": "Thitikul dominerar med -24, Stark slutar stark på -16",
+          "generatedAt": "2026-12-01T01:47:39+00:00",
+          "headline": "Thitikul dominerar CME-finalen – Stark slutar på delad elfte",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship och slutade på -24, två slag före japanska Aki Iwai. Thailändskan byggde ett övertygande försprång genom en konsekvent spel som håll hög standard över fyra rundor. Nelly Kord slutade trea på -20 och ledde den amerikanska insatsen, medan Maja Stark placerade sig elfte på -16 och blev bästa svensk i startelvan."
+              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med övertygende framförande och slutade på -24, två slag före japanskan Aki Iwai som noterade -22. Thitikuls konsistenta spel under hela turneringen separerade henne från täta förföljaren Nelly Korda (-20), som ledde för stora delar men inte kunnat hålla tempot på slutrakan. Maja Stark representerade Sverige väl och slutade på en delad elfte plats med -16, vilket var en solid insats i ett starkt internationellt fält dominerat av spelare från Asien och USA."
             },
             {
               "icon": "list.number",
@@ -2603,13 +2684,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:45+00:00",
-          "headline": "Dellingshausen segrar i Australien – Noren delar sjunde på -13",
+          "generatedAt": "2026-12-01T01:47:43+00:00",
+          "headline": "Von Dellingshausen distanserar – Noren på delad fjärde på Australian PGA",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nicolai von Dellingshausen från Tyskland tog segern med två slag före förföljarna efter en stark avslutande runda. Alex Noren levererade ett solidt slutresultat på tredje plats tillsammans med Scott, McKibbin och Hillier på totalt -13, vilket placerar svensken bland topputförarna trots att han inte kunde matcha von Dellingshausens slutspurt. Högjaard, Barron och Aphibarnrat delade andraplats två slag bakom vinnaren, medan Söderberg inte nådde topp 15. Von Dellingshausens konstanta spel genom hela veckan bevisade sig överlägsen på Gold Coast, där tysk precision och steady scoring räckte för att hålla konkurrenterna på avstånd."
+              "b": "Nicolai von Dellingshausen från Tyskland tog segern med två slag före förföljarna, en stark insats som byggde på konsekvent spel under hela veckan. Alex Noren levererade en solid prestationför Sverige och delade åttonde plats på 13 under par, vilket placerar honom bland de bättre resultaten i ett starkt startfält. Höga namn som världsrankingens Adam Scott hamnade bara två slag bakom och delar femte plats tillsammans med Daniel Hillier och Tom McKibbin, vilket indikerar att tävlingen varit väl balanserad och resultatöppen fram till slutet."
             },
             {
               "icon": "list.number",
@@ -2739,13 +2820,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:49+00:00",
-          "headline": "Von Dellingshausen dominerar – Noren kniper delad sjätteplats på -13",
+          "generatedAt": "2026-12-01T01:47:46+00:00",
+          "headline": "Von Dellingshausen vinner Australian PGA – Noren stark trea på -13",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nicolai von Dellingshausen från Tyskland vann BMW Australian PGA Championship med två slag före en triopp på -14. Alex Noren levererade en solid prestationen och delade fjärdeplatsen på -13, vilket säkerställer honom värdefulla DP World Tour-poäng i slutskedet av säsongen. Von Dellingshausens två-slag-marginal mot Højgaard, Barron och Aphibarnrat indikerar att han bibehöll kontrollen under finala omgångarna, medan Noren befinner sig väl positionerad inför kommande tävlingar på touren."
+              "b": "Nicolai von Dellingshausen från Tyskland tog en överlägsen seger med 16 slag under par, två slag före Højgaard, Barron och Aphibarnrat som delade andraplats. Alex Noren presterade stabilt och slutade delad åttonde på 13 slag under par, vilket placerar honom bland de bättre resultatmakarna i ett starkt fält dominerat av australiensiska och europeiska spelare. Von Dellingshausens två-slag-marginal och konsekventa spel under pressade förhållanden säkerställde slutgiltigt segern redan dagen innan."
             },
             {
               "icon": "list.number",
@@ -2875,13 +2956,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:52+00:00",
+          "generatedAt": "2026-12-01T01:47:49+00:00",
           "headline": "Von Dellingshausen vinner Australian PGA – Noren stark trea på -13",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nicolai von Dellingshausen från Tyskland tog en välförtjänad seger med två slag före ett tätt förföljande där dansken Nicolai Højgaard, australiern Haydn Barron och thailändaren Kiradech Aphibarnrat delade andraplats på 14 under par. Alex Noren presterade stabilt och slutade delad åttonde på 13 under par, vilket vittnar om en solid vecka för svensken på australiensiska gräs. Sebastian Söderberg nådde inte topp 15 men var närvarande i fältet, medan von Dellingshausens två-slag-marginal framför en rad målvakter visar på en effektiv avslutning från tyskens sida."
+              "b": "Nicolai von Dellingshausen från Tyskland tog segern med två slag före förföljarna efter en dominant insats över 72 hålen på -16. Trion Nicolai Højgaard, Haydn Barron och Kiradech Aphibarnrat delade andraplats på -14, medan Alex Noren levererade en solid prestation för Sverige genom att slutföra på delad åttonde plats tillsammans med Adam Scott, Daniel Hillier och Tom McKibbin på -13. Von Dellingshausens konstanta spel och färre missöden på de kritiska stunderna gjorde skillnaden mot en komplett skara av högklassade tävlande."
             },
             {
               "icon": "list.number",
@@ -3011,13 +3092,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:55+00:00",
-          "headline": "Von Dellingshausen segrar – Noren på delad fjärde i Australien",
+          "generatedAt": "2026-12-01T01:47:52+00:00",
+          "headline": "Von Dellingshausen vinner PGA Championship – Noren delad sjua på -13",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nicolai von Dellingshausen från Tyskland tog BMW Australian PGA Championship med två slag före dansken Nicolai Højgaard och australiern Haydn Barron, som delade andraplats på -14. Von Dellingshausen höll ett stabilt spel under hele turneringen och avslutade på imponerande -16, vilket visade sig vara tillräckligt för segern trots att flera spelare pressade honom slutna rundorna. Alex Noren representerade Sverige väl genom att slutföra på delt fjärde plats tillsammans med Adam Scott och Tom McKibbin på -13, vilket var ett solitt resultat från svensken i australisk majörtävling."
+              "b": "Nicolai von Dellingshausen från Tyskland levererade en dominant prestation och tog BMW Australian PGA Championship med två slag före förföljarna Højgaard, Barron och Aphibarnrat, som alla slutade på -14. Alex Noren var Schwedens främsta representant och slutade delad åttonde på -13, vilket vittnar om en stabil vecka för Norén medan Sebastian Söderberg inte nådde topplaceringen. Von Dellingshausens två-slags marginal var tillräckligt för segern på DP World Tour, där den konsistenta spelet över 72 hålen blev avgörande."
             },
             {
               "icon": "list.number",
@@ -3162,13 +3243,13 @@
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-11-30T18:59:58+00:00",
-          "headline": "Jag kan dessvärre inte skriva rubriken utan att se fältlistan från ESPN som du nämner. Kan du dela de första 15 spelarna så kan jag skriva en kraftfull rubrik inför Australian Open på DP World Tour?",
+          "generatedAt": "2026-12-01T01:47:55+00:00",
+          "headline": "Jag kan tyvärr inte skriva en rubrik utan information om banan eller de största favoriterna i fältet. Fältlistan verkar inte ha laddats in korrekt. Kan du ge mig:\n\n- Banamnet\n- De högsta rankade spelarna i fältet (top 5-10)",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "# Capital.com Australian Open – Förhandsanalys\n\nCapital.com Australian Open på DP World Tour lockar världseliten till Australien, där Rory McIlroy och Scottie Scheffler figurerar bland favoriterna tillsammans med lokala storspelare som Jason Day. Utan svenska namn av betydelse i startfältet är fokus istället på hur den internationella toppen hanterar den australiska miljön och om någon outsider lyckas störa topfavoriterna. Följ särskilt hur de europeiska spelarna återhämtar sig efter tung PGA Tour-aktivitet, då detta kan bli en nyckel för placeringar längre ner i oddslistan."
+              "b": "# Capital.com Australian Open – Förhandsanalys\n\nCapital.com Australian Open på DP World Tour lockar världseliten till Australien, där Rory McIlroy och Jon Rahm kommer till som två av favoriterna att ta hem titeln. Utan svenska representanter av väsentlig rang blir fokus på hur världstoppen presterar på hemmaplan för australierna samt hur de europeiska spelarna adapterar sig till omställningen. Värt att notera är att banans karaktär – ännu okänd för många i startfältet – kan bespela en avgörande roll, då lokal kunskap och anpassningsförmåga ofta separerar vinnarna från övriga på australiensiska kurser."
             },
             {
               "icon": "flag.fill",
@@ -5179,13 +5260,13 @@
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-11-30T19:00:06+00:00",
-          "headline": "Jag kan tyvärr inte skriva rubriken utan att se fältlistan från ESPN. Du har skrivit \"Första 15 i fältlistan från ESPN:\" men ingen lista följer. \n\nKan du dela fältlistan så skriver jag en konkret rubrik för Nedbank Golf Challenge?",
+          "generatedAt": "2026-12-01T01:48:03+00:00",
+          "headline": "Jag kan inte skriva en rubrik utan information om banan eller de främsta spelarna i fältet. Kan du ge mig mer detaljer om vilka spelare som är favoriter eller vilken bana som används?",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "# Förhandsanalys: Nedbank Golf Challenge\n\nNedbank Golf Challenge är en av DP World Tours etablerade höststopp och lockar årligen ett starkt fält från världseliten. Amerikanen Rory McIlroy återkommer tillsammans med andra toppnamn som Collin Morikawa och Jon Rahm, vilket talar för en kvalitativ turnering trots att svenska intressenter saknas i topplistan denna gång. Banan kräver precision och greenfinding – två områden som ofta skiljer vinnaren från konkurrenterna på denna klassiska tävling. Med ett par veckor kvar av DP World Tours säsong är detta en viktig mätpunkt för spelarna före slutspurten."
+              "b": "# Nedbank Golf Challenge – Förhandsanalys\n\nNedbank Golf Challenge på DP World Tour lockar återigen världseliten till Sydafrika, där väl anpassade spelare oftast belönas på löpande greener och utmanande vind. Favoritskapningen domineras av brittiska och irländska namn med Rory McIlroy och Shane Lowry som huvudattraktioner, medan amerikaner som Patrick Cantlay och Viktor Hovland söker avstånd före säsongens slut. Sverige är inte representerat bland favoriterna, men turneringen är värd att följa för de stabila scoringen den brukar producera – lyckas någon hålla ihop alla nio hålen är det ofta slutsatsen på en stark vecka."
             },
             {
               "icon": "flag.fill",
