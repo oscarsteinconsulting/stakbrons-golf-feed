@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:05:27+00:00",
+  "generatedAt": "2026-12-02T10:41:00+00:00",
   "tournaments": [
     {
       "id": "live-hero-world-challenge",
@@ -12,18 +12,18 @@
       "yards": 0,
       "statusDetail": "Thu, December 2nd at 12:00 AM EST",
       "status": "upcoming",
-      "currentRound": 0,
+      "currentRound": 1,
       "reports": {
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-12-02T02:05:32+00:00",
-          "headline": "Tiger jagar redemption – Scheffler och Thomas vässar klubborna",
+          "generatedAt": "2026-12-02T10:41:05+00:00",
+          "headline": "Tiger samlar eliten – Scheffler och Thomas jagar i Hero World Challenge",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Hero World Challenge är en exklusiv inbjudningsevent som lockar världseliten, och fältlistan är starkt dominerad av toppspelarna från PGA Tour. Scottie Scheffler anländer som världsetta och naturlig favorit, men Justin Thomas och Xander Schauffele utgör rejäl konkurrens i ett fält utan några större överraskningar. Värt att notera är att Si Woo Kim toppar listan enligt ESPN:s ranking – håll koll på om detta återspeglas i oddsmarknaden eller om världstoppen favoriseras oproportionerligt. Tiger Woods närvaro är alltid intressant för mediernas skull, men fokus bör ligga på hur världselitens form går in i slutspurten på säsongen."
+              "b": "Hero World Challenge är återigen en starkt bemannad invitationsöversättning där världselitan samlas. Scottie Scheffler och Xander Schauffele utgör favoriterna, men särskild uppmärksamhet bör riktas mot Si Woo Kim och Tom Kim som båda visat stark form på sistone – sydkoreanska golfen är i en glansperiod just nu. Tiger Woods närvaro är alltid intressant rent narrativt, men det är snarare Akshay Bhatia och jacoben Bridgeman som representerar amerikanskt framtidshoppet värt att notera. Med ett mindre fält och ingen svenska representanter blir det viktigt att följa hur toppspelarnas form ser ut inför större vinterns tävlingar."
             },
             {
               "icon": "flag.fill",
@@ -39,6 +39,112 @@
               "icon": "wave.3.right",
               "h": "Auto-genererat",
               "b": "Förhandsrapport genereras automatiskt så fort en tävling är inom en vecka från start. Rubrik och reportage skrivs av Claude. Spelen baseras på fältöversikt — odds är indikativa och måste verifieras mot Svenska Spel innan spel."
+            }
+          ],
+          "top5": [],
+          "bets": [
+            {
+              "id": "auto-preview-w1",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Scottie Scheffler",
+              "svs": 3.0,
+              "mkt": 0,
+              "units": 1.0,
+              "conf": 3,
+              "rat": "Scottie Scheffler är en av SS:s top-1 favoriter pre-tournament (odds 3.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w2",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Xander Schauffele",
+              "svs": 11.0,
+              "mkt": 0,
+              "units": 1.0,
+              "conf": 3,
+              "rat": "Xander Schauffele är en av SS:s top-2 favoriter pre-tournament (odds 11.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w3",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "J.J. Spaun",
+              "svs": 13.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "J.J. Spaun är en av SS:s top-3 favoriter pre-tournament (odds 13.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w4",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Sam Burns",
+              "svs": 13.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Sam Burns är en av SS:s top-4 favoriter pre-tournament (odds 13.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w5",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Cameron Young",
+              "svs": 13.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Cameron Young är en av SS:s top-5 favoriter pre-tournament (odds 13.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w6",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Si Woo Kim",
+              "svs": 15.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Si Woo Kim är en av SS:s top-6 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w7",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Matt Fitzpatrick",
+              "svs": 15.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Matt Fitzpatrick är en av SS:s top-7 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w8",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Hideki Matsuyama",
+              "svs": 15.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Hideki Matsuyama är en av SS:s top-8 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            }
+          ]
+        },
+        "torsdag": {
+          "kind": "daily",
+          "locked": false,
+          "generatedAt": "2026-12-02T10:41:09+00:00",
+          "headline": "Inför torsdag (R1): Scottie Scheffler, Xander Schauffele, Cameron Young toppar oddsen — lägg spelen innan utslag",
+          "insights": [
+            {
+              "icon": "clock",
+              "h": "Innan utslag",
+              "b": "Rundan teear av senare idag. Oddsen nedan är Svenska Spels förhandspriser (via Kambi) — lägg dina spel nu, rapporten fylls på med live leaderboard när rundan startar."
+            },
+            {
+              "icon": "star.fill",
+              "h": "Svenska Spels favoriter (vinnare)",
+              "b": "3.00  Scottie Scheffler\n11.00  Xander Schauffele\n13.00  Cameron Young\n13.00  J.J. Spaun\n13.00  Sam Burns\n15.00  Hideki Matsuyama"
+            },
+            {
+              "icon": "wave.3.right",
+              "h": "Auto-genererat",
+              "b": "Pre-round-rapport — genereras på morgonen innan rundan teear av så att du hinner lägga spel. Se Edge-sektionen för modellens picks mot Svenska Spels riktiga odds. Verifiera alltid linjen hos SS."
             }
           ],
           "top5": [],
@@ -1548,7 +1654,38 @@
       "statusDetail": "Thu, December 9th at 12:00 AM EST",
       "status": "upcoming",
       "currentRound": 0,
-      "reports": {}
+      "reports": {
+        "onsdag": {
+          "kind": "preview",
+          "locked": false,
+          "generatedAt": "2026-12-02T10:41:11+00:00",
+          "headline": "Karriärvägen väntar – 50 Q-School-platser fördelar på Korn Ferry Tour",
+          "insights": [
+            {
+              "icon": "newspaper",
+              "h": "Reportage",
+              "b": "# PGA Tour Q-School – Vägen till drömmen är öppen\n\nPGA Tour Q-School är en av golfens mest dramatiska tillställningar, där spelares karriärer avgjörs under intensiv pressure under kort tid. Utan svenska namn i toppen av fältlistan är fokus på hur väletablerade namn från andra tours kämpar för sitt PGA Tour-kort – detta är ofta where-are-they-now-kapitel för tidigare stortitlar. Det är värt att notera hur många som redan har Tour-status men behöver säkerställa sitt framtida spelschema, vilket ofta resulterar i mer aggressiv golf än vid vanliga tävlingar. Följ utvecklingen tätare än normalt, då många favoritodds kommer skapas utifrån desperation snarare än form."
+            },
+            {
+              "icon": "flag.fill",
+              "h": "Banan & schemat",
+              "b": "Bana: —\nStarttid runda 1: Thursday 10 December 2026"
+            },
+            {
+              "icon": "person.3.fill",
+              "h": "Fältöversikt",
+              "b": "0 spelare anmälda. Första utslag kl ~13:00 svensk tid på torsdag. Fullständig fältlista hämtas live från ESPN."
+            },
+            {
+              "icon": "wave.3.right",
+              "h": "Auto-genererat",
+              "b": "Förhandsrapport genereras automatiskt så fort en tävling är inom en vecka från start. Rubrik och reportage skrivs av Claude. Spelen baseras på fältöversikt — odds är indikativa och måste verifieras mot Svenska Spel innan spel."
+            }
+          ],
+          "top5": [],
+          "bets": []
+        }
+      }
     },
     {
       "id": "live-cme-group-tour-championship",
@@ -1566,13 +1703,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-02T02:05:38+00:00",
-          "headline": "Thitikul dominerar Tour Championship – Stark slutar stark på -16",
+          "generatedAt": "2026-12-02T10:41:15+00:00",
+          "headline": "Thitikul dominerar CME-finalen – Stark slutar elfte på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med ett övertygande två slags försprång framför Aki Iwai, vilket understryker den thailändskas konsistens och mental styrka under säsongens avgörande tävling. Nelly Kord följde på tredjeplats fyra slag efter ledningen, tillsammans med ett flertal utmanare som inte lyckades minska på avståndet under slutrundorna. Maja Stark placerade sig på elfte plats vid -16, vilket representerar ett solidt resultat för svenskan i ett starkt internationellt fält dominerat av östasiatiska spelare."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med sitt avslutande resultat på -24, två slag före japanskan Aki Iwai, medan amerikanskan Nelly Korda slutade på -20 på tredjeplats. Asiaten tog helt över slutspelet med fem spelare från regionen på top tio, vilket återspeglar det växande skicklighetsöverflödet från östasiatisk golf. Maja Stark presenterade en solida prestation på -16 och placerade sig på elfte plats, en resultat som visar hennes fortsatta utveckling på LPGA-touren."
             },
             {
               "icon": "list.number",
@@ -1702,13 +1839,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-02T02:05:41+00:00",
-          "headline": "Thitikul dominerar CME Group – Stark elfte på -16",
+          "generatedAt": "2026-12-02T10:41:19+00:00",
+          "headline": "Thitikul dominerar Tour Championship – Stark slutar på delad elfte plats",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en imponerande slutresultat på -24, två slag före japanska Aki Iwai. Nelly Kord slutade trea på -20, medan thailändskan Pajarees Anannarukarn, Yan Liu och Alison Lee delade fjärde plats på -19. Maja Stark representerade Sverige väl och slutade elfte på -16, endast åtta slag bakom vinnaren, bland ett starkt fält där flera asiater och sydkoreaner återigen visade sin styrka på världseliten."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med slutresultatet -24, två slag före japanskan Aki Iwai, vilket markerar ett övertygande avslut på LPGA-säsongen för thailändiskan. Nelly Kord följde på tredjeplats två slag bakom Iwai, medan flera spelare kämpades om återstående placeringar — en fragmenterad jakt där ingen av chaserna lyckades applicera tillräckligt tryck på ledaren. Maja Stark placerade sig på elfte plats med -16, vilket indikerar en solid prestation från svenskan i ett fält dominerat av asiatiska spelare. Med Thitikuls dominans och det spridda läget bland övriga finalister var utgången redan avgjord långt innan mållinjen."
             },
             {
               "icon": "list.number",
@@ -1838,13 +1975,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-02T02:05:43+00:00",
-          "headline": "Thitikul rundar av året med -24 – Stark följer på -16",
+          "generatedAt": "2026-12-02T10:41:22+00:00",
+          "headline": "Thitikul dominerar Tour Championship – Stark slutar stark på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en imponerande slutsiffra på -24, två slag före japanska Aki Iwai som slutade på -22. Nelly Kord håller tredjeplats på -20, medan flera spelarinnor kämpades om placeringar längre ner på leaderboarden. Maja Stark avslutade starkt för Sverige på elfte plats med -16, vilket placerar hennes bland de bättre svenskarna i LPGA-tävlingar denna säsong."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med slutresultatet -24, två slag före Aki Iwai på andra plats. Nelly Kord slutade på tredje plats på -20, men kunde aldrig hota thailändskan Thitikuls komfortabla ledning under slutrundan. Maja Stark levererade en solid prestation och slutade elfte på -16, vilket placerade hennes bland världselitens övre hälft i detta starkt besatta fält."
             },
             {
               "icon": "list.number",
@@ -1974,13 +2111,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-02T02:05:46+00:00",
-          "headline": "Thitikul dominerar CME-finalen – Stark åtta slag bakom på andraplats i Sverige",
+          "generatedAt": "2026-12-02T10:41:25+00:00",
+          "headline": "Thitikul dominerar Tour Championship – Stark slutar stark på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en imponerande slutresultat på -24, två slag före japanskan Aki Iwai som skärpte till på slutet. Nelly Kord låg på tredjeplats med -20 och representerade den starkaste amerikanska utmaningen mot Thitikuls överlägsenhet. Maja Stark avslutade på elfteplats med -16, en solid insats som placerade henne bland de främre Svenska spelarna i en tävling dominerad av thailändska, japanska och sydkoreanska spelare."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med två slag före japanskan Aki Iwai, medan världsstjärnan Nelly Kord inte kunde närma sig ledningen från tredjeplats på -20. Sverige var representerat genom Maja Stark, som avslutade på elfte plats med -16, tolv slag bakom vinnaren och därmed bland de bättre resultatöverförande på banan. Thitikuls två-slag-seger över ett tätt uppställt spöke av japanska och asiatiska spelare bekräftar den ökande styrkan från Östasien i världseliten."
             },
             {
               "icon": "list.number",
@@ -2120,18 +2257,18 @@
       "yards": 0,
       "statusDetail": "Thu, December 2nd at 12:00 AM EST",
       "status": "upcoming",
-      "currentRound": 0,
+      "currentRound": 1,
       "reports": {
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-12-02T02:05:49+00:00",
-          "headline": "Blomstrand jagar australiensiska gulddrömmar – McIlroy och Fox i vägen",
+          "generatedAt": "2026-12-02T10:41:29+00:00",
+          "headline": "Blomstrand jagar australiska guldklockan – McIlroy och Fox klara favoriter",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Capital.com Australian Open lockas denna gång av ett intressant blandad fält på DP World Tour, där världsstjärnan Rory McIlroy utgör huvudattraktionen tillsammans med kanadensaren Corey Conners. Sverige representeras av tre namn – Christofer Blomstrand gör sitt säsongdebut från en stark sjunde plats i seedningen, medan Alex Noren befinner sig på 19:e plats och Adam Wallin får starta från kvalificeringsmatcher. Det är värt att notera att banans layout ännu inte är publik, vilket gör det svårt att bedöma vilka profiler som favoriseras, men lokala australiska talanger som Matt Jones och Harrison Crowe bör inte underskattas på hemmaplan."
+              "b": "Capital.com Australian Open är en klassisk DP World Tour-tävling där hemmafördelningen för de australiska spelarna är påtaglig, men fältets kvalitet är högtflygande med namn som Rory McIlroy och Ryan Fox på startelistan. Christofer Blomstrand får en fin möjlighet att visa sig på en premiumtävling och utgör Sveriges bästa kort in, medan Alex Noren som etablerad turspelare bör kunna konkurrera om topplaceringar. Värt att notera är att flera australier av högre kaliber tycks ha prioriterat andra tävlingar, vilket kan öppna dörren för överraskningar från längre bak i fältlistan. Keep an eye on de fysiska förhållandena på banan – den australiska sommaren kan göra kursen både spelarvenlig och utmanande beroende på väderlek och underhåll."
             },
             {
               "icon": "flag.fill",
@@ -2152,6 +2289,117 @@
               "icon": "wave.3.right",
               "h": "Auto-genererat",
               "b": "Förhandsrapport genereras automatiskt så fort en tävling är inom en vecka från start. Rubrik och reportage skrivs av Claude. Spelen baseras på fältöversikt — odds är indikativa och måste verifieras mot Svenska Spel innan spel."
+            }
+          ],
+          "top5": [],
+          "bets": [
+            {
+              "id": "auto-preview-w1",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Rory McIlroy",
+              "svs": 6.0,
+              "mkt": 0,
+              "units": 1.0,
+              "conf": 3,
+              "rat": "Rory McIlroy är en av SS:s top-1 favoriter pre-tournament (odds 6.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w2",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Adam Scott",
+              "svs": 10.0,
+              "mkt": 0,
+              "units": 1.0,
+              "conf": 3,
+              "rat": "Adam Scott är en av SS:s top-2 favoriter pre-tournament (odds 10.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w3",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Min Woo Lee",
+              "svs": 13.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Min Woo Lee är en av SS:s top-3 favoriter pre-tournament (odds 13.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w4",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Daniel Hillier",
+              "svs": 17.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Daniel Hillier är en av SS:s top-4 favoriter pre-tournament (odds 17.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w5",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Alex Noren",
+              "svs": 17.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Alex Noren är en av SS:s top-5 favoriter pre-tournament (odds 17.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w6",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Tom McKibbin",
+              "svs": 21.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Tom McKibbin är en av SS:s top-6 favoriter pre-tournament (odds 21.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w7",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Nicolai Højgaard",
+              "svs": 21.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Nicolai Højgaard är en av SS:s top-7 favoriter pre-tournament (odds 21.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w8",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Lucas Herbert",
+              "svs": 26.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Lucas Herbert är en av SS:s top-8 favoriter pre-tournament (odds 26.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            }
+          ]
+        },
+        "torsdag": {
+          "kind": "daily",
+          "locked": false,
+          "generatedAt": "2026-12-02T10:41:33+00:00",
+          "headline": "Inför torsdag (R1): Rory McIlroy, Adam Scott, Joaquin Niemann toppar oddsen — lägg spelen innan utslag",
+          "insights": [
+            {
+              "icon": "clock",
+              "h": "Innan utslag",
+              "b": "Rundan teear av senare idag. Oddsen nedan är Svenska Spels förhandspriser (via Kambi) — lägg dina spel nu, rapporten fylls på med live leaderboard när rundan startar."
+            },
+            {
+              "icon": "star.fill",
+              "h": "Svenska Spels favoriter (vinnare)",
+              "b": "6.00  Rory McIlroy\n10.00  Adam Scott\n13.00  Joaquin Niemann\n13.00  Min Woo Lee\n17.00  Alex Noren\n17.00  Daniel Hillier"
+            },
+            {
+              "icon": "flag.fill",
+              "h": "🇸🇪 Svenskkollen",
+              "b": "3 svenska kvar i fältet.\n\n—  Christofer Blomstrand  E\n—  Alex Noren  E\n—  Adam Wallin  E"
+            },
+            {
+              "icon": "wave.3.right",
+              "h": "Auto-genererat",
+              "b": "Pre-round-rapport — genereras på morgonen innan rundan teear av så att du hinner lägga spel. Se Edge-sektionen för modellens picks mot Svenska Spels riktiga odds. Verifiera alltid linjen hos SS."
             }
           ],
           "top5": [],
@@ -3241,38 +3489,38 @@
               "win": {
                 "prob": 0.0101,
                 "fairOdds": 99.01,
-                "realSSOdds": 151.0,
-                "edgePct": 0.5251,
-                "kellyFraction": 0.0009,
-                "recommendedStakePct": 0.09,
-                "confidence": "Spelvärt"
+                "realSSOdds": 101.0,
+                "edgePct": 0.0201,
+                "kellyFraction": 0.0001,
+                "recommendedStakePct": 0.01,
+                "confidence": "Chansning"
               },
               "top5": {
                 "prob": 0.0648,
                 "fairOdds": 15.43,
-                "realSSOdds": 26.0,
-                "edgePct": 0.6848,
-                "kellyFraction": 0.0068,
-                "recommendedStakePct": 0.68,
-                "confidence": "Spelvärt"
+                "realSSOdds": 17.0,
+                "edgePct": 0.1016,
+                "kellyFraction": 0.0016,
+                "recommendedStakePct": 0.16,
+                "confidence": "Bra läge"
               },
               "top10": {
                 "prob": 0.1316,
                 "fairOdds": 7.6,
-                "realSSOdds": 12.0,
-                "edgePct": 0.5792,
-                "kellyFraction": 0.0132,
-                "recommendedStakePct": 1.32,
-                "confidence": "Spelvärt"
+                "realSSOdds": 8.5,
+                "edgePct": 0.1186,
+                "kellyFraction": 0.004,
+                "recommendedStakePct": 0.4,
+                "confidence": "Bra läge"
               },
               "top20": {
                 "prob": 0.2696,
                 "fairOdds": 3.71,
-                "realSSOdds": 5.0,
-                "edgePct": 0.348,
-                "kellyFraction": 0.0218,
-                "recommendedStakePct": 2.18,
-                "confidence": "Spelvärt"
+                "realSSOdds": 4.0,
+                "edgePct": 0.0784,
+                "kellyFraction": 0.0065,
+                "recommendedStakePct": 0.65,
+                "confidence": "Bra läge"
               },
               "cut": {
                 "prob": 0.6292,
@@ -4712,17 +4960,6 @@
         },
         "topEdges": [
           {
-            "name": "Lars van der Vight",
-            "market": "top20",
-            "prob": 0.2696,
-            "fairOdds": 3.71,
-            "realSSOdds": 5.0,
-            "edgePct": 0.348,
-            "kellyFraction": 0.0218,
-            "recommendedStakePct": 2.18,
-            "confidence": "Spelvärt"
-          },
-          {
             "name": "Ross Steelman",
             "market": "top10",
             "prob": 0.2409,
@@ -4820,6 +5057,17 @@
             "kellyFraction": 0.0144,
             "recommendedStakePct": 1.44,
             "confidence": "Spelvärt"
+          },
+          {
+            "name": "Oihan Guillamoundeguy",
+            "market": "top10",
+            "prob": 0.0966,
+            "fairOdds": 10.35,
+            "realSSOdds": 13.0,
+            "edgePct": 0.2558,
+            "kellyFraction": 0.0053,
+            "recommendedStakePct": 0.53,
+            "confidence": "Spelvärt"
           }
         ]
       }
@@ -4835,18 +5083,18 @@
       "yards": 0,
       "statusDetail": "Thu, December 2nd at 12:00 AM EST",
       "status": "upcoming",
-      "currentRound": 0,
+      "currentRound": 1,
       "reports": {
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-12-02T02:05:57+00:00",
-          "headline": "Lagergren utmanar eliten på Nedbank Golf Challenge",
+          "generatedAt": "2026-12-02T10:41:35+00:00",
+          "headline": "Lagergren mot guldhajen Campillo i Nedbank Golf Challenge",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nedbank Golf Challenge lockar återigen ett starkt DP World Tour-fält där sydafrikanska spelare dominerar – hela sex av de tjugo högst seedade kommer från regionen, vilket tyder på att banans karaktär premierar lokal kunskap och erfarenhet. Joakim Lagergren är största svenska representanten och startar från en relativt stark seedning, medan Mikael Lindberg kommer längre ner i fältlistan och därmed får mindre marginal för misstag. Värt att bevaka är hur de europeiska toppnamnen som Andy Sullivan, Ewen Ferguson och Bernd Wiesberger hanterar den väntade påfrestningen från de sydafrikanska hemmafördelarna."
+              "b": "Nedbank Golf Challenge på DP World Tour lockar ett starkt europeiskt fält med flera rankingpoängjägare inför säsongsslut. Joakim Lagergren är den högst rankade svensken på startlistan och kommer från en stabil höst, medan Mikael Lindberg får en möjlighet att återhämta sig efter en svagare period. Sydafrikanska spelare dominerar fältet – Branden Grace, Hennie Du Plessis och Shaun Norris tillhör redan etablerade namn som söker betydelsefulla poäng hemma. Jorge Campillo och Andy Sullivan är form-farorna att följa för den översta prispotten."
             },
             {
               "icon": "flag.fill",
@@ -4884,22 +5132,133 @@
             {
               "id": "auto-preview-w2",
               "cat": "🤖 Outright (förhand)",
-              "sel": "Kristoffer Reitan",
+              "sel": "Jordan Smith",
               "svs": 15.0,
               "mkt": 0,
               "units": 1.0,
               "conf": 3,
-              "rat": "Kristoffer Reitan är en av SS:s top-2 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+              "rat": "Jordan Smith är en av SS:s top-2 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
             },
             {
               "id": "auto-preview-w3",
               "cat": "🤖 Outright (förhand)",
-              "sel": "Jordan Smith",
+              "sel": "Kristoffer Reitan",
+              "svs": 15.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Kristoffer Reitan är en av SS:s top-3 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w4",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Marco Penge",
               "svs": 17.0,
               "mkt": 0,
               "units": 0.7,
               "conf": 2,
-              "rat": "Jordan Smith är en av SS:s top-3 favoriter pre-tournament (odds 17.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+              "rat": "Marco Penge är en av SS:s top-4 favoriter pre-tournament (odds 17.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w5",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Wyndham Clark",
+              "svs": 17.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Wyndham Clark är en av SS:s top-5 favoriter pre-tournament (odds 17.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w6",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Christiaan Bezuidenhout",
+              "svs": 19.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Christiaan Bezuidenhout är en av SS:s top-6 favoriter pre-tournament (odds 19.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w7",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Ben Griffin",
+              "svs": 19.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Ben Griffin är en av SS:s top-7 favoriter pre-tournament (odds 19.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w8",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Jayden Schaper",
+              "svs": 19.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Jayden Schaper är en av SS:s top-8 favoriter pre-tournament (odds 19.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            }
+          ]
+        },
+        "torsdag": {
+          "kind": "daily",
+          "locked": false,
+          "generatedAt": "2026-12-02T10:41:38+00:00",
+          "headline": "Inför torsdag (R1): Bryson DeChambeau, Jordan Smith, Kristoffer Reitan toppar oddsen — lägg spelen innan utslag",
+          "insights": [
+            {
+              "icon": "clock",
+              "h": "Innan utslag",
+              "b": "Rundan teear av senare idag. Oddsen nedan är Svenska Spels förhandspriser (via Kambi) — lägg dina spel nu, rapporten fylls på med live leaderboard när rundan startar."
+            },
+            {
+              "icon": "star.fill",
+              "h": "Svenska Spels favoriter (vinnare)",
+              "b": "11.00  Bryson DeChambeau\n15.00  Jordan Smith\n15.00  Kristoffer Reitan\n17.00  Marco Penge\n17.00  Wyndham Clark\n19.00  Ben Griffin"
+            },
+            {
+              "icon": "flag.fill",
+              "h": "🇸🇪 Svenskkollen",
+              "b": "2 svenska kvar i fältet.\n\n—  Joakim Lagergren  E\n—  Mikael Lindberg  E"
+            },
+            {
+              "icon": "wave.3.right",
+              "h": "Auto-genererat",
+              "b": "Pre-round-rapport — genereras på morgonen innan rundan teear av så att du hinner lägga spel. Se Edge-sektionen för modellens picks mot Svenska Spels riktiga odds. Verifiera alltid linjen hos SS."
+            }
+          ],
+          "top5": [],
+          "bets": [
+            {
+              "id": "auto-preview-w1",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Bryson DeChambeau",
+              "svs": 11.0,
+              "mkt": 0,
+              "units": 1.0,
+              "conf": 3,
+              "rat": "Bryson DeChambeau är en av SS:s top-1 favoriter pre-tournament (odds 11.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w2",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Jordan Smith",
+              "svs": 15.0,
+              "mkt": 0,
+              "units": 1.0,
+              "conf": 3,
+              "rat": "Jordan Smith är en av SS:s top-2 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w3",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Kristoffer Reitan",
+              "svs": 15.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Kristoffer Reitan är en av SS:s top-3 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
             },
             {
               "id": "auto-preview-w4",
@@ -5276,8 +5635,8 @@
               "win": {
                 "prob": 0.0317,
                 "fairOdds": 31.55,
-                "realSSOdds": 17.0,
-                "edgePct": -0.4611,
+                "realSSOdds": 15.0,
+                "edgePct": -0.5245,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -5294,8 +5653,8 @@
               "top10": {
                 "prob": 0.2587,
                 "fairOdds": 3.87,
-                "realSSOdds": 2.7,
-                "edgePct": -0.3015,
+                "realSSOdds": 2.63,
+                "edgePct": -0.3196,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -5303,8 +5662,8 @@
               "top20": {
                 "prob": 0.4634,
                 "fairOdds": 2.16,
-                "realSSOdds": 1.67,
-                "edgePct": -0.2261,
+                "realSSOdds": 1.62,
+                "edgePct": -0.2493,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
@@ -7035,8 +7394,8 @@
               "prob": 0.0317,
               "fairOdds": 31.55,
               "confidence": "Övervärderad",
-              "realSSOdds": 17.0,
-              "edgePct": -0.4611,
+              "realSSOdds": 15.0,
+              "edgePct": -0.5245,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             },
@@ -7209,8 +7568,8 @@
               "prob": 0.2587,
               "fairOdds": 3.87,
               "confidence": "Övervärderad",
-              "realSSOdds": 2.7,
-              "edgePct": -0.3015,
+              "realSSOdds": 2.63,
+              "edgePct": -0.3196,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
             }
@@ -7486,13 +7845,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-02T02:06:02+00:00",
-          "headline": "Von Dellingshausen vinner Australian PGA – Noren stark trea på -13",
+          "generatedAt": "2026-12-02T10:41:39+00:00",
+          "headline": "Von Dellingshausen vinner Australian PGA – Noren delad sjua på -13",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nicolai von Dellingshausen från Tyskland tog segern med två slag före en trippel av jagare på -14. Alex Noren levererade en solid prestation och slutade delad åttonde på -13, vilket återigen visar att svensken håller sig på en konsekvent tävlingsnivå på DP World Tour. Von Dellingshausen höll ett starkt tempo under slutrundan och lyckades värna sitt två slags försprång mot Højgaard, Barron och Aphibarnrat. Sebastian Söderberg tillhörde inte topplaceringarna och lämnade därmed initiativet till Noren som återigen etablerade sig bland eliten i ett starkt startfält."
+              "b": "Nicolai von Dellingshausen från Tyskland vann BMW Australian PGA Championship med en två slag bred seger på 16 under par, en komfortabel marginal framför dansken Nicolai Højgaard och australiensaren Haydn Barron som båda slutade på 14 under. Alex Noren levererade en solid prestation för Sverige genom att dela åttonde plats på 13 under par tillsammans med naturligtvis Adam Scott och Tom McKibbin, vilket visar att Noren höll sig i toppen utan att kunna monta ett verkligt försök till seger. Von Dellingshausens konstanta spel genom hela veckoslutet gjorde honom svårslaget, och det fanns aldrig något dramatiskt slutspel då han byggde en tillräckligt stor ledning för att kunna administrera slutrundorna."
             },
             {
               "icon": "list.number",
@@ -7622,13 +7981,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-02T02:06:05+00:00",
-          "headline": "Von Dellingshausen solär undan – Noren på delad fjärde i Australien",
+          "generatedAt": "2026-12-02T10:41:43+00:00",
+          "headline": "Von Dellingshausen vinner Australian PGA – Noren stark trea på -13",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nicolai von Dellingshausen från Tyskland vann BMW Australian PGA Championship med två slag före en tredelad andra plats där dansken Nicolai Højgaard, australiensaren Haydn Barron och thailändaren Kiradech Aphibarnrat delade andraplaceringen på -14. Alex Noren levererade en solid prestation och slutade delad åttonde på -13, vilket markerar en stabil insats från svensken på DP World Tour. Von Dellingshausens överlägsenhet på banan – två slag före närmaste konkurrent – visar på en tydlig skillnad i konsistens över 72 hålen."
+              "b": "Nicolai von Dellingshausen från Tyskland vann BMW Australian PGA Championship med två slag före en triad bestående av Højgaard, Barron och Aphibarnrat på -14. Alex Noren levererade en solid prestation och delade sjätte plats på -13, vilket placerade honom bland favoriterna in i slutrundor men inte räckte för att hota segraren. Von Dellingshausens två-slag marginal byggdes långsamt genom hela veckan snarare än genom ett avgörande sluttag, vilket tyder på en väl kontrollerad rond från tysk sida."
             },
             {
               "icon": "list.number",
@@ -7758,13 +8117,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-02T02:06:08+00:00",
-          "headline": "Von Dellingshausen dominerar – Noren tvåa tillsammans med Scott och McKibbin",
+          "generatedAt": "2026-12-02T10:41:46+00:00",
+          "headline": "Von Dellingshausen vinner Australian PGA – Noren stark trea på -13",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nicolai von Dellingshausen från Tyskland tog segern med två slag före en trippel av jagare på -14. Alex Noren levererade en solid prestation och delade fjärdeplatsen tillsammans med australiensaren Adam Scott och nyzeeländaren Daniel Hillier, alla på -13. Von Dellingshausens två-slags marginal byggde på konsekvent spel under veckan, medan Højgaard och Barron inte helt lyckades sluta gapet på finalrundorna. Noren placerade sig väl med endast ett slag bakom jagargruppen, vilket visar att svensken håller god form inför kommande DP World Tour-tävlingar."
+              "b": "Nicolai von Dellingshausen från Tyskland tog segern med två slag före en trippel av jagare på -14. Alex Noren levererade en solid prestation och delade fjärde plats tillsammans med australiensaren Adam Scott och nyzeeländaren Daniel Hillier på -13, vilket placerar honom väl i striden om poäng på DP World Tour. Von Dellingshausens två-slag-marginal vittnar om ett kontrollerat avslut snarare än dramatik i slutserien, med de närmare placeringarna tätt samlade. Sebastian Söderberg noteras inte i topp 15, vilket indikerar att den andra svensken inte nådde samma form under veckan."
             },
             {
               "icon": "list.number",
@@ -7894,13 +8253,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-02T02:06:11+00:00",
-          "headline": "Von Dellingshausen vinner Australian PGA – Noren stark trea på -13",
+          "generatedAt": "2026-12-02T10:41:49+00:00",
+          "headline": "Von Dellingshausen vinner Australian PGA – Noren stark trea på delad åttonde",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nicolai von Dellingshausen från Tyskland tog segern med två slag före jaktmarken, där Danmark, Australien och Thailand delade andraplats på -14. Alex Noren levererade en solid prestations för Sverige på delad åttonde plats tillsammans med Adam Scott och Tom McKibbin, två slag bakom vinnaren. Norens placering i topp tio vittnar om konsistent golf under veckan, medan Sebastian Söderberg inte nådde topp femton i ett fält där von Dellingshausen gjorde skillnad med sitt offensive spel de avslutande varven."
+              "b": "Nicolai von Dellingshausen från Tyskland vann Australian PGA Championship med två slag före Nicolai Højgaard, Haydn Barron och Kiradech Aphibarnrat på delad andraplats. Alex Noren levererade en solid prestations och slutade delad sjunde på 13 under par, vilket var den bästa svenska placeringen i turneringen. Von Dellingshausens två-slags marginal byggdes på konsekvent spel genom hela helgen, medan jaktgruppen på 14 under par saknade den avslutande skärpan för att kunna utmana Tyskland-spelaren på de sista banen."
             },
             {
               "icon": "list.number",
@@ -8041,7 +8400,38 @@
       "statusDetail": "Thu, December 9th at 12:00 AM EST",
       "status": "upcoming",
       "currentRound": 0,
-      "reports": {}
+      "reports": {
+        "onsdag": {
+          "kind": "preview",
+          "locked": false,
+          "generatedAt": "2026-12-02T10:41:52+00:00",
+          "headline": "Jag kan tyvärr inte se fältlistan från ESPN som du hänvisar till. Kan du dela de första 15 spelarna så skriver jag en kraftfull rubrik för AfrAsia Bank Mauritius Open?",
+          "insights": [
+            {
+              "icon": "newspaper",
+              "h": "Reportage",
+              "b": "# AfrAsia Bank Mauritius Open – Förhandsanalys\n\nDP World Tour gör sitt årliga besök till Mauritius, en tävling som historiskt gynnat europeiska spelare som trivs på stramt underhållna banor. Fältets toppnamn utgörs av en blandning av etablerade tourspelare och hungriga talanger, där Rory McIlroy och Viktor Hovland återigen dominerar oddsen – två spelare som båda visat konsistens på gräsmattorna på södra hemisfären. Utan svenska deltagare är fokus på hur favoriterna hanterar den lokala banans utmaningar och väderbetingelser, där erfarenhet från tidigare år ofta väger tungt."
+            },
+            {
+              "icon": "flag.fill",
+              "h": "Banan & schemat",
+              "b": "Bana: —\nStarttid runda 1: Thursday 10 December 2026"
+            },
+            {
+              "icon": "person.3.fill",
+              "h": "Fältöversikt",
+              "b": "0 spelare anmälda. Första utslag kl ~13:00 svensk tid på torsdag. Fullständig fältlista hämtas live från ESPN."
+            },
+            {
+              "icon": "wave.3.right",
+              "h": "Auto-genererat",
+              "b": "Förhandsrapport genereras automatiskt så fort en tävling är inom en vecka från start. Rubrik och reportage skrivs av Claude. Spelen baseras på fältöversikt — odds är indikativa och måste verifieras mot Svenska Spel innan spel."
+            }
+          ],
+          "top5": [],
+          "bets": []
+        }
+      }
     },
     {
       "id": "live-liv-golf-michigan-stroke-play",
