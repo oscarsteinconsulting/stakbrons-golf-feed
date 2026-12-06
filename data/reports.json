@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:32:45+00:00",
+  "generatedAt": "2026-12-06T20:19:48+00:00",
   "tournaments": [
     {
       "id": "live-hero-world-challenge",
@@ -10,20 +10,20 @@
       "startDate": "2026-12-03T05:00Z",
       "par": 71,
       "yards": 0,
-      "statusDetail": "Round 3 - Play Complete",
+      "statusDetail": "Round 4 - In Progress",
       "status": "live",
       "currentRound": 4,
       "reports": {
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-12-06T15:32:47+00:00",
-          "headline": "Scheffler jagar tredje raka i Hero World Challenge – Burns och Young vill förstöra",
+          "generatedAt": "2026-12-06T20:19:49+00:00",
+          "headline": "Scheffler jagar tredje raka seger på Hero World Challenge",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Hero World Challenge är en exklusiv inbjudningstävling som lockar världens toppspelare, och årets upplaga bjuder på ett starkt fält med Scottie Scheffler och Xander Schauffele som huvudattraktioner. Sam Burns och Cameron Young har visat stark form på sistone och kan utgöra ett hot mot favoriterna, medan veteranen Tiger Woods återigen deltar i sin egen turnering. Det värt att notera är att flera asiater – Si Woo Kim, Tom Kim och Hideki Matsuyama – är välrepresenterade och ofta spelar stabilt på vintersäsongen, vilket gör dem intressanta värden i oddset."
+              "b": "Hero World Challenge samlar världseliten på mindre fält där spelet ofta blir direkt och avslöjande. Scottie Scheffler presenterar sig som naturlig favorit efter året som format, men Cameron Young och Xander Schauffele har visat tillräcklig form för att utgöra reell motstånd. Värt att notera är att Hideki Matsuyama och Robert MacIntyre representerar två skilda typer av motståndare – den erfarne mestern respektive den stigande kraften – vilka båda kan framstå som spelvärda alternativ givet oddsmöjligheter. Tiger Woods närvaro är mindre relevant ur resultatsynpunkt men påminner om att detta är en prestiöst sammanhang där fokus ligger på att möta dagens bästa snarare än att bygga rankingpoäng."
             },
             {
               "icon": "flag.fill",
@@ -47,104 +47,64 @@
               "id": "auto-preview-w1",
               "cat": "🤖 Outright (förhand)",
               "sel": "Scottie Scheffler",
-              "svs": 2.38,
+              "svs": 1.02,
               "mkt": 0,
               "units": 1.0,
               "conf": 3,
-              "rat": "Scottie Scheffler är en av SS:s top-1 favoriter pre-tournament (odds 2.38). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+              "rat": "Scottie Scheffler är en av SS:s top-1 favoriter pre-tournament (odds 1.02). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
             },
             {
               "id": "auto-preview-w2",
               "cat": "🤖 Outright (förhand)",
-              "sel": "Sam Burns",
-              "svs": 5.0,
+              "sel": "Cameron Young",
+              "svs": 13.0,
               "mkt": 0,
               "units": 1.0,
               "conf": 3,
-              "rat": "Sam Burns är en av SS:s top-2 favoriter pre-tournament (odds 5.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+              "rat": "Cameron Young är en av SS:s top-2 favoriter pre-tournament (odds 13.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
             },
             {
               "id": "auto-preview-w3",
               "cat": "🤖 Outright (förhand)",
-              "sel": "Xander Schauffele",
-              "svs": 6.5,
+              "sel": "Si Woo Kim",
+              "svs": 91.0,
               "mkt": 0,
               "units": 0.7,
               "conf": 2,
-              "rat": "Xander Schauffele är en av SS:s top-3 favoriter pre-tournament (odds 6.50). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+              "rat": "Si Woo Kim är en av SS:s top-3 favoriter pre-tournament (odds 91.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
             },
             {
               "id": "auto-preview-w4",
               "cat": "🤖 Outright (förhand)",
-              "sel": "Cameron Young",
-              "svs": 8.0,
+              "sel": "Sam Burns",
+              "svs": 401.0,
               "mkt": 0,
               "units": 0.7,
               "conf": 2,
-              "rat": "Cameron Young är en av SS:s top-4 favoriter pre-tournament (odds 8.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
-            },
-            {
-              "id": "auto-preview-w5",
-              "cat": "🤖 Outright (förhand)",
-              "sel": "Matt Fitzpatrick",
-              "svs": 8.0,
-              "mkt": 0,
-              "units": 0.7,
-              "conf": 2,
-              "rat": "Matt Fitzpatrick är en av SS:s top-5 favoriter pre-tournament (odds 8.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
-            },
-            {
-              "id": "auto-preview-w6",
-              "cat": "🤖 Outright (förhand)",
-              "sel": "J.J. Spaun",
-              "svs": 13.0,
-              "mkt": 0,
-              "units": 0.5,
-              "conf": 2,
-              "rat": "J.J. Spaun är en av SS:s top-6 favoriter pre-tournament (odds 13.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
-            },
-            {
-              "id": "auto-preview-w7",
-              "cat": "🤖 Outright (förhand)",
-              "sel": "Si Woo Kim",
-              "svs": 15.0,
-              "mkt": 0,
-              "units": 0.5,
-              "conf": 2,
-              "rat": "Si Woo Kim är en av SS:s top-7 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
-            },
-            {
-              "id": "auto-preview-w8",
-              "cat": "🤖 Outright (förhand)",
-              "sel": "Jacob Bridgeman",
-              "svs": 251.0,
-              "mkt": 0,
-              "units": 0.5,
-              "conf": 2,
-              "rat": "Jacob Bridgeman är en av SS:s top-8 favoriter pre-tournament (odds 251.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+              "rat": "Sam Burns är en av SS:s top-4 favoriter pre-tournament (odds 401.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
             }
           ]
         },
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:32:50+00:00",
-          "headline": "Burns och Scheffler delar spetsen – Young, Fitzpatrick och Schauffele hetsar på tre slag bakom",
+          "generatedAt": "2026-12-06T20:19:53+00:00",
+          "headline": "Scheffler dominerar på 19 slag under par – Young hänger på tre slag efter",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Sam Burns och Scottie Scheffler delar ledningen efter första omgången på tolv slag under par, två slag före Cameron Young, Matt Fitzpatrick och Xander Schauffele som jagade tätt bakom. Burns spelade en närmast felfri rond med konsekvent puttning, medan Scheffler visade stabilitet från tee trots att han inte dominerade lika tydligt som vanligt. Gapet till tredje-gruppen är marginellt — endast ett slag separerar de fem främsta — vilket indikerar att turneringen är långt ifrån avgjord efter dagen. Med flera världsslag i jakt och ett svårbedömt gräs på Albany som kan belöna både aggression och precision, väntar dramatiska positionsskiften framför allt fredagen."
+              "b": "Scottie Scheffler dominerar helt efter första omgången med imponerande 19 under par, tre slag före Cameron Young som ligger på andra plats. Scheffler har byggt ett komfortabelt försprång redan innan helgen, men Young tillsammans med Si Woo Kim på tredje plats håller sig inom räckhåll för ett potentiellt angrepp. Xander Schauffele och Sam Burns på delad fjärde plats på -13 återstår som de mest realistiska hoten, men Schefflers röda siffror talar sitt tydliga språk om vem som är favorit när spelet fortsätter."
             },
             {
               "icon": "list.number",
               "h": "Leaderboard live (R1)",
-              "b": "—  Sam Burns  -14\n—  Scottie Scheffler  -14\n—  Cameron Young  -13\n—  Matt Fitzpatrick  -13\n—  Xander Schauffele  -13\n—  Si Woo Kim  -12\n—  J.J. Spaun  -12\n—  Jacob Bridgeman  -8\n—  Ryan Gerard  -7\n—  Keegan Bradley  -6\n\nKälla: ESPN."
+              "b": "—  Scottie Scheffler  -19\n—  Cameron Young  -16\n—  Si Woo Kim  -15\n—  Xander Schauffele  -13\n—  Sam Burns  -13\n—  Jacob Bridgeman  -12\n—  J.J. Spaun  -12\n—  Matt Fitzpatrick  -12\n—  Michael Brennan  -10\n—  Ryan Gerard  -10\n\nKälla: ESPN."
             },
             {
               "icon": "scope",
               "h": "Spridning i toppen",
-              "b": "Topp 10 ligger inom 8 slag från ledaren. 7 spelare inom 3 slag — vinnar-poolen är bred."
+              "b": "Topp 10 ligger inom 9 slag från ledaren. 1 spelare inom 3 slag — vinnar-poolen är smal."
             },
             {
               "icon": "wave.3.right",
@@ -157,125 +117,125 @@
             {
               "id": "auto-r1-w1",
               "cat": "🤖 Vinnare (uppdaterad)",
-              "sel": "Sam Burns",
+              "sel": "Scottie Scheffler",
               "svs": 8.0,
               "mkt": 0,
               "units": 1.5,
               "conf": 3,
-              "rat": "Sam Burns leder fältet på -14 efter R1. Med 4 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 12-15% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
+              "rat": "Scottie Scheffler leder fältet på -19 efter R1. Med 4 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 12-15% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
             },
             {
               "id": "auto-r1-w2",
               "cat": "🤖 Vinnare (värde)",
-              "sel": "Cameron Young",
-              "svs": 12.0,
+              "sel": "Si Woo Kim",
+              "svs": 24.0,
               "mkt": 0,
               "units": 0.75,
               "conf": 2,
-              "rat": "Cameron Young ligger ett slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
+              "rat": "Si Woo Kim ligger 4 slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
             },
             {
               "id": "auto-r1-t5-1",
               "cat": "🤖 Topp 5",
-              "sel": "Scottie Scheffler",
-              "svs": 2.2,
+              "sel": "Cameron Young",
+              "svs": 3.1,
               "mkt": 0,
               "units": 1.5,
               "conf": 3,
-              "rat": "Scottie Scheffler (-14) sitter i topp-skiktet 0 slag (delar ledningen) bakom ledaren. Med 4 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+              "rat": "Cameron Young (-16) sitter i topp-skiktet 3 slag bakom ledaren. Med 4 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
             },
             {
               "id": "auto-r1-t5-3",
               "cat": "🤖 Topp 5",
-              "sel": "Matt Fitzpatrick",
-              "svs": 2.5,
+              "sel": "Xander Schauffele",
+              "svs": 4.0,
               "mkt": 0,
               "units": 1.5,
               "conf": 3,
-              "rat": "Matt Fitzpatrick (-13) sitter i topp-skiktet ett slag bakom ledaren. Med 4 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+              "rat": "Xander Schauffele (-13) sitter i topp-skiktet 6 slag bakom ledaren. Med 4 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
             },
             {
               "id": "auto-r1-t10-5",
-              "cat": "🤖 Topp 10",
-              "sel": "Si Woo Kim",
-              "svs": 2.2,
-              "mkt": 0,
-              "units": 1,
-              "conf": 3,
-              "rat": "Si Woo Kim (-12) ligger inom topp-10 just nu. Stark position att hålla över återstående 4 runda(or)."
-            },
-            {
-              "id": "auto-r1-t10-7",
               "cat": "🤖 Topp 10",
               "sel": "Jacob Bridgeman",
               "svs": 3.0,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Jacob Bridgeman (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 4 runda(or)."
+              "rat": "Jacob Bridgeman (-12) ligger inom topp-10 just nu. Stark position att hålla över återstående 4 runda(or)."
+            },
+            {
+              "id": "auto-r1-t10-7",
+              "cat": "🤖 Topp 10",
+              "sel": "Matt Fitzpatrick",
+              "svs": 3.0,
+              "mkt": 0,
+              "units": 1,
+              "conf": 3,
+              "rat": "Matt Fitzpatrick (-12) ligger inom topp-10 just nu. Stark position att hålla över återstående 4 runda(or)."
             },
             {
               "id": "auto-r1-t20-14",
               "cat": "🤖 Topp 20",
-              "sel": "Sepp Straka",
+              "sel": "Chris Gotterup",
               "svs": 2.5,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Sepp Straka (-4) på topp-20-gränsen. Med 4 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+              "rat": "Chris Gotterup (-2) på topp-20-gränsen. Med 4 runda(or) kvar krävs bara stabilitet för att hänga kvar."
             },
             {
               "id": "auto-r1-t20-18",
               "cat": "🤖 Topp 20",
-              "sel": "Akshay Bhatia",
+              "sel": "Robert MacIntyre",
               "svs": 2.5,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Akshay Bhatia (E) på topp-20-gränsen. Med 4 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+              "rat": "Robert MacIntyre (+5) på topp-20-gränsen. Med 4 runda(or) kvar krävs bara stabilitet för att hänga kvar."
             },
             {
               "id": "auto-r1-low",
               "cat": "🤖 Lägsta runda R2",
-              "sel": "Hideki Matsuyama",
+              "sel": "Keegan Bradley",
               "svs": 12.0,
               "mkt": 0,
               "units": 0.5,
               "conf": 2,
-              "rat": "Hideki Matsuyama (-5) spelar utan press och har taket att klippa en attack-runda. Stort longshot-pris för liten insats."
+              "rat": "Keegan Bradley (-6) spelar utan press och har taket att klippa en attack-runda. Stort longshot-pris för liten insats."
             },
             {
               "id": "auto-r1-bf",
               "cat": "🤖 Bogeyfri runda",
-              "sel": "Sam Burns",
+              "sel": "Scottie Scheffler",
               "svs": 5.5,
               "mkt": 0,
               "units": 0.5,
               "conf": 2,
-              "rat": "Sam Burns är en av få spelare med konsekventa rundor hittills — bogeyfri är en realistisk possibility. Liten insats, fin uppsida om approach-spelet håller."
+              "rat": "Scottie Scheffler är en av få spelare med konsekventa rundor hittills — bogeyfri är en realistisk possibility. Liten insats, fin uppsida om approach-spelet håller."
             }
           ]
         },
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:32:54+00:00",
-          "headline": "Burns och Scheffler delar spetsen – Young, Fitzpatrick och Schauffele hetsar på",
+          "generatedAt": "2026-12-06T20:19:56+00:00",
+          "headline": "Scheffler dominerar med 19 slag under par – Young hänger på tre slag efter",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Sam Burns och Scottie Scheffler delar ledningen efter två omgångar på fjorton under par, medan Cameron Young, Matt Fitzpatrick och Xander Schauffele ligger ett slag bakom och bildar en tätt pressande grupp. Båda ledarna har visat stabilt spel, men Scheffler är starkt favorit framöver givet hans säsong, medan Burns måste leverera under trycket på backdoor för att behålla positionen. Si Woo Kim och J.J. Spaun på tolv under par utgör en andra jaktkader med chans att komma tillbaka om ledarna sviktar, men spreaden återstår relativt tämpad och torsdagen kommer bli avgörande för att långt bak i fältet ska kunna greppa finalen."
+              "b": "Scottie Scheffler dominerar Hero World Challenge efter två rundor med imponerande 19 under par, tre slag före Cameron Young som håller sig på -16. Trots att turneringen är öppen för världseliten visar Scheffler varför han är återkommande favoritmarkör – han kombinerar konsekvent spel med en ledning som tillåter honom att administrera presttationen framåt. Young har potentialen att stänga gapet, men Si Woo Kim på -15 och Xander Schauffele tillsammans med Sam Burns på -13 behöver flera slag från Scheffler för att bli relevanta på söndagen."
             },
             {
               "icon": "list.number",
               "h": "Leaderboard live (R2)",
-              "b": "—  Sam Burns  -14\n—  Scottie Scheffler  -14\n—  Cameron Young  -13\n—  Matt Fitzpatrick  -13\n—  Xander Schauffele  -13\n—  Si Woo Kim  -12\n—  J.J. Spaun  -12\n—  Jacob Bridgeman  -8\n—  Ryan Gerard  -7\n—  Keegan Bradley  -6\n\nKälla: ESPN."
+              "b": "—  Scottie Scheffler  -19\n—  Cameron Young  -16\n—  Si Woo Kim  -15\n—  Xander Schauffele  -13\n—  Sam Burns  -13\n—  Jacob Bridgeman  -12\n—  J.J. Spaun  -12\n—  Matt Fitzpatrick  -12\n—  Michael Brennan  -10\n—  Ryan Gerard  -10\n\nKälla: ESPN."
             },
             {
               "icon": "scope",
               "h": "Spridning i toppen",
-              "b": "Topp 10 ligger inom 8 slag från ledaren. 7 spelare inom 3 slag — vinnar-poolen är bred."
+              "b": "Topp 10 ligger inom 9 slag från ledaren. 1 spelare inom 3 slag — vinnar-poolen är smal."
             },
             {
               "icon": "wave.3.right",
@@ -288,125 +248,125 @@
             {
               "id": "auto-r2-w1",
               "cat": "🤖 Vinnare (uppdaterad)",
-              "sel": "Sam Burns",
+              "sel": "Scottie Scheffler",
               "svs": 5.0,
               "mkt": 0,
               "units": 1.5,
               "conf": 3,
-              "rat": "Sam Burns leder fältet på -14 efter R2. Med 3 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 20-25% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
+              "rat": "Scottie Scheffler leder fältet på -19 efter R2. Med 3 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 20-25% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
             },
             {
               "id": "auto-r2-w2",
               "cat": "🤖 Vinnare (värde)",
-              "sel": "Cameron Young",
-              "svs": 7.5,
+              "sel": "Si Woo Kim",
+              "svs": 15.0,
               "mkt": 0,
               "units": 0.75,
               "conf": 2,
-              "rat": "Cameron Young ligger ett slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
+              "rat": "Si Woo Kim ligger 4 slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
             },
             {
               "id": "auto-r2-t5-1",
               "cat": "🤖 Topp 5",
-              "sel": "Scottie Scheffler",
-              "svs": 2.2,
+              "sel": "Cameron Young",
+              "svs": 3.1,
               "mkt": 0,
               "units": 1.5,
               "conf": 3,
-              "rat": "Scottie Scheffler (-14) sitter i topp-skiktet 0 slag (delar ledningen) bakom ledaren. Med 3 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+              "rat": "Cameron Young (-16) sitter i topp-skiktet 3 slag bakom ledaren. Med 3 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
             },
             {
               "id": "auto-r2-t5-3",
               "cat": "🤖 Topp 5",
-              "sel": "Matt Fitzpatrick",
-              "svs": 2.5,
+              "sel": "Xander Schauffele",
+              "svs": 4.0,
               "mkt": 0,
               "units": 1.5,
               "conf": 3,
-              "rat": "Matt Fitzpatrick (-13) sitter i topp-skiktet ett slag bakom ledaren. Med 3 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+              "rat": "Xander Schauffele (-13) sitter i topp-skiktet 6 slag bakom ledaren. Med 3 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
             },
             {
               "id": "auto-r2-t10-5",
-              "cat": "🤖 Topp 10",
-              "sel": "Si Woo Kim",
-              "svs": 2.2,
-              "mkt": 0,
-              "units": 1,
-              "conf": 3,
-              "rat": "Si Woo Kim (-12) ligger inom topp-10 just nu. Stark position att hålla över återstående 3 runda(or)."
-            },
-            {
-              "id": "auto-r2-t10-7",
               "cat": "🤖 Topp 10",
               "sel": "Jacob Bridgeman",
               "svs": 3.0,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Jacob Bridgeman (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 3 runda(or)."
+              "rat": "Jacob Bridgeman (-12) ligger inom topp-10 just nu. Stark position att hålla över återstående 3 runda(or)."
+            },
+            {
+              "id": "auto-r2-t10-7",
+              "cat": "🤖 Topp 10",
+              "sel": "Matt Fitzpatrick",
+              "svs": 3.0,
+              "mkt": 0,
+              "units": 1,
+              "conf": 3,
+              "rat": "Matt Fitzpatrick (-12) ligger inom topp-10 just nu. Stark position att hålla över återstående 3 runda(or)."
             },
             {
               "id": "auto-r2-t20-14",
               "cat": "🤖 Topp 20",
-              "sel": "Sepp Straka",
+              "sel": "Chris Gotterup",
               "svs": 2.5,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Sepp Straka (-4) på topp-20-gränsen. Med 3 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+              "rat": "Chris Gotterup (-2) på topp-20-gränsen. Med 3 runda(or) kvar krävs bara stabilitet för att hänga kvar."
             },
             {
               "id": "auto-r2-t20-18",
               "cat": "🤖 Topp 20",
-              "sel": "Akshay Bhatia",
+              "sel": "Robert MacIntyre",
               "svs": 2.5,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Akshay Bhatia (E) på topp-20-gränsen. Med 3 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+              "rat": "Robert MacIntyre (+5) på topp-20-gränsen. Med 3 runda(or) kvar krävs bara stabilitet för att hänga kvar."
             },
             {
               "id": "auto-r2-low",
               "cat": "🤖 Lägsta runda R3",
-              "sel": "Hideki Matsuyama",
+              "sel": "Keegan Bradley",
               "svs": 12.0,
               "mkt": 0,
               "units": 0.5,
               "conf": 2,
-              "rat": "Hideki Matsuyama (-5) spelar utan press och har taket att klippa en attack-runda. Stort longshot-pris för liten insats."
+              "rat": "Keegan Bradley (-6) spelar utan press och har taket att klippa en attack-runda. Stort longshot-pris för liten insats."
             },
             {
               "id": "auto-r2-bf",
               "cat": "🤖 Bogeyfri runda",
-              "sel": "Sam Burns",
+              "sel": "Scottie Scheffler",
               "svs": 5.5,
               "mkt": 0,
               "units": 0.5,
               "conf": 2,
-              "rat": "Sam Burns är en av få spelare med konsekventa rundor hittills — bogeyfri är en realistisk possibility. Liten insats, fin uppsida om approach-spelet håller."
+              "rat": "Scottie Scheffler är en av få spelare med konsekventa rundor hittills — bogeyfri är en realistisk possibility. Liten insats, fin uppsida om approach-spelet håller."
             }
           ]
         },
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:32:58+00:00",
-          "headline": "Burns och Scheffler delar täten – Young och Fitzpatrick håller på två slag",
+          "generatedAt": "2026-12-06T20:19:59+00:00",
+          "headline": "Scheffler joggar iväg – Young jagar tre slag bakom på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Sam Burns och Scottie Scheffler delar ledningen på -14 efter tre rundor, men fältet är tätt packerat med Cameron Young, Matt Fitzpatrick och Xander Schauffele bara ett slag bakom. Burns har visat konsekvent golf genom hela veckan och håller sig framme, medan Scheffler behöver en stark avslutande runda för att bryta den jämna topstriden. Si Woo Kim och J.J. Spaun på -12 är närmaste förföljare och har möjlighet att tränga in, men gapet på två slag till ledningen gör att även Young, Fitzpatrick och Schauffele är realistiska vinnare inför finaldagen."
+              "b": "Scottie Scheffler dominerar Hero World Challenge efter tredje omgången med en komfortabel trepoängers ledning över Cameron Young på minus 19. Schefflers konsekvent höga spelnivå under turnéringen ger honom ett påtagligt övertag framför ett jaktfält där Young är den enda realitiska utmanaren, medan Si Woo Kim på minus 15 ligger för långt efter för att utgöra ett direkt hot. Schauffele och Burns på minus 13 behöver en enastående avslutande runda för att kunna konkurrera om segern, men allt tyder på att detta blir Schefflers turnering att förlora framför finaldagen."
             },
             {
               "icon": "list.number",
               "h": "Leaderboard live (R3)",
-              "b": "—  Sam Burns  -14\n—  Scottie Scheffler  -14\n—  Cameron Young  -13\n—  Matt Fitzpatrick  -13\n—  Xander Schauffele  -13\n—  Si Woo Kim  -12\n—  J.J. Spaun  -12\n—  Jacob Bridgeman  -8\n—  Ryan Gerard  -7\n—  Keegan Bradley  -6\n\nKälla: ESPN."
+              "b": "—  Scottie Scheffler  -19\n—  Cameron Young  -16\n—  Si Woo Kim  -15\n—  Xander Schauffele  -13\n—  Sam Burns  -13\n—  Jacob Bridgeman  -12\n—  J.J. Spaun  -12\n—  Matt Fitzpatrick  -12\n—  Michael Brennan  -10\n—  Ryan Gerard  -10\n\nKälla: ESPN."
             },
             {
               "icon": "scope",
               "h": "Spridning i toppen",
-              "b": "Topp 10 ligger inom 8 slag från ledaren. 7 spelare inom 3 slag — vinnar-poolen är bred."
+              "b": "Topp 10 ligger inom 9 slag från ledaren. 1 spelare inom 3 slag — vinnar-poolen är smal."
             },
             {
               "icon": "wave.3.right",
@@ -419,125 +379,125 @@
             {
               "id": "auto-r3-w1",
               "cat": "🤖 Vinnare (uppdaterad)",
-              "sel": "Sam Burns",
+              "sel": "Scottie Scheffler",
               "svs": 2.5,
               "mkt": 0,
               "units": 1.5,
               "conf": 4,
-              "rat": "Sam Burns leder fältet på -14 efter R3. Med 2 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 40-50% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
+              "rat": "Scottie Scheffler leder fältet på -19 efter R3. Med 2 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 40-50% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
             },
             {
               "id": "auto-r3-w2",
               "cat": "🤖 Vinnare (värde)",
-              "sel": "Cameron Young",
-              "svs": 4.0,
+              "sel": "Si Woo Kim",
+              "svs": 7.5,
               "mkt": 0,
               "units": 0.75,
               "conf": 2,
-              "rat": "Cameron Young ligger ett slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
+              "rat": "Si Woo Kim ligger 4 slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
             },
             {
               "id": "auto-r3-t5-1",
               "cat": "🤖 Topp 5",
-              "sel": "Scottie Scheffler",
-              "svs": 1.7,
+              "sel": "Cameron Young",
+              "svs": 2.3,
               "mkt": 0,
               "units": 1.5,
               "conf": 4,
-              "rat": "Scottie Scheffler (-14) sitter i topp-skiktet 0 slag (delar ledningen) bakom ledaren. Med 2 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+              "rat": "Cameron Young (-16) sitter i topp-skiktet 3 slag bakom ledaren. Med 2 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
             },
             {
               "id": "auto-r3-t5-3",
               "cat": "🤖 Topp 5",
-              "sel": "Matt Fitzpatrick",
-              "svs": 1.9,
+              "sel": "Xander Schauffele",
+              "svs": 2.9,
               "mkt": 0,
               "units": 1.5,
               "conf": 4,
-              "rat": "Matt Fitzpatrick (-13) sitter i topp-skiktet ett slag bakom ledaren. Med 2 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+              "rat": "Xander Schauffele (-13) sitter i topp-skiktet 6 slag bakom ledaren. Med 2 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
             },
             {
               "id": "auto-r3-t10-5",
               "cat": "🤖 Topp 10",
-              "sel": "Si Woo Kim",
-              "svs": 1.6,
+              "sel": "Jacob Bridgeman",
+              "svs": 2.1,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Si Woo Kim (-12) ligger inom topp-10 just nu. Stark position att hålla över återstående 2 runda(or)."
+              "rat": "Jacob Bridgeman (-12) ligger inom topp-10 just nu. Stark position att hålla över återstående 2 runda(or)."
             },
             {
               "id": "auto-r3-t10-7",
               "cat": "🤖 Topp 10",
-              "sel": "Jacob Bridgeman",
-              "svs": 2.0,
+              "sel": "Matt Fitzpatrick",
+              "svs": 2.1,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Jacob Bridgeman (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 2 runda(or)."
+              "rat": "Matt Fitzpatrick (-12) ligger inom topp-10 just nu. Stark position att hålla över återstående 2 runda(or)."
             },
             {
               "id": "auto-r3-t20-14",
               "cat": "🤖 Topp 20",
-              "sel": "Sepp Straka",
-              "svs": 1.7,
-              "mkt": 0,
-              "units": 1,
-              "conf": 3,
-              "rat": "Sepp Straka (-4) på topp-20-gränsen. Med 2 runda(or) kvar krävs bara stabilitet för att hänga kvar."
-            },
-            {
-              "id": "auto-r3-t20-18",
-              "cat": "🤖 Topp 20",
-              "sel": "Akshay Bhatia",
+              "sel": "Chris Gotterup",
               "svs": 1.8,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Akshay Bhatia (E) på topp-20-gränsen. Med 2 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+              "rat": "Chris Gotterup (-2) på topp-20-gränsen. Med 2 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+            },
+            {
+              "id": "auto-r3-t20-18",
+              "cat": "🤖 Topp 20",
+              "sel": "Robert MacIntyre",
+              "svs": 1.8,
+              "mkt": 0,
+              "units": 1,
+              "conf": 3,
+              "rat": "Robert MacIntyre (+5) på topp-20-gränsen. Med 2 runda(or) kvar krävs bara stabilitet för att hänga kvar."
             },
             {
               "id": "auto-r3-low",
               "cat": "🤖 Lägsta runda R4",
-              "sel": "Hideki Matsuyama",
+              "sel": "Keegan Bradley",
               "svs": 12.0,
               "mkt": 0,
               "units": 0.5,
               "conf": 2,
-              "rat": "Hideki Matsuyama (-5) spelar utan press och har taket att klippa en attack-runda. Stort longshot-pris för liten insats."
+              "rat": "Keegan Bradley (-6) spelar utan press och har taket att klippa en attack-runda. Stort longshot-pris för liten insats."
             },
             {
               "id": "auto-r3-bf",
               "cat": "🤖 Bogeyfri runda",
-              "sel": "Sam Burns",
+              "sel": "Scottie Scheffler",
               "svs": 5.5,
               "mkt": 0,
               "units": 0.5,
               "conf": 2,
-              "rat": "Sam Burns är en av få spelare med konsekventa rundor hittills — bogeyfri är en realistisk possibility. Liten insats, fin uppsida om approach-spelet håller."
+              "rat": "Scottie Scheffler är en av få spelare med konsekventa rundor hittills — bogeyfri är en realistisk possibility. Liten insats, fin uppsida om approach-spelet håller."
             }
           ]
         },
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:01+00:00",
-          "headline": "Burns och Scheffler delar täten – Young, Fitzpatrick och Schauffele ett slag bakom",
+          "generatedAt": "2026-12-06T20:20:03+00:00",
+          "headline": "Scheffler springar ifrån på 19 slag under par – Young hänger på tre slag",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Sam Burns och Scottie Scheffler delar ledningen på 14 under par inför finaldagen, medan Cameron Young, Matt Fitzpatrick och Xander Schauffele ligger ett slag bakom och är väl placerade för en final push. Schemat är tätt mellan de tre chasers, men Youngs konsistens under turneringen gör honom till den mest skrämmande hot mot ledarna. Burns och Scheffler kommer behöva en stark avslutning för att hålla sitt försprång, då ungefär två slag separerar de båda från ett fem-sex spelares tätt paket som fortfarande kan blandas in på Augusta-lika gröna."
+              "b": "Scottie Scheffler dominerar från ledningen med 19 under par, tre slag före Cameron Young som håller sig stadigt på andraplats. Bakom de två amerikanska frontfigurerna finns ett tätt fält med Si Woo Kim på tredje plats på 15 under par, medan Xander Schauffele och Sam Burns ligger fyra respektive fem slag bakom ledaren. Scheffler behöver en fortsatt solid prestation på finalrundan för att säkra segern, men Young och Kim utgör ett verkligt hot om weltopledaren tappar fokus under slutspelet."
             },
             {
               "icon": "list.number",
               "h": "Leaderboard live (R4)",
-              "b": "—  Sam Burns  -14\n—  Scottie Scheffler  -14\n—  Cameron Young  -13\n—  Matt Fitzpatrick  -13\n—  Xander Schauffele  -13\n—  Si Woo Kim  -12\n—  J.J. Spaun  -12\n—  Jacob Bridgeman  -8\n—  Ryan Gerard  -7\n—  Keegan Bradley  -6\n\nKälla: ESPN."
+              "b": "—  Scottie Scheffler  -19\n—  Cameron Young  -16\n—  Si Woo Kim  -15\n—  Xander Schauffele  -13\n—  Sam Burns  -13\n—  Jacob Bridgeman  -12\n—  J.J. Spaun  -12\n—  Matt Fitzpatrick  -12\n—  Michael Brennan  -10\n—  Ryan Gerard  -10\n\nKälla: ESPN."
             },
             {
               "icon": "scope",
               "h": "Spridning i toppen",
-              "b": "Topp 10 ligger inom 8 slag från ledaren. 7 spelare inom 3 slag — vinnar-poolen är bred."
+              "b": "Topp 10 ligger inom 9 slag från ledaren. 1 spelare inom 3 slag — vinnar-poolen är smal."
             },
             {
               "icon": "wave.3.right",
@@ -550,102 +510,102 @@
             {
               "id": "auto-r4-w1",
               "cat": "🤖 Vinnare (uppdaterad)",
-              "sel": "Sam Burns",
+              "sel": "Scottie Scheffler",
               "svs": 1.5,
               "mkt": 0,
               "units": 1.5,
               "conf": 4,
-              "rat": "Sam Burns leder fältet på -14 efter R4. Med 1 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 70-85% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
+              "rat": "Scottie Scheffler leder fältet på -19 efter R4. Med 1 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 70-85% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
             },
             {
               "id": "auto-r4-w2",
               "cat": "🤖 Vinnare (värde)",
-              "sel": "Cameron Young",
-              "svs": 4.0,
+              "sel": "Si Woo Kim",
+              "svs": 4.5,
               "mkt": 0,
               "units": 0.75,
               "conf": 2,
-              "rat": "Cameron Young ligger ett slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
+              "rat": "Si Woo Kim ligger 4 slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
             },
             {
               "id": "auto-r4-t5-1",
               "cat": "🤖 Topp 5",
-              "sel": "Scottie Scheffler",
-              "svs": 1.7,
+              "sel": "Cameron Young",
+              "svs": 2.3,
               "mkt": 0,
               "units": 1.5,
               "conf": 4,
-              "rat": "Scottie Scheffler (-14) sitter i topp-skiktet 0 slag (delar ledningen) bakom ledaren. Med 1 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+              "rat": "Cameron Young (-16) sitter i topp-skiktet 3 slag bakom ledaren. Med 1 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
             },
             {
               "id": "auto-r4-t5-3",
               "cat": "🤖 Topp 5",
-              "sel": "Matt Fitzpatrick",
-              "svs": 1.9,
+              "sel": "Xander Schauffele",
+              "svs": 2.9,
               "mkt": 0,
               "units": 1.5,
               "conf": 4,
-              "rat": "Matt Fitzpatrick (-13) sitter i topp-skiktet ett slag bakom ledaren. Med 1 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+              "rat": "Xander Schauffele (-13) sitter i topp-skiktet 6 slag bakom ledaren. Med 1 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
             },
             {
               "id": "auto-r4-t10-5",
               "cat": "🤖 Topp 10",
-              "sel": "Si Woo Kim",
-              "svs": 1.6,
+              "sel": "Jacob Bridgeman",
+              "svs": 2.1,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Si Woo Kim (-12) ligger inom topp-10 just nu. Stark position att hålla över återstående 1 runda(or)."
+              "rat": "Jacob Bridgeman (-12) ligger inom topp-10 just nu. Stark position att hålla över återstående 1 runda(or)."
             },
             {
               "id": "auto-r4-t10-7",
               "cat": "🤖 Topp 10",
-              "sel": "Jacob Bridgeman",
-              "svs": 2.0,
+              "sel": "Matt Fitzpatrick",
+              "svs": 2.1,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Jacob Bridgeman (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 1 runda(or)."
+              "rat": "Matt Fitzpatrick (-12) ligger inom topp-10 just nu. Stark position att hålla över återstående 1 runda(or)."
             },
             {
               "id": "auto-r4-t20-14",
               "cat": "🤖 Topp 20",
-              "sel": "Sepp Straka",
-              "svs": 1.7,
-              "mkt": 0,
-              "units": 1,
-              "conf": 3,
-              "rat": "Sepp Straka (-4) på topp-20-gränsen. Med 1 runda(or) kvar krävs bara stabilitet för att hänga kvar."
-            },
-            {
-              "id": "auto-r4-t20-18",
-              "cat": "🤖 Topp 20",
-              "sel": "Akshay Bhatia",
+              "sel": "Chris Gotterup",
               "svs": 1.8,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Akshay Bhatia (E) på topp-20-gränsen. Med 1 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+              "rat": "Chris Gotterup (-2) på topp-20-gränsen. Med 1 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+            },
+            {
+              "id": "auto-r4-t20-18",
+              "cat": "🤖 Topp 20",
+              "sel": "Robert MacIntyre",
+              "svs": 1.8,
+              "mkt": 0,
+              "units": 1,
+              "conf": 3,
+              "rat": "Robert MacIntyre (+5) på topp-20-gränsen. Med 1 runda(or) kvar krävs bara stabilitet för att hänga kvar."
             },
             {
               "id": "auto-r4-low",
               "cat": "🤖 Lägsta runda R5",
-              "sel": "Hideki Matsuyama",
+              "sel": "Keegan Bradley",
               "svs": 12.0,
               "mkt": 0,
               "units": 0.5,
               "conf": 2,
-              "rat": "Hideki Matsuyama (-5) spelar utan press och har taket att klippa en attack-runda. Stort longshot-pris för liten insats."
+              "rat": "Keegan Bradley (-6) spelar utan press och har taket att klippa en attack-runda. Stort longshot-pris för liten insats."
             },
             {
               "id": "auto-r4-bf",
               "cat": "🤖 Bogeyfri runda",
-              "sel": "Sam Burns",
+              "sel": "Scottie Scheffler",
               "svs": 5.5,
               "mkt": 0,
               "units": 0.5,
               "conf": 2,
-              "rat": "Sam Burns är en av få spelare med konsekventa rundor hittills — bogeyfri är en realistisk possibility. Liten insats, fin uppsida om approach-spelet håller."
+              "rat": "Scottie Scheffler är en av få spelare med konsekventa rundor hittills — bogeyfri är en realistisk possibility. Liten insats, fin uppsida om approach-spelet håller."
             }
           ]
         }
@@ -665,108 +625,29 @@
         "picks": [
           {
             "name": "Scottie Scheffler",
-            "mu": -2.71,
+            "mu": -3.1,
             "muSource": "3r form 23% + baseline",
-            "completedScore": -14,
+            "completedScore": -19,
             "markets": {
               "win": {
-                "prob": 0.3075,
-                "fairOdds": 3.25,
-                "realSSOdds": 2.38,
-                "edgePct": -0.2681,
+                "prob": 0.7587,
+                "fairOdds": 1.32,
+                "realSSOdds": 1.02,
+                "edgePct": -0.2261,
                 "kellyFraction": 0.0,
                 "recommendedStakePct": 0.0,
                 "confidence": "Övervärderad"
               },
               "top5": {
-                "prob": 0.8769,
-                "fairOdds": 1.14,
-                "realSSOdds": 1.05,
-                "edgePct": -0.0793,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top10": {
-                "prob": 0.9989,
-                "fairOdds": 1.0,
-                "estimatedSSOdds": 0.9,
+                "prob": 0.9943,
+                "fairOdds": 1.01,
+                "estimatedSSOdds": 0.91,
                 "confidence": "Stark"
               },
-              "top20": {
+              "top10": {
                 "prob": 1.0,
                 "fairOdds": null,
                 "estimatedSSOdds": null,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Sam Burns",
-            "mu": -1.93,
-            "muSource": "3r form 23% + baseline",
-            "completedScore": -14,
-            "markets": {
-              "win": {
-                "prob": 0.2092,
-                "fairOdds": 4.78,
-                "realSSOdds": 5.0,
-                "edgePct": 0.046,
-                "kellyFraction": 0.0029,
-                "recommendedStakePct": 0.29,
-                "confidence": "Neutral"
-              },
-              "top5": {
-                "prob": 0.8157,
-                "fairOdds": 1.23,
-                "realSSOdds": 1.16,
-                "edgePct": -0.0538,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top10": {
-                "prob": 0.9978,
-                "fairOdds": 1.0,
-                "estimatedSSOdds": 0.9,
-                "confidence": "Stark"
-              },
-              "top20": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Matt Fitzpatrick",
-            "mu": -2.09,
-            "muSource": "3r form 23% + baseline",
-            "completedScore": -13,
-            "markets": {
-              "win": {
-                "prob": 0.1338,
-                "fairOdds": 7.47,
-                "realSSOdds": 8.0,
-                "edgePct": 0.0704,
-                "kellyFraction": 0.0025,
-                "recommendedStakePct": 0.25,
-                "confidence": "Bra läge"
-              },
-              "top5": {
-                "prob": 0.72,
-                "fairOdds": 1.39,
-                "realSSOdds": 1.35,
-                "edgePct": -0.028,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top10": {
-                "prob": 0.9956,
-                "fairOdds": 1.0,
-                "estimatedSSOdds": 0.9,
                 "confidence": "Stark"
               },
               "top20": {
@@ -779,30 +660,62 @@
           },
           {
             "name": "Cameron Young",
-            "mu": -2.08,
+            "mu": -2.31,
             "muSource": "3r form 23% + baseline",
-            "completedScore": -13,
+            "completedScore": -16,
             "markets": {
               "win": {
-                "prob": 0.129,
-                "fairOdds": 7.75,
-                "realSSOdds": 8.0,
-                "edgePct": 0.032,
-                "kellyFraction": 0.0011,
-                "recommendedStakePct": 0.11,
-                "confidence": "Neutral"
+                "prob": 0.1334,
+                "fairOdds": 7.5,
+                "realSSOdds": 13.0,
+                "edgePct": 0.7342,
+                "kellyFraction": 0.0153,
+                "recommendedStakePct": 1.53,
+                "confidence": "Spelvärt"
               },
               "top5": {
-                "prob": 0.7203,
-                "fairOdds": 1.39,
-                "realSSOdds": 1.3,
-                "edgePct": -0.0636,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
+                "prob": 0.8967,
+                "fairOdds": 1.12,
+                "estimatedSSOdds": 1.01,
+                "confidence": "Stark"
               },
               "top10": {
-                "prob": 0.9964,
+                "prob": 0.9987,
+                "fairOdds": 1.0,
+                "estimatedSSOdds": 0.9,
+                "confidence": "Stark"
+              },
+              "top20": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Si Woo Kim",
+            "mu": -1.94,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -15,
+            "markets": {
+              "win": {
+                "prob": 0.0598,
+                "fairOdds": 16.72,
+                "realSSOdds": 91.0,
+                "edgePct": 4.4418,
+                "kellyFraction": 0.0123,
+                "recommendedStakePct": 1.23,
+                "confidence": "Spelvärt"
+              },
+              "top5": {
+                "prob": 0.7817,
+                "fairOdds": 1.28,
+                "estimatedSSOdds": 1.15,
+                "confidence": "Stark"
+              },
+              "top10": {
+                "prob": 0.9963,
                 "fairOdds": 1.0,
                 "estimatedSSOdds": 0.9,
                 "confidence": "Stark"
@@ -822,27 +735,120 @@
             "completedScore": -13,
             "markets": {
               "win": {
-                "prob": 0.1128,
-                "fairOdds": 8.87,
-                "realSSOdds": 6.5,
-                "edgePct": -0.2668,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
+                "prob": 0.0148,
+                "fairOdds": 67.57,
+                "estimatedSSOdds": 60.81,
+                "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.6881,
-                "fairOdds": 1.45,
-                "realSSOdds": 1.25,
-                "edgePct": -0.1399,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
+                "prob": 0.5128,
+                "fairOdds": 1.95,
+                "estimatedSSOdds": 1.75,
+                "confidence": "Stark"
               },
               "top10": {
-                "prob": 0.9952,
-                "fairOdds": 1.0,
-                "estimatedSSOdds": 0.9,
+                "prob": 0.9781,
+                "fairOdds": 1.02,
+                "estimatedSSOdds": 0.92,
+                "confidence": "Stark"
+              },
+              "top20": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Sam Burns",
+            "mu": -1.85,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -13,
+            "markets": {
+              "win": {
+                "prob": 0.0143,
+                "fairOdds": 69.93,
+                "realSSOdds": 401.0,
+                "edgePct": 4.7343,
+                "kellyFraction": 0.003,
+                "recommendedStakePct": 0.3,
+                "confidence": "Spelvärt"
+              },
+              "top5": {
+                "prob": 0.5086,
+                "fairOdds": 1.97,
+                "estimatedSSOdds": 1.77,
+                "confidence": "Stark"
+              },
+              "top10": {
+                "prob": 0.9774,
+                "fairOdds": 1.02,
+                "estimatedSSOdds": 0.92,
+                "confidence": "Stark"
+              },
+              "top20": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Matt Fitzpatrick",
+            "mu": -2.01,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -12,
+            "markets": {
+              "win": {
+                "prob": 0.0071,
+                "fairOdds": 140.85,
+                "estimatedSSOdds": 126.77,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.3816,
+                "fairOdds": 2.62,
+                "estimatedSSOdds": 2.36,
+                "confidence": "Stark"
+              },
+              "top10": {
+                "prob": 0.9552,
+                "fairOdds": 1.05,
+                "estimatedSSOdds": 0.95,
+                "confidence": "Stark"
+              },
+              "top20": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Jacob Bridgeman",
+            "mu": -1.67,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -12,
+            "markets": {
+              "win": {
+                "prob": 0.0052,
+                "fairOdds": 192.31,
+                "estimatedSSOdds": 173.08,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.3307,
+                "fairOdds": 3.02,
+                "estimatedSSOdds": 2.72,
+                "confidence": "Stark"
+              },
+              "top10": {
+                "prob": 0.9442,
+                "fairOdds": 1.06,
+                "estimatedSSOdds": 0.95,
                 "confidence": "Stark"
               },
               "top20": {
@@ -860,103 +866,21 @@
             "completedScore": -12,
             "markets": {
               "win": {
-                "prob": 0.0539,
-                "fairOdds": 18.55,
-                "realSSOdds": 13.0,
-                "edgePct": -0.2993,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
+                "prob": 0.0049,
+                "fairOdds": 204.08,
+                "estimatedSSOdds": 183.67,
+                "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.5298,
-                "fairOdds": 1.89,
-                "realSSOdds": 1.54,
-                "edgePct": -0.1841,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
+                "prob": 0.3503,
+                "fairOdds": 2.85,
+                "estimatedSSOdds": 2.56,
+                "confidence": "Stark"
               },
               "top10": {
-                "prob": 0.9844,
-                "fairOdds": 1.02,
-                "estimatedSSOdds": 0.92,
-                "confidence": "Stark"
-              },
-              "top20": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Si Woo Kim",
-            "mu": -1.71,
-            "muSource": "3r form 23% + baseline",
-            "completedScore": -12,
-            "markets": {
-              "win": {
-                "prob": 0.0516,
-                "fairOdds": 19.38,
-                "realSSOdds": 15.0,
-                "edgePct": -0.226,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top5": {
-                "prob": 0.5186,
-                "fairOdds": 1.93,
-                "realSSOdds": 1.63,
-                "edgePct": -0.1547,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top10": {
-                "prob": 0.9861,
-                "fairOdds": 1.01,
-                "estimatedSSOdds": 0.91,
-                "confidence": "Stark"
-              },
-              "top20": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Jacob Bridgeman",
-            "mu": -1.36,
-            "muSource": "3r form 23% + baseline",
-            "completedScore": -8,
-            "markets": {
-              "win": {
-                "prob": 0.0015,
-                "fairOdds": 666.67,
-                "realSSOdds": 251.0,
-                "edgePct": -0.6235,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top5": {
-                "prob": 0.0688,
-                "fairOdds": 14.53,
-                "realSSOdds": 7.5,
-                "edgePct": -0.484,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top10": {
-                "prob": 0.7707,
-                "fairOdds": 1.3,
-                "estimatedSSOdds": 1.17,
+                "prob": 0.9495,
+                "fairOdds": 1.05,
+                "estimatedSSOdds": 0.95,
                 "confidence": "Stark"
               },
               "top20": {
@@ -969,33 +893,91 @@
           },
           {
             "name": "Ryan Gerard",
-            "mu": -1.2,
+            "mu": -1.43,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -10,
+            "markets": {
+              "win": {
+                "prob": 0.0011,
+                "fairOdds": 909.09,
+                "estimatedSSOdds": 818.18,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.1128,
+                "fairOdds": 8.87,
+                "estimatedSSOdds": 7.98,
+                "confidence": "Jämn"
+              },
+              "top10": {
+                "prob": 0.8025,
+                "fairOdds": 1.25,
+                "estimatedSSOdds": 1.12,
+                "confidence": "Stark"
+              },
+              "top20": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Michael Brennan",
+            "mu": -1.48,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -10,
+            "markets": {
+              "win": {
+                "prob": 0.0007,
+                "fairOdds": 1428.57,
+                "estimatedSSOdds": 1285.71,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.1182,
+                "fairOdds": 8.46,
+                "estimatedSSOdds": 7.61,
+                "confidence": "Jämn"
+              },
+              "top10": {
+                "prob": 0.7996,
+                "fairOdds": 1.25,
+                "estimatedSSOdds": 1.12,
+                "confidence": "Stark"
+              },
+              "top20": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Sepp Straka",
+            "mu": -0.97,
             "muSource": "3r form 23% + baseline",
             "completedScore": -7,
             "markets": {
               "win": {
-                "prob": 0.0003,
-                "fairOdds": 3333.33,
-                "realSSOdds": 501.0,
-                "edgePct": -0.8497,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
+                "prob": 0.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0329,
-                "fairOdds": 30.4,
-                "realSSOdds": 13.0,
-                "edgePct": -0.5723,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
+                "prob": 0.008,
+                "fairOdds": 125.0,
+                "estimatedSSOdds": 112.5,
+                "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.6049,
-                "fairOdds": 1.65,
-                "estimatedSSOdds": 1.48,
-                "confidence": "Stark"
+                "prob": 0.2939,
+                "fairOdds": 3.4,
+                "estimatedSSOdds": 3.06,
+                "confidence": "Lutar"
               },
               "top20": {
                 "prob": 1.0,
@@ -1012,95 +994,22 @@
             "completedScore": -6,
             "markets": {
               "win": {
-                "prob": 0.0002,
-                "fairOdds": 5000.0,
-                "estimatedSSOdds": 4500.0,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0099,
-                "fairOdds": 101.01,
-                "realSSOdds": 23.0,
-                "edgePct": -0.7723,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top10": {
-                "prob": 0.389,
-                "fairOdds": 2.57,
-                "estimatedSSOdds": 2.31,
-                "confidence": "Stark"
-              },
-              "top20": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Michael Brennan",
-            "mu": -1.18,
-            "muSource": "3r form 23% + baseline",
-            "completedScore": -6,
-            "markets": {
-              "win": {
-                "prob": 0.0002,
-                "fairOdds": 5000.0,
-                "estimatedSSOdds": 4500.0,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0116,
-                "fairOdds": 86.21,
-                "realSSOdds": 21.0,
-                "edgePct": -0.7564,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
-              },
-              "top10": {
-                "prob": 0.4678,
-                "fairOdds": 2.14,
-                "estimatedSSOdds": 1.93,
-                "confidence": "Stark"
-              },
-              "top20": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Hideki Matsuyama",
-            "mu": -0.97,
-            "muSource": "3r form 23% + baseline",
-            "completedScore": -5,
-            "markets": {
-              "win": {
                 "prob": 0.0,
                 "fairOdds": null,
                 "estimatedSSOdds": null,
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0038,
-                "fairOdds": 263.16,
-                "realSSOdds": 34.0,
-                "edgePct": -0.8708,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
+                "prob": 0.0026,
+                "fairOdds": 384.62,
+                "estimatedSSOdds": 346.16,
+                "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.2945,
-                "fairOdds": 3.4,
-                "estimatedSSOdds": 3.06,
-                "confidence": "Lutar"
+                "prob": 0.1569,
+                "fairOdds": 6.37,
+                "estimatedSSOdds": 5.73,
+                "confidence": "Jämn"
               },
               "top20": {
                 "prob": 1.0,
@@ -1112,9 +1021,9 @@
           },
           {
             "name": "Tom Kim",
-            "mu": -0.9,
+            "mu": -0.98,
             "muSource": "3r form 23% + baseline",
-            "completedScore": -4,
+            "completedScore": -5,
             "markets": {
               "win": {
                 "prob": 0.0,
@@ -1123,19 +1032,16 @@
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0019,
-                "fairOdds": 526.32,
-                "realSSOdds": 67.0,
-                "edgePct": -0.8727,
-                "kellyFraction": 0.0,
-                "recommendedStakePct": 0.0,
-                "confidence": "Övervärderad"
+                "prob": 0.0014,
+                "fairOdds": 714.29,
+                "estimatedSSOdds": 642.86,
+                "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.174,
-                "fairOdds": 5.75,
-                "estimatedSSOdds": 5.17,
-                "confidence": "Jämn"
+                "prob": 0.1025,
+                "fairOdds": 9.76,
+                "estimatedSSOdds": 8.78,
+                "confidence": "Svag"
               },
               "top20": {
                 "prob": 1.0,
@@ -1147,9 +1053,9 @@
           },
           {
             "name": "Rickie Fowler",
-            "mu": -0.66,
+            "mu": -0.59,
             "muSource": "3r form 23% + baseline",
-            "completedScore": -4,
+            "completedScore": -3,
             "markets": {
               "win": {
                 "prob": 0.0,
@@ -1158,16 +1064,16 @@
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0005,
-                "fairOdds": 2000.0,
-                "estimatedSSOdds": 1800.0,
+                "prob": 0.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
                 "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.1546,
-                "fairOdds": 6.47,
-                "estimatedSSOdds": 5.82,
-                "confidence": "Jämn"
+                "prob": 0.0227,
+                "fairOdds": 44.05,
+                "estimatedSSOdds": 39.64,
+                "confidence": "Svag"
               },
               "top20": {
                 "prob": 1.0,
@@ -1178,10 +1084,10 @@
             }
           },
           {
-            "name": "Sepp Straka",
-            "mu": -0.74,
+            "name": "Chris Gotterup",
+            "mu": -1.02,
             "muSource": "3r form 23% + baseline",
-            "completedScore": -4,
+            "completedScore": -2,
             "markets": {
               "win": {
                 "prob": 0.0,
@@ -1190,16 +1096,80 @@
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0012,
-                "fairOdds": 833.33,
-                "estimatedSSOdds": 750.0,
+                "prob": 0.0002,
+                "fairOdds": 5000.0,
+                "estimatedSSOdds": 4500.0,
                 "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.1635,
-                "fairOdds": 6.12,
-                "estimatedSSOdds": 5.51,
-                "confidence": "Jämn"
+                "prob": 0.0118,
+                "fairOdds": 84.75,
+                "estimatedSSOdds": 76.28,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Hideki Matsuyama",
+            "mu": -0.74,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -2,
+            "markets": {
+              "win": {
+                "prob": 0.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0001,
+                "fairOdds": 10000.0,
+                "estimatedSSOdds": 9000.0,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0105,
+                "fairOdds": 95.24,
+                "estimatedSSOdds": 85.72,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 1.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Akshay Bhatia",
+            "mu": -0.34,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": 2,
+            "markets": {
+              "win": {
+                "prob": 0.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0002,
+                "fairOdds": 5000.0,
+                "estimatedSSOdds": 4500.0,
+                "confidence": "Svag"
               },
               "top20": {
                 "prob": 1.0,
@@ -1228,9 +1198,9 @@
                 "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.0017,
-                "fairOdds": 588.24,
-                "estimatedSSOdds": 529.42,
+                "prob": 0.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
                 "confidence": "Svag"
               },
               "top20": {
@@ -1243,9 +1213,9 @@
           },
           {
             "name": "Robert MacIntyre",
-            "mu": -0.46,
+            "mu": -0.31,
             "muSource": "3r form 23% + baseline",
-            "completedScore": 3,
+            "completedScore": 5,
             "markets": {
               "win": {
                 "prob": 0.0,
@@ -1260,9 +1230,9 @@
                 "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.0002,
-                "fairOdds": 5000.0,
-                "estimatedSSOdds": 4500.0,
+                "prob": 0.0,
+                "fairOdds": null,
+                "estimatedSSOdds": null,
                 "confidence": "Svag"
               },
               "top20": {
@@ -1275,9 +1245,9 @@
           },
           {
             "name": "Tiger Woods",
-            "mu": 2.46,
+            "mu": 2.69,
             "muSource": "3r form 23% + baseline",
-            "completedScore": 9,
+            "completedScore": 12,
             "markets": {
               "win": {
                 "prob": 0.0,
@@ -1295,70 +1265,6 @@
                 "prob": 0.0,
                 "fairOdds": null,
                 "estimatedSSOdds": null,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Akshay Bhatia",
-            "mu": -0.65,
-            "muSource": "OWGR-points",
-            "completedScore": 0,
-            "markets": {
-              "win": {
-                "prob": 0.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.0102,
-                "fairOdds": 98.04,
-                "estimatedSSOdds": 88.24,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 1.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Chris Gotterup",
-            "mu": -1.13,
-            "muSource": "OWGR-points",
-            "completedScore": 0,
-            "markets": {
-              "win": {
-                "prob": 0.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0,
-                "fairOdds": null,
-                "estimatedSSOdds": null,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.0145,
-                "fairOdds": 68.97,
-                "estimatedSSOdds": 62.07,
                 "confidence": "Svag"
               },
               "top20": {
@@ -1374,223 +1280,187 @@
           "win": [
             {
               "name": "Scottie Scheffler",
-              "prob": 0.3075,
-              "fairOdds": 3.25,
+              "prob": 0.7587,
+              "fairOdds": 1.32,
               "confidence": "Övervärderad",
-              "realSSOdds": 2.38,
-              "edgePct": -0.2681,
+              "realSSOdds": 1.02,
+              "edgePct": -0.2261,
               "kellyFraction": 0.0,
               "recommendedStakePct": 0.0
-            },
-            {
-              "name": "Sam Burns",
-              "prob": 0.2092,
-              "fairOdds": 4.78,
-              "confidence": "Neutral",
-              "realSSOdds": 5.0,
-              "edgePct": 0.046,
-              "kellyFraction": 0.0029,
-              "recommendedStakePct": 0.29
-            },
-            {
-              "name": "Matt Fitzpatrick",
-              "prob": 0.1338,
-              "fairOdds": 7.47,
-              "confidence": "Bra läge",
-              "realSSOdds": 8.0,
-              "edgePct": 0.0704,
-              "kellyFraction": 0.0025,
-              "recommendedStakePct": 0.25
             },
             {
               "name": "Cameron Young",
-              "prob": 0.129,
-              "fairOdds": 7.75,
-              "confidence": "Neutral",
-              "realSSOdds": 8.0,
-              "edgePct": 0.032,
-              "kellyFraction": 0.0011,
-              "recommendedStakePct": 0.11
-            },
-            {
-              "name": "Xander Schauffele",
-              "prob": 0.1128,
-              "fairOdds": 8.87,
-              "confidence": "Övervärderad",
-              "realSSOdds": 6.5,
-              "edgePct": -0.2668,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            },
-            {
-              "name": "J.J. Spaun",
-              "prob": 0.0539,
-              "fairOdds": 18.55,
-              "confidence": "Övervärderad",
+              "prob": 0.1334,
+              "fairOdds": 7.5,
+              "confidence": "Spelvärt",
               "realSSOdds": 13.0,
-              "edgePct": -0.2993,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
+              "edgePct": 0.7342,
+              "kellyFraction": 0.0153,
+              "recommendedStakePct": 1.53
             },
             {
               "name": "Si Woo Kim",
-              "prob": 0.0516,
-              "fairOdds": 19.38,
-              "confidence": "Övervärderad",
-              "realSSOdds": 15.0,
-              "edgePct": -0.226,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
+              "prob": 0.0598,
+              "fairOdds": 16.72,
+              "confidence": "Spelvärt",
+              "realSSOdds": 91.0,
+              "edgePct": 4.4418,
+              "kellyFraction": 0.0123,
+              "recommendedStakePct": 1.23
+            },
+            {
+              "name": "Xander Schauffele",
+              "prob": 0.0148,
+              "fairOdds": 67.57,
+              "confidence": "Svag",
+              "estimatedSSOdds": 60.81
+            },
+            {
+              "name": "Sam Burns",
+              "prob": 0.0143,
+              "fairOdds": 69.93,
+              "confidence": "Spelvärt",
+              "realSSOdds": 401.0,
+              "edgePct": 4.7343,
+              "kellyFraction": 0.003,
+              "recommendedStakePct": 0.3
+            },
+            {
+              "name": "Matt Fitzpatrick",
+              "prob": 0.0071,
+              "fairOdds": 140.85,
+              "confidence": "Svag",
+              "estimatedSSOdds": 126.77
             },
             {
               "name": "Jacob Bridgeman",
-              "prob": 0.0015,
-              "fairOdds": 666.67,
-              "confidence": "Övervärderad",
-              "realSSOdds": 251.0,
-              "edgePct": -0.6235,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
+              "prob": 0.0052,
+              "fairOdds": 192.31,
+              "confidence": "Svag",
+              "estimatedSSOdds": 173.08
+            },
+            {
+              "name": "J.J. Spaun",
+              "prob": 0.0049,
+              "fairOdds": 204.08,
+              "confidence": "Svag",
+              "estimatedSSOdds": 183.67
             }
           ],
           "top5": [
             {
               "name": "Scottie Scheffler",
-              "prob": 0.8769,
-              "fairOdds": 1.14,
-              "confidence": "Övervärderad",
-              "realSSOdds": 1.05,
-              "edgePct": -0.0793,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            },
-            {
-              "name": "Sam Burns",
-              "prob": 0.8157,
-              "fairOdds": 1.23,
-              "confidence": "Övervärderad",
-              "realSSOdds": 1.16,
-              "edgePct": -0.0538,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            },
-            {
-              "name": "Cameron Young",
-              "prob": 0.7203,
-              "fairOdds": 1.39,
-              "confidence": "Övervärderad",
-              "realSSOdds": 1.3,
-              "edgePct": -0.0636,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            },
-            {
-              "name": "Matt Fitzpatrick",
-              "prob": 0.72,
-              "fairOdds": 1.39,
-              "confidence": "Övervärderad",
-              "realSSOdds": 1.35,
-              "edgePct": -0.028,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            },
-            {
-              "name": "Xander Schauffele",
-              "prob": 0.6881,
-              "fairOdds": 1.45,
-              "confidence": "Övervärderad",
-              "realSSOdds": 1.25,
-              "edgePct": -0.1399,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            },
-            {
-              "name": "J.J. Spaun",
-              "prob": 0.5298,
-              "fairOdds": 1.89,
-              "confidence": "Övervärderad",
-              "realSSOdds": 1.54,
-              "edgePct": -0.1841,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            },
-            {
-              "name": "Si Woo Kim",
-              "prob": 0.5186,
-              "fairOdds": 1.93,
-              "confidence": "Övervärderad",
-              "realSSOdds": 1.63,
-              "edgePct": -0.1547,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            },
-            {
-              "name": "Jacob Bridgeman",
-              "prob": 0.0688,
-              "fairOdds": 14.53,
-              "confidence": "Övervärderad",
-              "realSSOdds": 7.5,
-              "edgePct": -0.484,
-              "kellyFraction": 0.0,
-              "recommendedStakePct": 0.0
-            }
-          ],
-          "top10": [
-            {
-              "name": "Scottie Scheffler",
-              "prob": 0.9989,
-              "fairOdds": 1.0,
-              "confidence": "Stark",
-              "estimatedSSOdds": 0.9
-            },
-            {
-              "name": "Sam Burns",
-              "prob": 0.9978,
-              "fairOdds": 1.0,
-              "confidence": "Stark",
-              "estimatedSSOdds": 0.9
-            },
-            {
-              "name": "Cameron Young",
-              "prob": 0.9964,
-              "fairOdds": 1.0,
-              "confidence": "Stark",
-              "estimatedSSOdds": 0.9
-            },
-            {
-              "name": "Matt Fitzpatrick",
-              "prob": 0.9956,
-              "fairOdds": 1.0,
-              "confidence": "Stark",
-              "estimatedSSOdds": 0.9
-            },
-            {
-              "name": "Xander Schauffele",
-              "prob": 0.9952,
-              "fairOdds": 1.0,
-              "confidence": "Stark",
-              "estimatedSSOdds": 0.9
-            },
-            {
-              "name": "Si Woo Kim",
-              "prob": 0.9861,
+              "prob": 0.9943,
               "fairOdds": 1.01,
               "confidence": "Stark",
               "estimatedSSOdds": 0.91
             },
             {
+              "name": "Cameron Young",
+              "prob": 0.8967,
+              "fairOdds": 1.12,
+              "confidence": "Stark",
+              "estimatedSSOdds": 1.01
+            },
+            {
+              "name": "Si Woo Kim",
+              "prob": 0.7817,
+              "fairOdds": 1.28,
+              "confidence": "Stark",
+              "estimatedSSOdds": 1.15
+            },
+            {
+              "name": "Xander Schauffele",
+              "prob": 0.5128,
+              "fairOdds": 1.95,
+              "confidence": "Stark",
+              "estimatedSSOdds": 1.75
+            },
+            {
+              "name": "Sam Burns",
+              "prob": 0.5086,
+              "fairOdds": 1.97,
+              "confidence": "Stark",
+              "estimatedSSOdds": 1.77
+            },
+            {
+              "name": "Matt Fitzpatrick",
+              "prob": 0.3816,
+              "fairOdds": 2.62,
+              "confidence": "Stark",
+              "estimatedSSOdds": 2.36
+            },
+            {
               "name": "J.J. Spaun",
-              "prob": 0.9844,
+              "prob": 0.3503,
+              "fairOdds": 2.85,
+              "confidence": "Stark",
+              "estimatedSSOdds": 2.56
+            },
+            {
+              "name": "Jacob Bridgeman",
+              "prob": 0.3307,
+              "fairOdds": 3.02,
+              "confidence": "Stark",
+              "estimatedSSOdds": 2.72
+            }
+          ],
+          "top10": [
+            {
+              "name": "Scottie Scheffler",
+              "prob": 1.0,
+              "fairOdds": null,
+              "confidence": "Stark",
+              "estimatedSSOdds": null
+            },
+            {
+              "name": "Cameron Young",
+              "prob": 0.9987,
+              "fairOdds": 1.0,
+              "confidence": "Stark",
+              "estimatedSSOdds": 0.9
+            },
+            {
+              "name": "Si Woo Kim",
+              "prob": 0.9963,
+              "fairOdds": 1.0,
+              "confidence": "Stark",
+              "estimatedSSOdds": 0.9
+            },
+            {
+              "name": "Xander Schauffele",
+              "prob": 0.9781,
               "fairOdds": 1.02,
               "confidence": "Stark",
               "estimatedSSOdds": 0.92
             },
             {
-              "name": "Jacob Bridgeman",
-              "prob": 0.7707,
-              "fairOdds": 1.3,
+              "name": "Sam Burns",
+              "prob": 0.9774,
+              "fairOdds": 1.02,
               "confidence": "Stark",
-              "estimatedSSOdds": 1.17
+              "estimatedSSOdds": 0.92
+            },
+            {
+              "name": "Matt Fitzpatrick",
+              "prob": 0.9552,
+              "fairOdds": 1.05,
+              "confidence": "Stark",
+              "estimatedSSOdds": 0.95
+            },
+            {
+              "name": "J.J. Spaun",
+              "prob": 0.9495,
+              "fairOdds": 1.05,
+              "confidence": "Stark",
+              "estimatedSSOdds": 0.95
+            },
+            {
+              "name": "Jacob Bridgeman",
+              "prob": 0.9442,
+              "fairOdds": 1.06,
+              "confidence": "Stark",
+              "estimatedSSOdds": 0.95
             }
           ],
           "top20": [
@@ -1602,6 +1472,27 @@
               "estimatedSSOdds": null
             },
             {
+              "name": "Cameron Young",
+              "prob": 1.0,
+              "fairOdds": null,
+              "confidence": "Stark",
+              "estimatedSSOdds": null
+            },
+            {
+              "name": "Si Woo Kim",
+              "prob": 1.0,
+              "fairOdds": null,
+              "confidence": "Stark",
+              "estimatedSSOdds": null
+            },
+            {
+              "name": "Xander Schauffele",
+              "prob": 1.0,
+              "fairOdds": null,
+              "confidence": "Stark",
+              "estimatedSSOdds": null
+            },
+            {
               "name": "Sam Burns",
               "prob": 1.0,
               "fairOdds": null,
@@ -1616,14 +1507,7 @@
               "estimatedSSOdds": null
             },
             {
-              "name": "Cameron Young",
-              "prob": 1.0,
-              "fairOdds": null,
-              "confidence": "Stark",
-              "estimatedSSOdds": null
-            },
-            {
-              "name": "Xander Schauffele",
+              "name": "Jacob Bridgeman",
               "prob": 1.0,
               "fairOdds": null,
               "confidence": "Stark",
@@ -1635,59 +1519,11 @@
               "fairOdds": null,
               "confidence": "Stark",
               "estimatedSSOdds": null
-            },
-            {
-              "name": "Si Woo Kim",
-              "prob": 1.0,
-              "fairOdds": null,
-              "confidence": "Stark",
-              "estimatedSSOdds": null
-            },
-            {
-              "name": "Jacob Bridgeman",
-              "prob": 1.0,
-              "fairOdds": null,
-              "confidence": "Stark",
-              "estimatedSSOdds": null
             }
           ],
           "cut": []
         },
-        "topEdges": [
-          {
-            "name": "Matt Fitzpatrick",
-            "market": "win",
-            "prob": 0.1338,
-            "fairOdds": 7.47,
-            "realSSOdds": 8.0,
-            "edgePct": 0.0704,
-            "kellyFraction": 0.0025,
-            "recommendedStakePct": 0.25,
-            "confidence": "Bra läge"
-          },
-          {
-            "name": "Sam Burns",
-            "market": "win",
-            "prob": 0.2092,
-            "fairOdds": 4.78,
-            "realSSOdds": 5.0,
-            "edgePct": 0.046,
-            "kellyFraction": 0.0029,
-            "recommendedStakePct": 0.29,
-            "confidence": "Neutral"
-          },
-          {
-            "name": "Cameron Young",
-            "market": "win",
-            "prob": 0.129,
-            "fairOdds": 7.75,
-            "realSSOdds": 8.0,
-            "edgePct": 0.032,
-            "kellyFraction": 0.0011,
-            "recommendedStakePct": 0.11,
-            "confidence": "Neutral"
-          }
-        ]
+        "topEdges": []
       }
     },
     {
@@ -1706,13 +1542,13 @@
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:07+00:00",
-          "headline": "Jag kan tyvärr inte skriva rubriken utan att se fältlistan från ESPN som du hänvisar till. Kan du dela de första 15 namn som är listade? Då kan jag skriva en konkret och kraftfull rubrik för Stakbrons Golf Odds.",
+          "generatedAt": "2026-12-06T20:20:08+00:00",
+          "headline": "Q-School-dramaturgin väntar: Här kämpar 156 golfare om framtiden på PGA Tour",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "# PGA Tour Q-School – Vägen till drömmen\n\nPGA Tour Q-School är golf-världens mest intensiva kvalificeringstävling, där ett begränsat antal spelares säkrar sina Tour-kort för nästa säsong. Även utan svenska namn i toppen av fältlistan är detta en turnering värd att följa – här möts hungriga Korn Ferry Tour-spelare, utländska talanger och veteraner som behöver få sitt spel på rätt spår. Med tanke på att endast topp 30 från serien säkrar sitt framtida Tour-kort handlar det om högsta möjliga press och fokuserad golf under flera rundor. Håll särskilt koll på hur de mest konstanta spelarna från Korn Ferry Tour hanterar övergångspresset, då mental styrka ofta skiljer vinnarna från resten i dessa omständigheter."
+              "b": "# PGA Tour Q-School – Vägen till drömmen\n\nPGA Tour Q-School är återigen här och för många golfare blir detta sejouren för att slå sig in på världens mest prestigefulla tour. Utan svenska namn i det relevanta fältet ligger fokus på att identifiera vilka som har mognat från Korn Ferry Tour och andra vägar för att klara den tuffa kvalificeringsprocessen. Det gäller att följa vem som håller nerverna i schack under de mentalt påfrestande rundorna – detta är inte bara golf om teknik, utan ett riktigt mentalt krig där erfarenhet från tidigare försök ofta spelar en stor roll. Väl värt att notera är vilka namn som dyker upp här och sedan hittar vägen till en PGA Tour-karriär."
             },
             {
               "icon": "flag.fill",
@@ -1751,13 +1587,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:11+00:00",
-          "headline": "Thitikul krossar CME-finalen – Stark in på elfte plats med -16",
+          "generatedAt": "2026-12-06T20:20:12+00:00",
+          "headline": "Thitikul dominerar Tour Championship – Stark slutar på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med slutsumman -24, två slag före Aki Iwai som avslutade på -22. Thailändskan förlängde sitt grepp om LPGA:s världstopp genom konsekvent spel under hela veckan, medan Nelly Kord följde på tredje plats vid -20. Maja Stark slutade en stark elfte plats på -16, vilket placerar henne väl in i slutserien av LPGA-säsongen och återspeglar en stabil prestationsform från den svenska golfern."
+              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med ett övertygande två slag före närmaste förföljare Aki Iwai, som från Japan levererade en solid insats på -22. Nelly Kord etablerade sig som tredjetoppad på -20, men det var Thitikuls konsistens genom hela veckan som gjorde skillnaden. Svenska Maja Stark slutade på en respektabel elfte plats med -16, vilket placerar henne i en större grupp av spelares på samma poäng där flera japaner, sydkoreaner och thailändare fyller positionerna."
             },
             {
               "icon": "list.number",
@@ -1887,13 +1723,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:14+00:00",
-          "headline": "Thitikul vinner på -24 – Stark nionde med -16",
+          "generatedAt": "2026-12-06T20:20:15+00:00",
+          "headline": "Thitikul dominerar CME-finalen – Stark elfte på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship genom att avsluta på -24, två slag före Aki Iwai som slutade på -22. Thitikul höll kontrollen under hela veckan och visade stabiliteten som förväntas av världens främsta spelare. Maja Stark representerade Sverige väl med en elfonda plats på -16, vilket placerar henne bland eliten på LPGA Tour denna säsong, medan amerikanskan Nelly Korda rundade av på tredje plats med -20 efter en solid prestationstävling där flera japanska och sydkoreanska spelare också ställde till det för toppfavoriterna."
+              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med ett övertygande fyra slag före närmaste förföljare Aki Iwai, vilket motsvarar en dominant prestationsikon för den thailändske spelaren. Nelly Kord placerade sig på tredje plats två slag bakom Iwai, medan flera spelare kämpade om positioner runt -19 till -16. Maja Stark representerade Sverige väl och slutade på elfte plats med -16, vilket placerade henne bland världens bästa i ett starkt fält."
             },
             {
               "icon": "list.number",
@@ -2023,13 +1859,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:18+00:00",
-          "headline": "Thitikul dominerar på -24 – Stark i topp tolv på -16",
+          "generatedAt": "2026-12-06T20:20:18+00:00",
+          "headline": "Thitikul dominerar CME-finalen – Stark slutar elfte på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med slutresultatet -24, två slag före japanskan Aki Iwai, och etablerade därmed sin överlägsenhet på LPGA Tour denna säsong. Nelly Kord följde på tredje plats på -20, men kunde inte matcha Thitikuls konsistens under fyra rundor. Maja Stark avslutade starkt och placerade sig elfte på -16, vilket är ett solidt resultat för svenskan i ett av säsongens viktigaste slutspel."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship genom att avsluta på -24, två slag före japanskan Aki Iwai som tog andraplats. Thitikuls överlägsenhet framför konkurrenterna illustreras genom att tredjeplaceringen Nelly Kord landade fyra slag bakom vinnaren. Maja Stark slutade elfte på -16, vilket representerar en solidi prestation för svenskan i ett starkt internationellt fält där asiatiska spelare tog upp fyra av de fem främsta positionerna."
             },
             {
               "icon": "list.number",
@@ -2159,13 +1995,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:20+00:00",
-          "headline": "Thitikul dominerar CME-finalen – Stark slutar på -16 i topp 12",
+          "generatedAt": "2026-12-06T20:20:21+00:00",
+          "headline": "Thitikul dominerar Tour Championship – Stark slutar stark på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med ett övertygande slag på -24, två slag före japanskan Aki Iwai som slutade på -22. Nelly Kord håll tredjeplats på -20, medan flera spelare kämpade för placeringar längre ner på leaderboarden. Maja Stark avslutade på en elfte plats med -16, vilket representerar ett solidt resultat för svenskan i ett starkt internationellt fält dominerat av asiatiska spelare."
+              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med ett övertygande fyra slag före silvermedaljösen Aki Iwai, en dominant prestation från thailändaren som skiljde sig tydligt från övriga täten. Nelly Kord slutade två slag bakom Iwai på tredje plats, medan ett tätt fält av amerikanska, asiatiska och sydkoreanska spelare kämpade om placeringar längre ner på leaderboarden. Maja Stark representerade svenskt gott på elfte plats med totalt -16, vilket placerade henne bland de bättre resultatmakarna i ett starkt internationellt fält där asiatiska spelare dominerade toppen."
             },
             {
               "icon": "list.number",
@@ -2310,13 +2146,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:23+00:00",
-          "headline": "Niemann och Hisatsune delar segern – Noren långt bak på Australian Open",
+          "generatedAt": "2026-12-06T20:20:24+00:00",
+          "headline": "Niemann och Hisatsune delar segern – Noren och Söderberg långt bakom i Australien",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Joaquín Niemann från Chile delar ledningen tillsammans med Japans Ryo Hisatsune på 14 under par efter en stark avslutande runda, medan australiensaren Min Woo Lee följer endast ett slag bakom. Alex Noren levererade en solid prestation och slutade delad 14:e plats på åtta under par, vilket placerar honom bland de bättre resultat från svenska perspektiv i detta starkt besat fält. Niemann och Hisatsune var identiska i resultat men Niemann hämtade segern efter en stark finish, vilket vittnar om mental styrka under slutspelet på Kingston Heath."
+              "b": "Joaquín Niemann från Chile kröntes till vinnare efter en tvåkampsfinale med japanen Ryo Hisatsune, båda på -14. Niemann visade större stabilitet under slutspurten där Hisatsune kunde inte hålla samma nivå trots att australiern Min Woo Lee (-13) gjorde ett starkt försök från jaktsitsen. Alex Noren levererade en anständig insats på hemmaplan för svenska delen, slutade delad 14:e på -8, medan lagkamraterna Söderberg och Wallin inte nådde topp 15 i australensiska premiärtävlingen."
             },
             {
               "icon": "list.number",
@@ -2446,13 +2282,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:27+00:00",
-          "headline": "Niemann och Hisatsune delar segern – Noren knackad långt bak",
+          "generatedAt": "2026-12-06T20:20:28+00:00",
+          "headline": "Niemann och Hisatsune delar segern – svenska duo långt bakom på Australian Open",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Joaquín Niemann från Chile delar ledarposition med Japans Ryo Hisatsune på 14 under par efter en tävling där australiensarna dominerade med flera spelare i toppen. Min Woo Lee på tredje plats tre slag efter ledarna utgör huvudhotet, medan Marc Leishman försöker hämta upp från fyra under par tillbaka. Alex Noren var svenskens enda representant i topplaceringarna och slutade delad 14:e på 8 under par, vilket placerar honom långt från striden om titeln."
+              "b": "Joaquín Niemann från Chile slutade tävlingen i delad ledning på 14 slag under par tillsammans med japanen Ryo Hisatsune, medan australiern Min Woo Lee följde på endast ett slag bakom. Niemann och Hisatsune var något oense på final round, men ingen av dem kunde bryta ifrån varandra helt och hållet. Alex Noren var den ende svensken som nådde topp 20, då han delade 14:e plats på åtta slag under par – en anständig prestation men långt från att kunna utmana ledarna."
             },
             {
               "icon": "list.number",
@@ -2582,13 +2418,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:30+00:00",
-          "headline": "Niemann och Hisatsune delar segern – svenskaloppar långt bakom",
+          "generatedAt": "2026-12-06T20:20:31+00:00",
+          "headline": "Niemann och Hisatsune delar segern – Noren långt bak på Australian Open",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Joaquín Niemann och Ryo Hisatsune delade segern efter ett tight avslut på -14, medan australierna dominerade leaderboarden med tre representanter på de översta placeringarna. Alex Noren slutade på delad 14:e plats med -8, vilket var den bästa svenska prestationen i ett fält där varken Söderberg eller Wallin etablerade sig bland resultatets topp. Niemann:s och Hisatsunes jämna slutsats följde ett klassiskt mönster för majörtournéer där precision på de sista hålen avgjorde, med Australian Opens hemmaplan-fördelar för spelarna från kontinenten väl synliga genom hela leaderboarden."
+              "b": "Joaquín Niemann från Chile delar ledningen tillsammans med japanen Ryo Hisatsune på 14 under par efter ett påfrestande slutspel. Niemann visade stabilitet genom hela turneringen medan Hisatsune gjordes ett starkt avslutande för att nå tätgruppen. Alex Noren var den enda svenska representanten i topp 15 och slutade på delsiffran åtta under par, sex slag bakom ledningen. Min Woo Lee från Australien ligger på en tredjeplats endast ett slag bakom ledarna, men Niemanns och Hisatsunes konsistens gjorde skillnaden i ett omöjligt spel för chasergruppen att ta in."
             },
             {
               "icon": "list.number",
@@ -2718,13 +2554,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:33+00:00",
-          "headline": "Niemann och Hisatsune delar Australian Open – Noren långt efter på hemmaplan",
+          "generatedAt": "2026-12-06T20:20:34+00:00",
+          "headline": "Niemann och Hisatsune delar segern – Noren långt bak på Australian Open",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Joaquín Niemann och Ryo Hisatsune delade segern på 14 slag under par efter en jämn avslutning på Australian Open, där båda spelarna visade stabilitet över fyra rundor. Min Woo Lee höll sig nära ledningen på 13 slag under par, men kunde inte minska gapet på slutsträckan. Alex Noren slutade starkt bland svenska representanter och placerade sig i delad elfte plats på 8 slag under par, vilket var den bästa svenska prestationen i turneringen."
+              "b": "Joaquín Niemann från Chile delar ledningen tillsammans med japanens Ryo Hisatsune på 14 under par efter en intensiv slutomgång, där båda spelade felutsatt golf utan några större misstag. Min Woo Lee från Australien ligger ett slag bakom på tredje plats och utgör det lokala favorithotet, medan australierna Marc Leishman och Elvis Smylie på tolfte respektive elfte under par fortfarande hade möjligheter att påverka resultatet. Alex Noren kvalificerade sig in i topp 15 på åtta under par och representerar svenskt deltagande på en respektabel nivå trots att han inte nådde toppen av leaderboarden, medan lagkamraterna Sebastian Söderberg och Adam Wallin inte lyckades ranka sig till samma höjder."
             },
             {
               "icon": "list.number",
@@ -2869,13 +2705,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:36+00:00",
-          "headline": "Puig slutar på -8 och kniper Nedbank Golf Challenge – Lagergren utanför topplaceringarna",
+          "generatedAt": "2026-12-06T20:20:38+00:00",
+          "headline": "Puig stoppade Rose – Lagergren missade topp tio på Nedbank",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "David Puig från Spanien tog överraskande segern med åtta slag under par, två slag före engelsmannen Justin Rose. Puig höll en stabil prestation genom hela veckan och lyckades hålla undan en stark jaktgrupp där nederländaren Joost Luiten slutade trea på sex slag under par. Joakim Lagergren representerade Sverige men nådde inte topp 20-placeringen, medan Kristoffer Reitan från Norge gjorde ett starkt slutspurt för att dela femteplatsen på fyra slag under par."
+              "b": "David Puig tog överlägset segern på Nedbank Golf Challenge med åtta under par, två slag före engelsmannen Justin Rose som slutade på sju under. Puig höll en stabil prestation under hela veckan utan några större svackor, medan Rose gjorde en sen spurt men fick inte helt ikapp. En stor jaktgrupp på fyra under par eller bättre pressade från tredje plats och nedåt, med holländaren Joost Luiten på sex under som bästa challenger. Joakim Lagergren representerade Sverige men nådde inte topp-15-placeringen denna gång."
             },
             {
               "icon": "list.number",
@@ -3005,13 +2841,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:39+00:00",
-          "headline": "Puig slutar på -8 och kniper Nedbank-segern före Rose på -7",
+          "generatedAt": "2026-12-06T20:20:41+00:00",
+          "headline": "Puig dominerar Nedbank – Lagergren utanför topplaceringen på South African soil",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "David Puig tog en överlägsen seger med åtta slag under par, två slag före Justin Rose som slutade tvåa. Spanjoren dominerade turneringen genomgående och lämnade inget åt slumpen på slutrakan. Joost Luiten kompletterar topptrioen sex slag under par, medan flera amerikanska och brittiska namn som Bryson DeChambeau, Wyndham Clark och Ewen Ferguson delade placeringarna runt par eller något under. Joakim Lagergren och övriga svenska deltagare kom inte upp i resultatlistans topp, vilket gör Nedbank Golf Challenge till en klart dominerad händelse för den katalanske vinnaren."
+              "b": "David Puig från Spanien tog överlag kontrollen över Nedbank Golf Challenge med en slutresultat på åtta under par, en stroke före engelsmannen Justin Rose. Puig kombinerade konsekvent spel med några avgörande birdies under sluttävlingen, medan Rose höll sig tätt på och pressade hela vägen fram. Bakom toppduon fanns ett tätt fält med sex spelare på minus fyra, anförda av nederländaren Joost Luiten på sex under par, där amerikanen Bryson DeChambeau återigen visade konkurrenskraft på europisk gräs. Joakim Lagergren hade en tävling utan större genomslag och slutade långt efter vinnaren."
             },
             {
               "icon": "list.number",
@@ -3141,13 +2977,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:42+00:00",
-          "headline": "Puig jaggar in -8-seger – Lagergren utanför topplaceringen",
+          "generatedAt": "2026-12-06T20:20:45+00:00",
+          "headline": "Puig slutar på -8 och vinner – Lagergren missade topp 10",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "David Puig segrade i Nedbank Golf Challenge med åtta slag under par, två slag före engelsmannen Justin Rose som slutade på -7. Luiten från Nederländerna fullföljade podiet på -6, medan ett påfallande stort fält av tävlande delade fjärde plats på -4, bland dem Bryson DeChambeau och världsranglistefemman Wyndham Clark. Joakim Lagergren hade ingen framträdande placering i finalen och representerade på så vis den svenska närvaron utan att påverka topplaceringar på DP World Tour-tävlingen."
+              "b": "David Puig tog en välförtjänt seger på Nedbank Golf Challenge efter att ha dominerat leaderboarden med åtta under par, två slag före engelsmannen Justin Rose. En femtioelitgrupp med förvånansvärt många namn på endast fyra under par – DeChambeau, Ferguson och andra etablerade spelare – visar att banan bjöd motstånd och att Puigs konsistens skilde honom från konkurrenterna. Joakim Lagergren, som var i svenska fältets enda representant, nådde inte topp 15 och lämnade därmed ingen större avtryck på turneringen som avslutade en viktig etapp på DP World Tour."
             },
             {
               "icon": "list.number",
@@ -3277,13 +3113,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:45+00:00",
-          "headline": "Puig solär på georgiska kursen – Lagergren saknas i topp tolv",
+          "generatedAt": "2026-12-06T20:20:48+00:00",
+          "headline": "Puig kammade hem Nedbank – Rose -7, Lagergren saknas i topp tolv",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "David Puig behöll ledningen från start till mål och vann Nedbank Golf Challenge med ett slag före Justin Rose, som håll sig konsekvent nära toppen genom hela veckan. En femtionitio stark jaktkamp utvecklades bakom de två ledarna, där flera spelare pressade hårt från mitten av leaderboarden – särskilt Joost Luiten som slutade tre slag efter vinnaren. Joakim Lagergren fick inte fotfästet i den här veckan och återvänder utan ett topplacering på DP World Tours tävlingsserie."
+              "b": "David Puig från Spanien tog överraskande segern med åtta under par, två slag före engelsmannen Justin Rose som slutade på sju under. Puig höll sig framme under hele veckan utan att någon av favoriterna – DeChambeau, Clark och Ferguson inkluderat – lyckades montera ett tillräckligt starkt slutspurt för att hota segern. Joakim Lagergren representerade Sverige men hamnade utanför de femton bästa placeringarna i ett fält där toppresultaten var måttliga totalt sett."
             },
             {
               "icon": "list.number",
@@ -3428,13 +3264,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:49+00:00",
+          "generatedAt": "2026-12-06T20:20:51+00:00",
           "headline": "Von Dellingshausen vinner Australian PGA – Noren stark trea på -13",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nicolai von Dellingshausen från Tyskland tog hem BMW Australian PGA Championship efter ett starkt slutspel med slutresultatet -16, två slag före dansk-australiensiska jagaren Nicolai Højgaard och australiern Haydn Barron som båda avslutade på -14. Alex Noren levererade en solid prestation och delade sjunde plats på -13, vilket ger honom och DP World Tour ett positivt resultat att bygga vidare på inför kommande tävlingar. Von Dellingshausens konstanta spel under veckan i Queensland räckte för att hålla förföljarna på respektabelt avstånd och säkra segern med en väl samordnad performance på både drive och greens."
+              "b": "Nicolai von Dellingshausen från Tyskland vann Australian PGA Championship med två slag före en tredelad andraplats där dansken Nicolai Højgaard, australiern Haydn Barron och thailändingens Kiradech Aphibarnrat delade på -14. Alex Noren levererade en solid prestation och slutade delad åttonde på -13, vilket placerar honom bland de bättre resultaten för svenska spelare i turneringen. Von Dellingshausen höll sig konsekvent framme under helgen och skilde sig från konkurrenterna genom att undvika större misstag ned på målrakan."
             },
             {
               "icon": "list.number",
@@ -3564,13 +3400,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:52+00:00",
-          "headline": "Von Dellingshausen vinner Australian PGA – Noren -13 på delad sjunde",
+          "generatedAt": "2026-12-06T20:20:54+00:00",
+          "headline": "Von Dellingshausen segrar i Australien – Noren delad sjua på -13",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nicolai von Dellingshausen från Tyskland tog BMW Australian PGA Championship med två slags marginal framför en tätt samlad förföljargruppa, där dansken Nicolai Højgaard och australiensaren Haydn Barron delade andraplats på -14. Von Dellingshausens konstanta spel löd honom att hålla försprånget genom finalen, medan flera utmanare aldrig lyckades prestera tillräckligt konsekvent för att hota ledningen. Alex Noren slutade på delad åttondeplats på -13, vilket placerar svensken acceptabelt men långt bakom vinnaren i en turnering där det långt innan slut var klart att von Dellingshausen hade för mycket kvalitet för konkurrenterna."
+              "b": "Nicolai von Dellingshausen från Tyskland vann BMW Australian PGA Championship med två slag före en tredelad andra plats. Den tyske spelaren höll fokus genom finalen och levererade den mest konsistenta prestationen över 72 hålen. Alex Noren slutade delad åttonde på -13, vilket representerar en solid topp-10-placering för svensken på DP World Tour, medan Sebastian Söderberg inte nådde topplaceringen i det tätt sammansatta starfältet."
             },
             {
               "icon": "list.number",
@@ -3700,13 +3536,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:56+00:00",
-          "headline": "Von Dellingshausen vinner Australian PGA – Noren stark trea på -13",
+          "generatedAt": "2026-12-06T20:20:57+00:00",
+          "headline": "Von Dellingshausen segrar – Noren delar sjunde på -13 i Australien",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nicolai von Dellingshausen från Tyskland tog segern med 16 under par, två slag före förföljarna Nicolai Højgaard, Haydn Barron och Kiradech Aphibarnrat. Alex Noren levererade en solid prestation och delade sjunde plats på 13 under par, vilket placerar honom bland tävlingens bättre resultat trots att det räckte för att hamna fyra slag bakom vinnaren. Höjgaards tvåa tillsammans med årets form från Von Dellingshausen visar på stark europeisk konkurrens på det australiensiska gräset, medan Noren bekräftar sin ståndpunkt som etablerad kraft på DP World Tour."
+              "b": "Nicolai von Dellingshausen från Tyskland tog en övertygande seger med två slag före Danmark Nicolai Højgaard och australiensaren Haydn Barron på tretton under par. Von Dellingshausen höll kontrollen genom hela veckan och visade stabila prestationer som räckte för att hålla jägarpack på distans. Alex Noren slutade som bäst placerad svensk på delad sjätte plats på tretton under par, vilket utgör ett solitt resultat från svenska sidan trots att han inte helt klarade av att stänga gapet till ledningen på finaldagen."
             },
             {
               "icon": "list.number",
@@ -3836,13 +3672,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-06T15:33:59+00:00",
-          "headline": "Von Dellingshausen vinner Australian PGA – Noren på delad fjärde",
+          "generatedAt": "2026-12-06T20:21:00+00:00",
+          "headline": "Von Dellingshausen stoppar Højgaard – Noren delad sjua på Australian PGA",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Nicolai von Dellingshausen från Tyskland tog hem BMW Australian PGA Championship efter ett starkslut, två slag före förföljarna Nicolai Højgaard, Haydn Barron och Kiradech Aphibarnrat som alla slutade på -14. Alex Noren levererade en solid prestations och slutade delad åttonde på -13, vilket vittnar om att svensken höll ett jämnt spelnivå under veckan. Von Dellingshausens två-slags marginal mot det tätt packade jagarfältet reflekterar en väl kontrollerads avslutning när det spelade mest, medan Noren saknade det ytterligare lilla som krävdes för att utmana om en topplacering på denna starkt besatta DP World Tour-tävling."
+              "b": "Nicolai von Dellingshausen från Tyskland vann BMW Australian PGA Championship med två slag före förföljarna, en dominerad slutspurt som byggde på solid slagplay under hela veckan. I kampen om andraplats låg tre spelare på -14, där dansken Nicolai Højgaard och australiensaren Haydn Barron pressade hårdast. Alex Noren slutade starkt på -13 och delade femteplats, en solid prestationen som placerade honom bland de bättre europiska aktörerna i startfältet."
             },
             {
               "icon": "list.number",
@@ -3987,13 +3823,13 @@
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-12-06T15:34:02+00:00",
-          "headline": "Jag kan tyvärr inte se fältlistan från ESPN som du refererar till. Kan du dela den med mig så jag kan skriva en konkret rubrik baserad på spelarna som deltar?",
+          "generatedAt": "2026-12-06T20:21:04+00:00",
+          "headline": "Utan fältlistan kan jag inte skriva en specifik rubrik. Kan du dela de första 15 spelarna från ESPN så skapar jag en kraftfull rubrik med ett konkret namn och vinkeln till tävlingen.",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "# AfrAsia Bank Mauritius Open – Förhandsanalys\n\nDP World Tour gästar återigen det afrikanska övärldet när tävlingen sparkas igång på Mauritius, en klassisk försöksarena för högklassig golfkaliber. Favoritlestan toppas av etablerade namn som Rory McIlroy och Jon Rahm, två spelare som söker bekräftelse efter ett ojämnt höstår på världstouren. Utan svenska representanter i elitfältet ligger fokus på hur de långväga resenärerna hanterar den tropiska klimatutmaningen och vad som vanligtvis blir ett välutvecklat slagspel-dominerat fält."
+              "b": "# AfrAsia Bank Mauritius Open – Förhandsanalys\n\nDP World Tours besök på Mauritius lockar ett starkt internationellt startfält utan svenska representanter av högre rang. Turneringen erbjuder en intressant blandning av etablerade europeiska namn och hungrande spelare från längre ner på ranking, där förutsättningarna på den lokala banan blir helt avgörande. Vädret och banans tillstånd under denna tid på året är faktorer värda att följa noga, då afrikaniska förhållanden ofta skapar ojämna spelbetingelser mellan rundorna. Favoriterna återfinns bland spelarna med tidigare DP World Tour-vinnerskaper, men turneringen har historiskt premierats många överraskningar."
             },
             {
               "icon": "flag.fill",
