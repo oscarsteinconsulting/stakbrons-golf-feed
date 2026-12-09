@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:37:54+00:00",
+  "generatedAt": "2026-12-09T05:32:23+00:00",
   "tournaments": [
     {
       "id": "live-pga-tour-q-school-presented-by-korn-ferry",
@@ -12,18 +12,18 @@
       "yards": 0,
       "statusDetail": "Thu, December 9th at 12:00 AM EST",
       "status": "upcoming",
-      "currentRound": 0,
+      "currentRound": 1,
       "reports": {
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-12-09T03:37:58+00:00",
-          "headline": "Svärd söker PGA-tour-kort på Q-School – svenskens sista försök detta år",
+          "generatedAt": "2026-12-09T05:32:27+00:00",
+          "headline": "Svärd jagar PGA-kortet – Q-School blir svenska drömmen på Korn Ferry Tour",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "**PGA Tour Q-School: Svenska chanser i klassificeringsmötet**\n\nDaniel Svärd toppar de svenska intressena på tolfte plats i ett fält dominererat av amerikanska spelare, medan Pontus Nyholm saknas från topp-20-listan. Q-School är klassificeringsmötet där golfens hungriga aspiranter kämpar om Tour-kort för nästa säsong, och Svärd har redan visat konkurrenskraft genom att hamna högt i seedningen. Amerikanska etablissemang som Kevin Tway och Peter Malnati gör starkt ifrån sig på papperet, men på en sådan här arena är stabilitet och mental styrka ofta viktigare än rankingpositioner – värt att notera är också den argentinska duon Cocha och Tosti, som båda visar växande form i Korn Ferry Tour. För svenska intressenters del handlar det framför allt om Svärds förmåga att hålla fokus under ett klassificeringsmöte där varje slag väger tungt."
+              "b": "PGA Tour Q-School är starskuddet för spelarnas sista chans att säkra fullt tour-kort för nästa säsong, och fältlistan domineras av amerikanska namn med några intressanta internationella profiler. Sverige representeras av Daniel Svärd på en imponerande 12:e plats och Pontus Nyholm längre ned, två spelare som båda behöver en stark prestations för att nå sitt mål. Kevin Tway och Peter Malnati toppar seedelistan, men i ett format där konsistens över flera rundor väger tungt är det ofta en eller två överraskningar som lyckas ta sig igenom – värt att följa på både Svärd och Nyholm för att se hur de hanterar pressuren när det gäller mest."
             },
             {
               "icon": "flag.fill",
@@ -44,6 +44,117 @@
               "icon": "wave.3.right",
               "h": "Auto-genererat",
               "b": "Förhandsrapport genereras automatiskt så fort en tävling är inom en vecka från start. Rubrik och reportage skrivs av Claude. Spelen baseras på fältöversikt — odds är indikativa och måste verifieras mot Svenska Spel innan spel."
+            }
+          ],
+          "top5": [],
+          "bets": [
+            {
+              "id": "auto-preview-w1",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Chris Kirk",
+              "svs": 17.0,
+              "mkt": 0,
+              "units": 1.0,
+              "conf": 3,
+              "rat": "Chris Kirk är en av SS:s top-1 favoriter pre-tournament (odds 17.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w2",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Max McGreevy",
+              "svs": 17.0,
+              "mkt": 0,
+              "units": 1.0,
+              "conf": 3,
+              "rat": "Max McGreevy är en av SS:s top-2 favoriter pre-tournament (odds 17.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w3",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Yusaku Hosono",
+              "svs": 23.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Yusaku Hosono är en av SS:s top-3 favoriter pre-tournament (odds 23.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w4",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Neal Shipley",
+              "svs": 23.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Neal Shipley är en av SS:s top-4 favoriter pre-tournament (odds 23.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w5",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Nick Gabrelcik",
+              "svs": 23.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Nick Gabrelcik är en av SS:s top-5 favoriter pre-tournament (odds 23.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w6",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Sanghee Lee",
+              "svs": 29.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Sanghee Lee är en av SS:s top-6 favoriter pre-tournament (odds 29.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w7",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Rico Hoey",
+              "svs": 29.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Rico Hoey är en av SS:s top-7 favoriter pre-tournament (odds 29.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w8",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Adrien Dumont de Chassart",
+              "svs": 29.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Adrien Dumont de Chassart är en av SS:s top-8 favoriter pre-tournament (odds 29.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            }
+          ]
+        },
+        "torsdag": {
+          "kind": "daily",
+          "locked": false,
+          "generatedAt": "2026-12-09T05:32:30+00:00",
+          "headline": "Inför torsdag (R1): Chris Kirk, Max McGreevy, Neal Shipley toppar oddsen — lägg spelen innan utslag",
+          "insights": [
+            {
+              "icon": "clock",
+              "h": "Innan utslag",
+              "b": "Rundan teear av senare idag. Oddsen nedan är Svenska Spels förhandspriser (via Kambi) — lägg dina spel nu, rapporten fylls på med live leaderboard när rundan startar."
+            },
+            {
+              "icon": "star.fill",
+              "h": "Svenska Spels favoriter (vinnare)",
+              "b": "17.00  Chris Kirk\n17.00  Max McGreevy\n23.00  Neal Shipley\n23.00  Nick Gabrelcik\n23.00  Yusaku Hosono\n29.00  Adrien Dumont de Chassart"
+            },
+            {
+              "icon": "flag.fill",
+              "h": "🇸🇪 Svenskkollen",
+              "b": "2 svenska kvar i fältet.\n\n—  Daniel Svärd  E\n—  Pontus Nyholm  E"
+            },
+            {
+              "icon": "wave.3.right",
+              "h": "Auto-genererat",
+              "b": "Pre-round-rapport — genereras på morgonen innan rundan teear av så att du hinner lägga spel. Se Edge-sektionen för modellens picks mot Svenska Spels riktiga odds. Verifiera alltid linjen hos SS."
             }
           ],
           "top5": [],
@@ -2663,13 +2774,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:09+00:00",
-          "headline": "Scheffler dominerar Hawaii – Young tvåa två slag bakom",
+          "generatedAt": "2026-12-09T05:32:35+00:00",
+          "headline": "Scheffler dominerar Hero World Challenge – två slag före Young på -22",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Scottie Scheffler dominerade Hero World Challenge med en överlägsen två slag ledning före Cameron Young på -22 respektive -20. Schefflers fasthet under hela tävlingen – två slag före trean som delades av Si Woo Kim, Xander Schauffele och Sam Burns på -14 – visar på en konsekvent prestation snarare än ett segerrus på slutomgången. Fitzpatrick och Spaun rundade topplaceringarna på -13, men gapet till ledningen var för stort för någon påtaglig slutspurt när Scheffler väl hade etablerat sitt försprång."
+              "b": "Scottie Scheffler dominerade Hero World Challenge med två slag före Cameron Young på totalt 22 under par, vilket vittnar om ett flertal stabila rundor och konsekvent spel från världsettans sida. Tredjeplats delades mellan Si Woo Kim, Xander Schauffele och Sam Burns på 14 under par, men gapet ner till femteplats var alltför stort för att utgöra ett riktigt spännande slutspel. Schefflers överlägsenhet redan långt innan slutdagen förklarar varför konkurrensen inte fick möjlighet att skapa dramatik – när ett av PGA Tours främsta namn bygger ett två-slag-försprång på denna nivå visar det på överlägsenheten snarare än att de övriga spelaridéerna nämnvärt försämrades."
             },
             {
               "icon": "list.number",
@@ -2794,13 +2905,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:12+00:00",
-          "headline": "Scheffler dominerar – Young förblir två slag bakom på -20",
+          "generatedAt": "2026-12-09T05:32:39+00:00",
+          "headline": "Scheffler dominerar – två slag före Young i Bahamas",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Scottie Scheffler dominerade Hero World Challenge med en överlägsen två slag seger på -22, en marginal som speglar hans konsistenta spel under hela veckan. Cameron Young följde på andraplats två slag bakom, medan Si Woo Kim, Xander Schauffele och Sam Burns delade tredjeplats på -14, åtminstone sex slag från vinnarens totala. Schefflers prestation bekräftar återigen hans status som världselitens mest formstarka spelare, medan Young etablerade sig som den mest troliga utmanaren i toppen av världsrankningen framöver."
+              "b": "Scottie Scheffler dominerade Hero World Challenge med två slag före Cameron Young, vilket återigen visar världsettan's överlägsenhet i slutspelet – Scheffler's -22 var en övertygande prestationsom helt åtskilde honom från konkurrenterna. Young's -20 räckte till andraplats långt före nästa jagare Si Woo Kim och Xander Schauffele som delade tredje plats på -14, vilket indikerar en ganska stor klassificering mellan toppåtgången och resten av startelvan. Med årets form och mental styrka verkar Scheffler närmast omöjlig att stoppa inför kommande turneringar."
             },
             {
               "icon": "list.number",
@@ -2925,13 +3036,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:15+00:00",
-          "headline": "Scheffler dominerar – Young förlorar två slag på slutspurten",
+          "generatedAt": "2026-12-09T05:32:42+00:00",
+          "headline": "Scheffler dominerar på -22 – Young jagar två slag bakom på -20",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Scottie Scheffler dominerade Hero World Challenge med en imponerande två slag före Cameron Young på -22, vilket vittnar om världsettan märkbar klasskillnad under veckan. Young pressade hårt från andra plats men kunde aldrig minska försprånget, medan tredjeplatserna Si Woo Kim, Xander Schauffele och Sam Burns på -14 hamnade långt efter Schefflers prestanda. Avståndet mellan Schefflers seger och ledaren för jaktgruppen Young illustrerar hur svårt det är att konkurrera mot världens bästa när han spelar på denna nivå."
+              "b": "Scottie Scheffler dominerade Hero World Challenge med en imponerande två slag före Cameron Young på -22. Schefflers konsistens genom hela veckan, där han aldrig gav bort markanta positioner, skiljer honom från Young som pressade men inte hade svar på världsettan när det spelade. Tredjeplaceringen delades av Si Woo Kim, Xander Schauffele och Sam Burns på -14, där alla tre hade möjlighet att utmana men saknade de kritiska puttar eller drives i slutskedet som krävdes för att nå tätplaceringarna."
             },
             {
               "icon": "list.number",
@@ -3056,13 +3167,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:18+00:00",
-          "headline": "Scheffler dominerar Hero World Challenge – två slag före Young på -22",
+          "generatedAt": "2026-12-09T05:32:45+00:00",
+          "headline": "Scheffler dominerar med -22 – Young förblir utmanare två slag bakom",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Scottie Scheffler dominerade Hero World Challenge med en överlägsen två slag-seger på -22, en poäng före Cameron Young som aldrig lyckades hota ledningen på slutspurten. Kim, Schauffele och Burns slutade delade trea på -14, men saknade både tempo och avgörande slag när det räknades som mest. Schefflers konsistens genom hela veckan — han lyckades undvika större misstag samtidigt som han höll ett högt scoring-tempo — illustrerar varför han fortsatt är världsens bästa spelare trots att konkurrensen i detta elitfält var påtaglig."
+              "b": "Scottie Scheffler dominerade Hero World Challenge med en imponerande två slag före Cameron Young på -22. Schefflers konsistenta spel genom hela veckan gav honom en övertygande seger, medan Young hamnade på andraplats trots en solid prestation. Tredjeplaceringen delades mellan Si Woo Kim, Xander Schauffele och Sam Burns på -14, alla inom räckhåll men för långt bakom amerikanen för att hota segern. Schefflers överlägsenhet återspeglar hans nuvarande position som världstopp och bekräftar hans status som favoritspelare inför kommande säsongens större mästerskap."
             },
             {
               "icon": "list.number",
@@ -3202,13 +3313,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:21+00:00",
-          "headline": "Thitikul dominerar Tour Championship – Stark slutar på delad elfte",
+          "generatedAt": "2026-12-09T05:32:48+00:00",
+          "headline": "Thitikul dominerar CME-finalen – Stark elfte på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med ett övertygande fyra slag före tvåan Aki Iwai, vilket bekräftar thailändiskan som en av säsongens starkaste spelare. Nelly Kord tillhörde de närmaste jagarna två slag bakom Iwai, medan flera asiatiska golfare — framför allt från Japan och Sydkorea — tog placeringarna i mitten av topp 15. Maja Stark placerade sig på elfte plats vid -16 och utgör den svenska representationen i en topp 15 dominerad av asiater, vilket reflekterar den regionala styrkan inom damgolfen för tillfället."
+              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med kommande seger efter en dominerande prestation på -24, två slag före japanskan Aki Iwai. Nelly Kord håller tredjeplaceringen på -20, men gapet till vinnaren vittnar om att Thitikuls golf var i en egen klass under veckan. Maja Stark slutade på elfte plats med -16, vilket placerar henne bland Europas bästa prestationer i ett omgång där asiatiska spelare var överrepresenterade i toppen."
             },
             {
               "icon": "list.number",
@@ -3338,13 +3449,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:24+00:00",
-          "headline": "Thitikul dominerar Tour Championship – Stark slutar stark på -16",
+          "generatedAt": "2026-12-09T05:32:51+00:00",
+          "headline": "Thitikul dominerar med -24 medan Stark slutar elfte på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en slutscore på -24, två slag före japanskan Aki Iwai som slutade på -22. Thailändskan byggde en kommande ledning under turneringens gång och höll undan en stark förföljning från världseliten, där Nelly Korda slutade trea på -20. Maja Stark representerade Sverige väl och slutade elfte på -16, vilket placerade henne bland världens bästa golfspelare i detta rankingturnerande som avslutar LPGA-säsongen."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med sitt avslutande resultat på -24, två slag före japanska Aki Iwai som slutade på -22. Thitikul höll en säker marginal genom hela tävlingen och visade konsekvent spel som inte utmanades på slutet, medan Nelly Kord följde på tredje plats vid -20. Svenska Maja Stark avslutade starkt i elfte position på -16, vilket placerar henne väl inom topp femtio för säsongen och visar stabil form över en tuff avslutande tävling."
             },
             {
               "icon": "list.number",
@@ -3474,13 +3585,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:27+00:00",
-          "headline": "Thitikul dominerar med -24 medan Stark slutar elfte på -16",
+          "generatedAt": "2026-12-09T05:32:54+00:00",
+          "headline": "Thitikul rundar alla på -24 medan Stark klättrar in på elfte plats",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med ett övertygande fyra slag före närmaste konkurrent Aki Iwai, vilket bekräftar thailändskan som en av säsongens hetaste spelare på LPGA-touren. Nelly Kord hamnade på tredje plats två slag bakom Iwai, medan flera spelare kämpade inom ett slag av varandra om de återstående placeringarna i topp fem. Maja Stark levererade en solide prestation på elfte plats med -16, vilket placerar henne väl bland de svenska pionjärerna på LPGA-touren och visar att hon konkurrerar på världsklassnivå när det gäller konsistens över 72 hål."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med totalt -24 och vann därmed överlägset framför Aki Iwai på -22. Thitikuls framgång bygger på konsekvent spel under hela veckan, där hon höll en stabil prestationsnivå som ingen av de övriga spelarna kunde matcha. Nelly Kord slutade trea på -20, medan svenskan Maja Stark gjorde en solid insats och placerade sig på elfte plats med -16, tillsammans med Rio Takeda och flera sörkoreanska spelare som alla slutade på samma score."
             },
             {
               "icon": "list.number",
@@ -3610,13 +3721,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:30+00:00",
-          "headline": "Thitikul dominerar CME-finalen – Stark åtta slag bakom på -16",
+          "generatedAt": "2026-12-09T05:32:57+00:00",
+          "headline": "Thitikul dominerar med -24 medan Stark slutar elfte på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en imponerande slutsiffra på -24, två slag före japanskan Aki Iwai som delade andraplats. Thitikul bibehöll ett stabilt spel under hela veckan medan Nelly Kord följde på -20, närmast på amerikanskt håll. Maja Stark avslutade starkt och placerade sig elfte på -16, vilket representerar en solid vecka för svenskan i ett starkt internationellt fält där asiatiska spelare dominerade leaderboarden."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en imponerande slutsiffra på -24, två slag före japanska Aki Iwai som slutade tvåa. Thailändskan höll ett stabilt spel under hela veckan och visade en konsistens som hennes konkurrenter inte kunde matcha. Nelly Kord slutade trea på -20, medan en stor grupp av spelarinnor från Asien kämpade om placeringarna därnäst. Maja Stark hade en godkänd turnering och slutade elfte på -16, vilket placerar hennes namn i final top 15 och visar att den svenska spelaren håller en solid nivå på LPGA-touren."
             },
             {
               "icon": "list.number",
@@ -3756,18 +3867,18 @@
       "yards": 0,
       "statusDetail": "Thu, December 9th at 12:00 AM EST",
       "status": "upcoming",
-      "currentRound": 0,
+      "currentRound": 1,
       "reports": {
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:33+00:00",
-          "headline": "Lemke och Kinhult jagar DP World Tour-poäng i Mauritius – Paratore favorit",
+          "generatedAt": "2026-12-09T05:33:00+00:00",
+          "headline": "Lemke jagar första DP World Tour-segern i Mauritius",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "AfrAsia Bank Mauritius Open presenterar ett starkt södafrikanskt prov med minst sex spelare från landet bland de tjugo bästa seedade, där Renato Paratore från Italien toppar fältlistan. Av svenskarna är Niklas Lemke högst noterad på 19:e plats och utgör vår bästa spelvärde, medan Marcus Kinhult, Adam Blomme och Adam Wallin får nöja sig med låga seedningar men kan överraska på en bana där erfarenhet från afrikansk golf kan väga tungt. Det gäller att följa hur de lokala förhållandena spelar – Mauritius brukar kräva både precision och wind-läsning – och Lemkes form in i tävlingen blir avgörande för om någon svensk kan nå toppen."
+              "b": "AfrAsia Bank Mauritius Open lockas av starka sydafrikanska namn som Jaco Prinsloo, Oliver Bekker och Brandon Stone, vilka tillsammans utgör en imponerande hemmalaget. Renato Paratore och Pablo Ereño representerar europeisk tyngd högst upp på seedningen. Av svenskarna är Niklas Lemke högst rankad på 19:e plats, medan Adam Blomme, Marcus Kinhult och Adam Wallin får möjlighet att göra sina märken på en välavvägd bana. Det blir intressant att följa hur väl de sydafrikanska spelarna kan utnyttja sitt hemmafördelar på vad som sannolikt är en bekant bana för dem."
             },
             {
               "icon": "flag.fill",
@@ -3788,6 +3899,117 @@
               "icon": "wave.3.right",
               "h": "Auto-genererat",
               "b": "Förhandsrapport genereras automatiskt så fort en tävling är inom en vecka från start. Rubrik och reportage skrivs av Claude. Spelen baseras på fältöversikt — odds är indikativa och måste verifieras mot Svenska Spel innan spel."
+            }
+          ],
+          "top5": [],
+          "bets": [
+            {
+              "id": "auto-preview-w1",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Casey Jarvis",
+              "svs": 12.0,
+              "mkt": 0,
+              "units": 1.0,
+              "conf": 3,
+              "rat": "Casey Jarvis är en av SS:s top-1 favoriter pre-tournament (odds 12.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w2",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Jayden Schaper",
+              "svs": 15.0,
+              "mkt": 0,
+              "units": 1.0,
+              "conf": 3,
+              "rat": "Jayden Schaper är en av SS:s top-2 favoriter pre-tournament (odds 15.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w3",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Antoine Rozner",
+              "svs": 17.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Antoine Rozner är en av SS:s top-3 favoriter pre-tournament (odds 17.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w4",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Branden Grace",
+              "svs": 19.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Branden Grace är en av SS:s top-4 favoriter pre-tournament (odds 19.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w5",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Dean Burmester",
+              "svs": 19.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "Dean Burmester är en av SS:s top-5 favoriter pre-tournament (odds 19.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w6",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "John Parry",
+              "svs": 19.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "John Parry är en av SS:s top-6 favoriter pre-tournament (odds 19.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w7",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Hennie Du Plessis",
+              "svs": 19.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Hennie Du Plessis är en av SS:s top-7 favoriter pre-tournament (odds 19.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            },
+            {
+              "id": "auto-preview-w8",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "Laurie Canter",
+              "svs": 26.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Laurie Canter är en av SS:s top-8 favoriter pre-tournament (odds 26.00). Verifiera formen och kolla riktiga oddset på Svenska Spel innan spel."
+            }
+          ]
+        },
+        "torsdag": {
+          "kind": "daily",
+          "locked": false,
+          "generatedAt": "2026-12-09T05:33:03+00:00",
+          "headline": "Inför torsdag (R1): Casey Jarvis, Jayden Schaper, Antoine Rozner toppar oddsen — lägg spelen innan utslag",
+          "insights": [
+            {
+              "icon": "clock",
+              "h": "Innan utslag",
+              "b": "Rundan teear av senare idag. Oddsen nedan är Svenska Spels förhandspriser (via Kambi) — lägg dina spel nu, rapporten fylls på med live leaderboard när rundan startar."
+            },
+            {
+              "icon": "star.fill",
+              "h": "Svenska Spels favoriter (vinnare)",
+              "b": "12.00  Casey Jarvis\n15.00  Jayden Schaper\n17.00  Antoine Rozner\n19.00  Branden Grace\n19.00  Dean Burmester\n19.00  Hennie Du Plessis"
+            },
+            {
+              "icon": "flag.fill",
+              "h": "🇸🇪 Svenskkollen",
+              "b": "4 svenska kvar i fältet.\n\n—  Niklas Lemke  E\n—  Adam Blomme  E\n—  Marcus Kinhult  E\n—  Adam Wallin  E"
+            },
+            {
+              "icon": "wave.3.right",
+              "h": "Auto-genererat",
+              "b": "Pre-round-rapport — genereras på morgonen innan rundan teear av så att du hinner lägga spel. Se Edge-sektionen för modellens picks mot Svenska Spels riktiga odds. Verifiera alltid linjen hos SS."
             }
           ],
           "top5": [],
@@ -6485,13 +6707,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:41+00:00",
-          "headline": "Niemann och Hisatsune delar segern – Noren långt bak på Australian Open",
+          "generatedAt": "2026-12-09T05:33:06+00:00",
+          "headline": "Niemann och Hisatsune delar segern – svenska hoppet långt ned på listan",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Joaquín Niemann från Chile delar ledningen tillsammans med Japans Ryo Hisatsune på 14 under par, med australiern Min Woo Lee tätt bakom på 13 under par. Niemann och Hisatsune var jämna genom hela tävlingen och skilde sig aldrig mycket från varandra, medan Lee aldrig kom helt upp i striden trots flera starka rundor. Alex Noren slutade på en delad elfteplats med åtta under par, vilket var det bästa resultatet bland de svenska spelarna i fältet."
+              "b": "Joaquín Niemann från Chile delar ledningen med Japans Ryo Hisatsune på 14 under par efter en stark avslutning, medan australiensaren Min Woo Lee följer på en slag efter. Niemann visade överlägsen precision off the tee genom hela veckan, medan Hisatsune tog sig in i topposition genom ett konsekvent spel på backdoor-hålen. Alex Noren presterade solidt och slutade delad 14:e på 8 under par, vilket motsvarar en top-15-placering på hemmalaget. Avståndet mellan ledningen och mittfältet är marginell – endast fem slag skiljer andraplats från tiondeplats – vilket indikerar en kompetitiv turnering där flera spelare hade möjlighet att ta segern."
             },
             {
               "icon": "list.number",
@@ -6621,13 +6843,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:44+00:00",
+          "generatedAt": "2026-12-09T05:33:10+00:00",
           "headline": "Niemann och Hisatsune delar segern – Noren långt bak på Australian Open",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Joaquín Niemann från Chile slutade tävlingen på delad första plats tillsammans med japanen Ryo Hisatsune på 14 under par, efter en stark avslutande runda som säkrade honom en plats i toppen. Min Woo Lee från hemmalandet Australien följde tätt på 13 under par och var den enda spelaren som kunde hålla täten under slutspurten. Alex Noren var den enda svenska representanten i topplaceringarna och slutade på åttonde plats tillsammans med flera andra på 8 under par, vilket utgör en stabil slutnotering men långt från toppstriden då förspringet fram till ledningen var på sex slag."
+              "b": "Joaquín Niemann från Chile delar ledningen tillsammans med japanen Ryo Hisatsune på 14 under par efter en stark avslutning i australiensisk sommarvärme. Min Woo Lee följer på ett slag efter på 13 under par och utgör huvudhotet mot ledarna, medan australierna Marc Leishman och Elvis Smylie hålls närmare tack vare hemmaplan-förtrogenhet. Alex Noren presterar solitt och landar på 8 under par för att dela fjortonde plats, vilket återspeglar en måttligt genomförande från den svenska sidan där flera representanter inte nådde topplaceringen."
             },
             {
               "icon": "list.number",
@@ -6757,13 +6979,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:48+00:00",
-          "headline": "Niemann och Hisatsune delar Australian Open – Noren långt efter på hemmaplan",
+          "generatedAt": "2026-12-09T05:33:13+00:00",
+          "headline": "Niemann och Hisatsune delar segern – Noren långt bak på Australian Open",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Joaquín Niemann från Chile delade segern tillsammans med japanen Ryo Hisatsune på 14 under par, efter en tight avslutande dag där flera spelare pressade från inom två slag. Alex Noren var den enda svenska representanten i topp 15 och avslutade på 8 under par, vilket placerade honom delad 14:e – en solid prestation men långt från topplaceringen. Australiensiska hemmagölfare dominerade leaderboarden med fem spelare i topp 15, där Min Woo Lee på 13 under par var närmaste jäger bakom de två ledande."
+              "b": "Joaquín Niemann från Chile delar ledningen tillsammans med Japans Ryo Hisatsune på -14 slag efter en tight avslutning. Min Woo Lee från Australien ligger ett slag efter på -13, medan Marc Leishman håller sig i närheten på -12. Alex Noren var den ende svenska representanten i topp 15 och slutade delad 14:e plats på -8, sex slag bakom ledningen, vilket var ett anständigt resultat men långt från en seger då gapet var för stort för något dramatiskt slutspurt."
             },
             {
               "icon": "list.number",
@@ -6893,13 +7115,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:51+00:00",
-          "headline": "Niemann och Hisatsune delar segern – Noren långt bak på Australian Open",
+          "generatedAt": "2026-12-09T05:33:16+00:00",
+          "headline": "Niemann och Hisatsune delar segern – svenska trion utan topplacering i Australien",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Joaquín Niemann från Chile delar andrapltstävlingen med Japans Ryo Hisatsune på 14 under par, medan Australiens Min Woo Lee ligger två slag bakom på tredje plats. Niemann och Hisatsune levererade konsekvent golf under slutspurten för att säkra delat leaderboard-topps, med hemmahotellet Lee som tydlig utmanare. Alex Noren var den bäst placerade svensken och slutade delad 14:e på 8 under par, vilket vittnar om ett någorlunda stabilt prestation men långt ifrån tillräckligt för att konkurrera i tätgruppen."
+              "b": "Joaquín Niemann och Ryo Hisatsune delade segern efter ett spännande slutspel på Australian Open, båda på totalt -14. Niemann pressades hårt av japanen genom de sista rundorna, medan Min Woo Lee på -13 inte helt kunde haka på tvåan när det gällde som mest. Alex Noren avslutade starkt och klassade sig på delad elfte plats på -8, vilket är en solid insats i ett starkt DP World Tour-fält där australiensarna dominerade topplaceringarna. Söderberg och Wallin slutade utanför topp 50, vilket tyder på en mer ordinär vecka för de övriga svenska representanterna."
             },
             {
               "icon": "list.number",
@@ -7044,13 +7266,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:54+00:00",
-          "headline": "Puig stänger dörren – Rose blir tvåa på minus sju",
+          "generatedAt": "2026-12-09T05:33:19+00:00",
+          "headline": "Puig slutar på -8 i Nedbank – Lagergren utanför topplaceringen",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "David Puig fastställde sitt första DP World Tour-seger genom att hålla två slag före Justin Rose på banan i Sydafrika. Spanjoren körde ett kontrollerande varv under slutrundorna och lämnade inte mycket åt slumpen på de kritiska hålen. Rose pressade hårt under slutsträckan men kunde aldrig helt närma sig Puigs försprång. Med sitt seger befästar Puig sin position på touren, medan Rose återigen visar att form börjar återvända till hans spel. Joakim Lagergren deltog i arrangementet men slutade utanför topplaceringarna."
+              "b": "David Puig från Spanien tog överraskande segern med åtta slag under par, två slag före engelsmannen Justin Rose som aldrig kom ikapp från andra dagen. Det var en relativt spretig topp fem med flera spelare inom två slag av ledningen in i finalen, men Puig höll kontrollen och levererade konsekvent golf utan några större missöden. Joakim Lagergren dök inte upp i topp 15, vilket innebär att svensken hamnade långt ned på resultatlistan denna gång på Nedbank Golf Challenge."
             },
             {
               "icon": "list.number",
@@ -7180,13 +7402,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:38:58+00:00",
-          "headline": "Puig slutar på -8 och vinner medan Lagergren missa toppen i Nedbank Challenge",
+          "generatedAt": "2026-12-09T05:33:23+00:00",
+          "headline": "Puig vinner med ett slag före Rose – Lagergren missade topp 10",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "David Puig vann Nedbank Golf Challenge med två slags försprång framför Justin Rose, vilket vittnar om en solid avslutning från spanjoren som aldrig släppte kontrollen över turneringen. Uppföljningen från Rose och Joost Luiten på trettionde plats låg långt ifrån Puigs nivå, något som tyder på att spelet på greenen var avgörande under finaldagarna. Joakim Lagergren fick inte fotfäste bland resultaten och stannade långt från topp 20, vilket reflekterar de höga precisionskraven på denna bana."
+              "b": "David Puig tog hem Nedbank Golf Challenge efter en solid prestationen på minus åtta, två slag före engelsmannen Justin Rose. Spanjören lyckades hålla sitt försprång genom slutrundan trots att flera utmanare – däribland Bryson DeChambeau och Wyndham Clark – försökte pressa ikapp på slutspurten. Joakim Lagergren placerade sig utanför topplistan men kunde ändå samla viktiga DP World Tour-poäng från Jack Nicklaus Golf Club i Johannesburg."
             },
             {
               "icon": "list.number",
@@ -7316,13 +7538,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:39:01+00:00",
-          "headline": "Puig solerar mot Rose – Lagergren utanför topp tolv på Gary Player Club",
+          "generatedAt": "2026-12-09T05:33:26+00:00",
+          "headline": "Puig solär på åtta under – Lagergren missade topp tio på Nedbank",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "David Puig tog överlägsen seger i Nedbank Golf Challenge med åtta under par, två slag före Justin Rose som slutade på sju under. Spanjoren hålla en stabil ledning under finalrundorna och mötte inget seriöst motstånd från jaktfältet, där flera namn som Bryson DeChambeau och Wyndham Clark enbart lyckades nå fyra under par. Joakim Lagergren placerade sig utanför topplaceringarna denna gång, vilket återspeglar Puigs konsistenta spel under helgen på egen väg mot en säker triumf på DP World Tour."
+              "b": "David Puig tog överlägsen seger på Nedbank Golf Challenge med åtta slag under par, två slag före engelsmannen Justin Rose. Spanjoren höll ett starkt tempo genom hela veckan och lämnade inte något utrymme för motspelarnas comeback på slutomgången. I kampen om övriga positioner fanns det tätt mellan ett flertal spelare – både amerikanen Bryson DeChambeau och nederländaren Joost Luiten hamnade på jaktplats tillsammans med flera europeiska utmanare, men ingen lyckades avverka Puigs försprång. Joakim Lagergren representerade Sverige i fält men nådde inte topp 20 i slutställningen."
             },
             {
               "icon": "list.number",
@@ -7452,13 +7674,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-09T03:39:04+00:00",
-          "headline": "Puig slutseger på -8 – Rose tvåa, Lagergren utanför topplaceringen",
+          "generatedAt": "2026-12-09T05:33:29+00:00",
+          "headline": "Puig solerar mot Rose – Lagergren utanför topplaceringen på Gary Players legendariska bana",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "David Puig från Spanien tog en övertygande seger med åtta slag under par, två slag före briten Justin Rose som slutade på -7. Luiten från Nederländerna hamnade på tredje plats på -6, medan flera spelare – däribland amerikanen DeChambeau – pressade på men stannade på -4. Joakim Lagergren fanns inte representerad i topp 15 och spelade därmed ingen roll i slutstriden om titeln."
+              "b": "David Puig tog en överlägsen seger med åtta slag under par, två slag före engelsmannen Justin Rose som slutade på -7. Puig presterade stabilt genom hela veckan och gjorde sin starkaste slutrunda när det räknades, vilket skiljer honom från de flesta andra tävlande som kämpade med de utmanande gräsbaneförhållandena. Joost Luiten från Nederländerna tog tredjeplats på -6, följd av en stor grupp på -4 där flera etablerade namn som Bryson DeChambeau och Wyndham Clark sluttade utan att kunna hålla jämn takt med Puigs bollström."
             },
             {
               "icon": "list.number",
