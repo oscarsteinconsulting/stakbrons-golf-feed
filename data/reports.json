@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:01:08+00:00",
+  "generatedAt": "2026-12-12T21:58:38+00:00",
   "tournaments": [
     {
       "id": "live-pga-tour-q-school-presented-by-korn-ferry",
@@ -10,20 +10,20 @@
       "startDate": "2026-12-10T05:00Z",
       "par": 71,
       "yards": 0,
-      "statusDetail": "Round 3 - In Progress",
+      "statusDetail": "Round 3 - Play Complete",
       "status": "live",
-      "currentRound": 3,
+      "currentRound": 4,
       "reports": {
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:10+00:00",
-          "headline": "Tim Widing kämpar för PGA-kortet – Q-School blir svenska golferns slutprov",
+          "generatedAt": "2026-12-12T21:58:40+00:00",
+          "headline": "Tim Widing jagar PGA-drömmen – Q-School blir sista chansen",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "PGA Tour Q-School är årtidens stora chans för golfproffsen att ta steget upp till eliten, och Tim Widing är Sveriges representant i ett starkt fält dominerat av amerikanska talanger. Tävlingen är klassisk \"allt-eller-inget\" och Widing måste leverera konstant golf över flera rundor för att säkra sitt Q-School-kort – här finns inget utrymme för svaga dagar. I ett fält fyllt av namn som Cole Hammer och John Pak, båda med SLF-erfarenhet, blir det intressant att se om någon världsklass-kandidat eller en överraskande utmanare kan ta hem det prestigefulla priset."
+              "b": "# PGA Tour Q-School – Vägen till drömmen\n\nPGA Tour Q-School är en av golfens mest brutala kvalificeringstävlingar, där endast toppresultaten säkrar full tour-status för kommande säsong. Med namn som Rico Hoey, Cole Hammer och kanadensaren Adam Svensson bland favoriterna blir det en hårt omgång framför allt för amerikanska och kanadensiska spelare som är beroende av att prestera under press. Tim Widing har en tuff motståndarlista framför sig, men om svensken hittar sitt spel kan han konkurrera med några av dessa etablerade namn som redan har tour-erfarenhet. Det gäller att hålla koll på hur yngre talanger som Greyson Sigg och John Pak hanterar trycket – dessa spelare har ofta höga förväntningar på sig och kan både glänsa eller stolpas helt under sådan påfrestning."
             },
             {
               "icon": "flag.fill",
@@ -71,60 +71,60 @@
             {
               "id": "auto-preview-w3",
               "cat": "🤖 Outright (förhand)",
-              "sel": "Travis Trace",
-              "svs": 15.0,
-              "mkt": 0,
-              "units": 0.7,
-              "conf": 2,
-              "rat": "Travis Trace står med i fältet. Indikativt pris baserat på fält-position; verifiera linjen och formen hos Svenska Spel innan spel."
-            },
-            {
-              "id": "auto-preview-w4",
-              "cat": "🤖 Outright (förhand)",
               "sel": "Greyson Sigg",
-              "svs": 18.5,
+              "svs": 15.0,
               "mkt": 0,
               "units": 0.7,
               "conf": 2,
               "rat": "Greyson Sigg står med i fältet. Indikativt pris baserat på fält-position; verifiera linjen och formen hos Svenska Spel innan spel."
             },
             {
-              "id": "auto-preview-w5",
+              "id": "auto-preview-w4",
               "cat": "🤖 Outright (förhand)",
               "sel": "Adam Svensson",
-              "svs": 22.0,
+              "svs": 18.5,
               "mkt": 0,
               "units": 0.7,
               "conf": 2,
               "rat": "Adam Svensson står med i fältet. Indikativt pris baserat på fält-position; verifiera linjen och formen hos Svenska Spel innan spel."
             },
             {
+              "id": "auto-preview-w5",
+              "cat": "🤖 Outright (förhand)",
+              "sel": "John Pak",
+              "svs": 22.0,
+              "mkt": 0,
+              "units": 0.7,
+              "conf": 2,
+              "rat": "John Pak står med i fältet. Indikativt pris baserat på fält-position; verifiera linjen och formen hos Svenska Spel innan spel."
+            },
+            {
               "id": "auto-preview-w6",
               "cat": "🤖 Outright (förhand)",
-              "sel": "Thomas Ponder",
+              "sel": "Adrien Dumont de Chassart",
               "svs": 25.5,
               "mkt": 0,
               "units": 0.5,
               "conf": 2,
-              "rat": "Thomas Ponder står med i fältet. Indikativt pris baserat på fält-position; verifiera linjen och formen hos Svenska Spel innan spel."
+              "rat": "Adrien Dumont de Chassart står med i fältet. Indikativt pris baserat på fält-position; verifiera linjen och formen hos Svenska Spel innan spel."
             }
           ]
         },
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:14+00:00",
-          "headline": "Hoey stormkör mot Q-School-guldet – Hammer och Trace jagas på tio slag under",
+          "generatedAt": "2026-12-12T21:58:44+00:00",
+          "headline": "Hoey skjuter iväg – tretton slag under par leder Q-School",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Rico Hoey från Filippinerna leder Q-School efter första omgången med imponerande 12 slag under par, två slag före amerikanerna Cole Hammer och Travis Trace. Hoey har byggt ett tryggt försprång framför ett tätt fält där ett tjugotal spelare ligger inom tre slag – en klassisk Q-School-formation där många fortfarande kämpar för sin PGA Tour-status. Svenskan Tim Widings placering i leaderboard är ännu okänd, men med endast en dag spelad återstår två omgångar av denna brutala kvalificering där ändå betydande resultatskillnader kan väntas."
+              "b": "Rico Hoey från Filippinerna leder Q-School efter första omgången med imponerande 13 slag under par, två slag före Cole Hammer. Bakom honom är det ett tätt fält med sex spelare på minus nio, där kanadensaren Adam Svensson är den högst placerade non-amerikanen i gruppen. Tim Widing saknas från topp 15, vilket tyder på att svensken ligger någonstans utanför de ledande positionerna efter första dagen. Med flera omgångar kvar är det allt för tidigt att dra slutsatser, men Hoeys starka start sätter honom i en komfortabel position medan jakten på de kvalificerande placeringarna öppnas upp för störtparten av fältet."
             },
             {
               "icon": "list.number",
               "h": "Leaderboard live (R1)",
-              "b": "—  Rico Hoey  -12\n—  Cole Hammer  -10\n—  Travis Trace  -10\n—  Greyson Sigg  -9\n—  Adam Svensson  -9\n—  Thomas Ponder  -8\n—  John Pak  -8\n—  Adrien Dumont de Chassart  -8\n—  Brandon Hoelzer  -7\n—  Vince Whaley  -7\n\nKälla: ESPN."
+              "b": "—  Rico Hoey  -13\n—  Cole Hammer  -10\n—  Greyson Sigg  -9\n—  Adam Svensson  -9\n—  John Pak  -9\n—  Adrien Dumont de Chassart  -9\n—  Travis Trace  -9\n—  Thomas Ponder  -8\n—  Vince Whaley  -7\n—  Brandon Hoelzer  -7\n\nKälla: ESPN."
             },
             {
               "icon": "flag.fill",
@@ -134,7 +134,7 @@
             {
               "icon": "scope",
               "h": "Spridning i toppen",
-              "b": "Topp 10 ligger inom 5 slag från ledaren. 3 spelare inom 3 slag — vinnar-poolen är smal."
+              "b": "Topp 10 ligger inom 6 slag från ledaren. 1 spelare inom 3 slag — vinnar-poolen är smal."
             },
             {
               "icon": "wave.3.right",
@@ -152,63 +152,63 @@
               "mkt": 0,
               "units": 1.5,
               "conf": 3,
-              "rat": "Rico Hoey leder fältet på -12 efter R1. Med 4 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 12-15% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
+              "rat": "Rico Hoey leder fältet på -13 efter R1. Med 4 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 12-15% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
             },
             {
               "id": "auto-r1-w2",
               "cat": "🤖 Vinnare (värde)",
-              "sel": "Travis Trace",
-              "svs": 16.0,
+              "sel": "Greyson Sigg",
+              "svs": 24.0,
               "mkt": 0,
               "units": 0.75,
               "conf": 2,
-              "rat": "Travis Trace ligger 2 slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
+              "rat": "Greyson Sigg ligger 4 slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
             },
             {
               "id": "auto-r1-t5-1",
               "cat": "🤖 Topp 5",
               "sel": "Cole Hammer",
-              "svs": 2.8,
-              "mkt": 0,
-              "units": 1.5,
-              "conf": 3,
-              "rat": "Cole Hammer (-10) sitter i topp-skiktet 2 slag bakom ledaren. Med 4 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
-            },
-            {
-              "id": "auto-r1-t5-3",
-              "cat": "🤖 Topp 5",
-              "sel": "Greyson Sigg",
               "svs": 3.1,
               "mkt": 0,
               "units": 1.5,
               "conf": 3,
-              "rat": "Greyson Sigg (-9) sitter i topp-skiktet 3 slag bakom ledaren. Med 4 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+              "rat": "Cole Hammer (-10) sitter i topp-skiktet 3 slag bakom ledaren. Med 4 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+            },
+            {
+              "id": "auto-r1-t5-3",
+              "cat": "🤖 Topp 5",
+              "sel": "Adam Svensson",
+              "svs": 3.4,
+              "mkt": 0,
+              "units": 1.5,
+              "conf": 3,
+              "rat": "Adam Svensson (-9) sitter i topp-skiktet 4 slag bakom ledaren. Med 4 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
             },
             {
               "id": "auto-r1-t10-5",
-              "cat": "🤖 Topp 10",
-              "sel": "Thomas Ponder",
-              "svs": 2.6,
-              "mkt": 0,
-              "units": 1,
-              "conf": 3,
-              "rat": "Thomas Ponder (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 4 runda(or)."
-            },
-            {
-              "id": "auto-r1-t10-7",
               "cat": "🤖 Topp 10",
               "sel": "Adrien Dumont de Chassart",
               "svs": 2.6,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Adrien Dumont de Chassart (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 4 runda(or)."
+              "rat": "Adrien Dumont de Chassart (-9) ligger inom topp-10 just nu. Stark position att hålla över återstående 4 runda(or)."
+            },
+            {
+              "id": "auto-r1-t10-7",
+              "cat": "🤖 Topp 10",
+              "sel": "Thomas Ponder",
+              "svs": 2.8,
+              "mkt": 0,
+              "units": 1,
+              "conf": 3,
+              "rat": "Thomas Ponder (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 4 runda(or)."
             },
             {
               "id": "auto-r1-t20-14",
               "cat": "🤖 Topp 20",
               "sel": "Matthew Watkins",
-              "svs": 2.1,
+              "svs": 2.2,
               "mkt": 0,
               "units": 1,
               "conf": 3,
@@ -217,12 +217,12 @@
             {
               "id": "auto-r1-t20-18",
               "cat": "🤖 Topp 20",
-              "sel": "Tim Widing",
-              "svs": 2.2,
+              "sel": "Carl Yuan",
+              "svs": 2.3,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Tim Widing (-5) på topp-20-gränsen. Med 4 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+              "rat": "Carl Yuan (-5) på topp-20-gränsen. Med 4 runda(or) kvar krävs bara stabilitet för att hänga kvar."
             },
             {
               "id": "auto-r1-low",
@@ -249,18 +249,18 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:17+00:00",
-          "headline": "Hoey spökar i Q-School – Hammer och Trace jagar på tio under",
+          "generatedAt": "2026-12-12T21:58:48+00:00",
+          "headline": "Hoey flyr undan – Hammer jagar tre slag bakom på Q-School",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Rico Hoey kommenderar leaderboard efter två rundor med tolv slag under par, två slag före Cole Hammer och Travis Trace som delar andra plats. Kanadensaren Adam Svensson håller sig väl till räkningen på nio slag under par, medan Thomas Ponder, John Pak och belgaren Adrien Dumont de Chassart följer på åtta slag under. Jakten intensifieras härnäst då fältet fortfarande är tätt sammanpressat — endast sex slag skiljer andra plats från femtonde — och varje slag blir kritisk för både att behålla positionen och nå Q-Schools exklusiva kort över möjliga Tour-kort. Tim Widings ställning är ännu oklar, men svenska intresset ligger på hur han lyckas upprepa de två första rundorna."
+              "b": "Rico Hoey från Filippinerna leder Q-School efter två rundor med 13 slag under par, tre slag före Cole Hammer som innehar andraplats. Hoey har byggt en komfortabel marginal genom konsekvent spel, medan Hammer och femtalet spelare på nio slag under par – däribland kanadensaren Adam Svensson – bildar ett tätpack som jagar ledningen. Med två rundor återstående är fältet fortfarande öppet, men Hoeys prestation kräver stabilt spel för att hålla sig framme när trycket ökar på de sista banan. Tim Widing från Sverige återfinns inte bland topp 15 och har arbete före sig för att nå en av de efterfrågade PGA Tour-kortet."
             },
             {
               "icon": "list.number",
               "h": "Leaderboard live (R2)",
-              "b": "—  Rico Hoey  -12\n—  Cole Hammer  -10\n—  Travis Trace  -10\n—  Greyson Sigg  -9\n—  Adam Svensson  -9\n—  Thomas Ponder  -8\n—  John Pak  -8\n—  Adrien Dumont de Chassart  -8\n—  Brandon Hoelzer  -7\n—  Vince Whaley  -7\n\nKälla: ESPN."
+              "b": "—  Rico Hoey  -13\n—  Cole Hammer  -10\n—  Greyson Sigg  -9\n—  Adam Svensson  -9\n—  John Pak  -9\n—  Adrien Dumont de Chassart  -9\n—  Travis Trace  -9\n—  Thomas Ponder  -8\n—  Vince Whaley  -7\n—  Brandon Hoelzer  -7\n\nKälla: ESPN."
             },
             {
               "icon": "flag.fill",
@@ -270,7 +270,7 @@
             {
               "icon": "scope",
               "h": "Spridning i toppen",
-              "b": "Topp 10 ligger inom 5 slag från ledaren. 3 spelare inom 3 slag — vinnar-poolen är smal."
+              "b": "Topp 10 ligger inom 6 slag från ledaren. 1 spelare inom 3 slag — vinnar-poolen är smal."
             },
             {
               "icon": "wave.3.right",
@@ -288,63 +288,63 @@
               "mkt": 0,
               "units": 1.5,
               "conf": 3,
-              "rat": "Rico Hoey leder fältet på -12 efter R2. Med 3 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 20-25% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
+              "rat": "Rico Hoey leder fältet på -13 efter R2. Med 3 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 20-25% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
             },
             {
               "id": "auto-r2-w2",
               "cat": "🤖 Vinnare (värde)",
-              "sel": "Travis Trace",
-              "svs": 10.0,
+              "sel": "Greyson Sigg",
+              "svs": 15.0,
               "mkt": 0,
               "units": 0.75,
               "conf": 2,
-              "rat": "Travis Trace ligger 2 slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
+              "rat": "Greyson Sigg ligger 4 slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
             },
             {
               "id": "auto-r2-t5-1",
               "cat": "🤖 Topp 5",
               "sel": "Cole Hammer",
-              "svs": 2.8,
-              "mkt": 0,
-              "units": 1.5,
-              "conf": 3,
-              "rat": "Cole Hammer (-10) sitter i topp-skiktet 2 slag bakom ledaren. Med 3 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
-            },
-            {
-              "id": "auto-r2-t5-3",
-              "cat": "🤖 Topp 5",
-              "sel": "Greyson Sigg",
               "svs": 3.1,
               "mkt": 0,
               "units": 1.5,
               "conf": 3,
-              "rat": "Greyson Sigg (-9) sitter i topp-skiktet 3 slag bakom ledaren. Med 3 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+              "rat": "Cole Hammer (-10) sitter i topp-skiktet 3 slag bakom ledaren. Med 3 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+            },
+            {
+              "id": "auto-r2-t5-3",
+              "cat": "🤖 Topp 5",
+              "sel": "Adam Svensson",
+              "svs": 3.4,
+              "mkt": 0,
+              "units": 1.5,
+              "conf": 3,
+              "rat": "Adam Svensson (-9) sitter i topp-skiktet 4 slag bakom ledaren. Med 3 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
             },
             {
               "id": "auto-r2-t10-5",
-              "cat": "🤖 Topp 10",
-              "sel": "Thomas Ponder",
-              "svs": 2.6,
-              "mkt": 0,
-              "units": 1,
-              "conf": 3,
-              "rat": "Thomas Ponder (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 3 runda(or)."
-            },
-            {
-              "id": "auto-r2-t10-7",
               "cat": "🤖 Topp 10",
               "sel": "Adrien Dumont de Chassart",
               "svs": 2.6,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Adrien Dumont de Chassart (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 3 runda(or)."
+              "rat": "Adrien Dumont de Chassart (-9) ligger inom topp-10 just nu. Stark position att hålla över återstående 3 runda(or)."
+            },
+            {
+              "id": "auto-r2-t10-7",
+              "cat": "🤖 Topp 10",
+              "sel": "Thomas Ponder",
+              "svs": 2.8,
+              "mkt": 0,
+              "units": 1,
+              "conf": 3,
+              "rat": "Thomas Ponder (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 3 runda(or)."
             },
             {
               "id": "auto-r2-t20-14",
               "cat": "🤖 Topp 20",
               "sel": "Matthew Watkins",
-              "svs": 2.1,
+              "svs": 2.2,
               "mkt": 0,
               "units": 1,
               "conf": 3,
@@ -353,12 +353,12 @@
             {
               "id": "auto-r2-t20-18",
               "cat": "🤖 Topp 20",
-              "sel": "Tim Widing",
-              "svs": 2.2,
+              "sel": "Carl Yuan",
+              "svs": 2.3,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Tim Widing (-5) på topp-20-gränsen. Med 3 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+              "rat": "Carl Yuan (-5) på topp-20-gränsen. Med 3 runda(or) kvar krävs bara stabilitet för att hänga kvar."
             },
             {
               "id": "auto-r2-low",
@@ -385,18 +385,18 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:21+00:00",
-          "headline": "Hoey leder Q-School-matchen på tolv under par – Hammer och Trace hetsar på",
+          "generatedAt": "2026-12-12T21:58:51+00:00",
+          "headline": "Hoey spöar fältet på Q-School – Hammer och femtiodubblingen jagare på -10",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Rico Hoey från Filippinerna leder Q-School efter tre rundor med tolv slag under par, två slag före amerikanska Cole Hammer och Travis Trace. Hoey har byggt sitt försprång genom konsekvent golf medan det redan börjar bilda sig en stor jaktgrupp runt åtta till sex slag under par. I målrakan återstår kritiska rundor för att säkra en PGA Tour-kort — Tim Widing finns med i fältet men behöver en stark avslutning för att nå topp-trettio-placeringen som krävs för genomförandet."
+              "b": "Rico Hoey leder Q-School efter tre rundor med imponerande tretton slag under par, två slag före Cole Hammer, medan fem spelare delar tredjeplats på nio slag under par. Hoeys konsistens har gjort honom svår att hinna i kapp, men Hammer och det täta fältet bakom honom—där kanadensaren Adam Svensson är närvarande—kan fortfarande göra anspråk under de återstående rundorna. Tim Widings placering i leaderboard framgår inte av topplaceringarna, vilket tyder på ett svagare framstöt än förväntad för svensken. Med två rundor kvar kommer de ledande spelarna att behöva upprätthålla prestationen för att säkra sina PGA Tour-kort, medan förföljarna söker att dra nytta av eventuella fall från ledningen."
             },
             {
               "icon": "list.number",
               "h": "Leaderboard live (R3)",
-              "b": "—  Rico Hoey  -12\n—  Cole Hammer  -10\n—  Travis Trace  -10\n—  Greyson Sigg  -9\n—  Adam Svensson  -9\n—  Thomas Ponder  -8\n—  John Pak  -8\n—  Adrien Dumont de Chassart  -8\n—  Brandon Hoelzer  -7\n—  Vince Whaley  -7\n\nKälla: ESPN."
+              "b": "—  Rico Hoey  -13\n—  Cole Hammer  -10\n—  Greyson Sigg  -9\n—  Adam Svensson  -9\n—  John Pak  -9\n—  Adrien Dumont de Chassart  -9\n—  Travis Trace  -9\n—  Thomas Ponder  -8\n—  Vince Whaley  -7\n—  Brandon Hoelzer  -7\n\nKälla: ESPN."
             },
             {
               "icon": "flag.fill",
@@ -406,7 +406,7 @@
             {
               "icon": "scope",
               "h": "Spridning i toppen",
-              "b": "Topp 10 ligger inom 5 slag från ledaren. 3 spelare inom 3 slag — vinnar-poolen är smal."
+              "b": "Topp 10 ligger inom 6 slag från ledaren. 1 spelare inom 3 slag — vinnar-poolen är smal."
             },
             {
               "icon": "wave.3.right",
@@ -424,63 +424,63 @@
               "mkt": 0,
               "units": 1.5,
               "conf": 4,
-              "rat": "Rico Hoey leder fältet på -12 efter R3. Med 2 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 40-50% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
+              "rat": "Rico Hoey leder fältet på -13 efter R3. Med 2 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 40-50% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
             },
             {
               "id": "auto-r3-w2",
               "cat": "🤖 Vinnare (värde)",
-              "sel": "Travis Trace",
-              "svs": 5.0,
+              "sel": "Greyson Sigg",
+              "svs": 7.5,
               "mkt": 0,
               "units": 0.75,
               "conf": 2,
-              "rat": "Travis Trace ligger 2 slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
+              "rat": "Greyson Sigg ligger 4 slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
             },
             {
               "id": "auto-r3-t5-1",
               "cat": "🤖 Topp 5",
               "sel": "Cole Hammer",
-              "svs": 2.1,
-              "mkt": 0,
-              "units": 1.5,
-              "conf": 4,
-              "rat": "Cole Hammer (-10) sitter i topp-skiktet 2 slag bakom ledaren. Med 2 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
-            },
-            {
-              "id": "auto-r3-t5-3",
-              "cat": "🤖 Topp 5",
-              "sel": "Greyson Sigg",
               "svs": 2.3,
               "mkt": 0,
               "units": 1.5,
               "conf": 4,
-              "rat": "Greyson Sigg (-9) sitter i topp-skiktet 3 slag bakom ledaren. Med 2 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+              "rat": "Cole Hammer (-10) sitter i topp-skiktet 3 slag bakom ledaren. Med 2 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+            },
+            {
+              "id": "auto-r3-t5-3",
+              "cat": "🤖 Topp 5",
+              "sel": "Adam Svensson",
+              "svs": 2.5,
+              "mkt": 0,
+              "units": 1.5,
+              "conf": 4,
+              "rat": "Adam Svensson (-9) sitter i topp-skiktet 4 slag bakom ledaren. Med 2 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
             },
             {
               "id": "auto-r3-t10-5",
-              "cat": "🤖 Topp 10",
-              "sel": "Thomas Ponder",
-              "svs": 1.8,
-              "mkt": 0,
-              "units": 1,
-              "conf": 3,
-              "rat": "Thomas Ponder (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 2 runda(or)."
-            },
-            {
-              "id": "auto-r3-t10-7",
               "cat": "🤖 Topp 10",
               "sel": "Adrien Dumont de Chassart",
               "svs": 1.8,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Adrien Dumont de Chassart (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 2 runda(or)."
+              "rat": "Adrien Dumont de Chassart (-9) ligger inom topp-10 just nu. Stark position att hålla över återstående 2 runda(or)."
+            },
+            {
+              "id": "auto-r3-t10-7",
+              "cat": "🤖 Topp 10",
+              "sel": "Thomas Ponder",
+              "svs": 1.9,
+              "mkt": 0,
+              "units": 1,
+              "conf": 3,
+              "rat": "Thomas Ponder (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 2 runda(or)."
             },
             {
               "id": "auto-r3-t20-14",
               "cat": "🤖 Topp 20",
               "sel": "Matthew Watkins",
-              "svs": 1.5,
+              "svs": 1.55,
               "mkt": 0,
               "units": 1,
               "conf": 3,
@@ -489,12 +489,12 @@
             {
               "id": "auto-r3-t20-18",
               "cat": "🤖 Topp 20",
-              "sel": "Tim Widing",
-              "svs": 1.55,
+              "sel": "Carl Yuan",
+              "svs": 1.6,
               "mkt": 0,
               "units": 1,
               "conf": 3,
-              "rat": "Tim Widing (-5) på topp-20-gränsen. Med 2 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+              "rat": "Carl Yuan (-5) på topp-20-gränsen. Med 2 runda(or) kvar krävs bara stabilitet för att hänga kvar."
             },
             {
               "id": "auto-r3-low",
@@ -517,13 +517,149 @@
               "rat": "Rico Hoey är en av få spelare med konsekventa rundor hittills — bogeyfri är en realistisk possibility. Liten insats, fin uppsida om approach-spelet håller."
             }
           ]
+        },
+        "sondag": {
+          "kind": "daily",
+          "locked": false,
+          "generatedAt": "2026-12-12T21:58:55+00:00",
+          "headline": "Hoey drar iväg – Svensson jagad på minus nio",
+          "insights": [
+            {
+              "icon": "newspaper",
+              "h": "Reportage",
+              "b": "Rico Hoey kommenderar leaderboarden med tre slag försprång före Cole Hammer, men fältet är tätt packerat bakom dem med sex spelare samlade på -9. Hammer och femgradet Sigg/Svensson/Pak utgör en närmaste jägargrupp som ligger väl till för Q-School-kort, medan den breda mitten av amerikanska spelare inom fem slag av ledningen gör det svårt att förutspå slutresultatet. Tim Widing och övriga svenska aktörer ligger långt från toppen och får förlita sig på att andra misslyckats under finaldagen för att säkra sina positioner. Med två rundor återstående kommer vädret och form över 72 hål att vara avgörande — Hoeys tres-slag-marginal räcker långt ifrån till mållinjen."
+            },
+            {
+              "icon": "list.number",
+              "h": "Leaderboard live (R4)",
+              "b": "—  Rico Hoey  -13\n—  Cole Hammer  -10\n—  Greyson Sigg  -9\n—  Adam Svensson  -9\n—  John Pak  -9\n—  Adrien Dumont de Chassart  -9\n—  Travis Trace  -9\n—  Thomas Ponder  -8\n—  Vince Whaley  -7\n—  Brandon Hoelzer  -7\n\nKälla: ESPN."
+            },
+            {
+              "icon": "flag.fill",
+              "h": "🇸🇪 Svenskkollen",
+              "b": "1 svensk kvar i fältet.\n\n—  Tim Widing  -5  (i röda siffror)"
+            },
+            {
+              "icon": "scope",
+              "h": "Spridning i toppen",
+              "b": "Topp 10 ligger inom 6 slag från ledaren. 1 spelare inom 3 slag — vinnar-poolen är smal."
+            },
+            {
+              "icon": "wave.3.right",
+              "h": "Auto-genererat",
+              "b": "Den här rapporten genereras automatiskt varje morgon kl 08:00 svensk tid från ESPN-leaderboarden via en publik feed på GitHub. Reportage och rubrik skrivs av Claude. Spelen baseras på spelarpositioner och en enkel implicit-sannolikhetsmodell — odds är indikativa och måste verifieras mot Svenska Spel innan spel."
+            }
+          ],
+          "top5": [],
+          "bets": [
+            {
+              "id": "auto-r4-w1",
+              "cat": "🤖 Vinnare (uppdaterad)",
+              "sel": "Rico Hoey",
+              "svs": 1.5,
+              "mkt": 0,
+              "units": 1.5,
+              "conf": 4,
+              "rat": "Rico Hoey leder fältet på -13 efter R4. Med 1 runda(or) kvar är 54-håls-ledare-vinst statistiskt cirka 70-85% på PGA Tour. Indikativt pris baserat på position och rundor kvar — verifiera linjen hos Svenska Spel."
+            },
+            {
+              "id": "auto-r4-w2",
+              "cat": "🤖 Vinnare (värde)",
+              "sel": "Greyson Sigg",
+              "svs": 4.5,
+              "mkt": 0,
+              "units": 0.75,
+              "conf": 2,
+              "rat": "Greyson Sigg ligger 4 slag bakom ledaren. På en attack-runda kan han/hon ta sig in i finalbollen — indikativt longshot-pris."
+            },
+            {
+              "id": "auto-r4-t5-1",
+              "cat": "🤖 Topp 5",
+              "sel": "Cole Hammer",
+              "svs": 2.3,
+              "mkt": 0,
+              "units": 1.5,
+              "conf": 4,
+              "rat": "Cole Hammer (-10) sitter i topp-skiktet 3 slag bakom ledaren. Med 1 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+            },
+            {
+              "id": "auto-r4-t5-3",
+              "cat": "🤖 Topp 5",
+              "sel": "Adam Svensson",
+              "svs": 2.5,
+              "mkt": 0,
+              "units": 1.5,
+              "conf": 4,
+              "rat": "Adam Svensson (-9) sitter i topp-skiktet 4 slag bakom ledaren. Med 1 runda(or) kvar är topp-5 ett rimligt scenario från denna position."
+            },
+            {
+              "id": "auto-r4-t10-5",
+              "cat": "🤖 Topp 10",
+              "sel": "Adrien Dumont de Chassart",
+              "svs": 1.8,
+              "mkt": 0,
+              "units": 1,
+              "conf": 3,
+              "rat": "Adrien Dumont de Chassart (-9) ligger inom topp-10 just nu. Stark position att hålla över återstående 1 runda(or)."
+            },
+            {
+              "id": "auto-r4-t10-7",
+              "cat": "🤖 Topp 10",
+              "sel": "Thomas Ponder",
+              "svs": 1.9,
+              "mkt": 0,
+              "units": 1,
+              "conf": 3,
+              "rat": "Thomas Ponder (-8) ligger inom topp-10 just nu. Stark position att hålla över återstående 1 runda(or)."
+            },
+            {
+              "id": "auto-r4-t20-14",
+              "cat": "🤖 Topp 20",
+              "sel": "Matthew Watkins",
+              "svs": 1.55,
+              "mkt": 0,
+              "units": 1,
+              "conf": 3,
+              "rat": "Matthew Watkins (-6) på topp-20-gränsen. Med 1 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+            },
+            {
+              "id": "auto-r4-t20-18",
+              "cat": "🤖 Topp 20",
+              "sel": "Carl Yuan",
+              "svs": 1.6,
+              "mkt": 0,
+              "units": 1,
+              "conf": 3,
+              "rat": "Carl Yuan (-5) på topp-20-gränsen. Med 1 runda(or) kvar krävs bara stabilitet för att hänga kvar."
+            },
+            {
+              "id": "auto-r4-low",
+              "cat": "🤖 Lägsta runda R5",
+              "sel": "Luke Potter",
+              "svs": 12.0,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Luke Potter (-7) spelar utan press och har taket att klippa en attack-runda. Stort longshot-pris för liten insats."
+            },
+            {
+              "id": "auto-r4-bf",
+              "cat": "🤖 Bogeyfri runda",
+              "sel": "Rico Hoey",
+              "svs": 5.5,
+              "mkt": 0,
+              "units": 0.5,
+              "conf": 2,
+              "rat": "Rico Hoey är en av få spelare med konsekventa rundor hittills — bogeyfri är en realistisk possibility. Liten insats, fin uppsida om approach-spelet håller."
+            }
+          ]
         }
       },
       "edge": {
         "modelVersion": "0.7.0",
         "simulations": 10000,
-        "remainingRounds": 2,
-        "completedRounds": 2,
+        "remainingRounds": 1,
+        "completedRounds": 3,
         "roundStarted": true,
         "sigmaPerRound": 2.8,
         "assumedSSVig": 0.1,
@@ -533,63 +669,191 @@
         "rankingSource": "OWGR/DG",
         "picks": [
           {
-            "name": "Cole Hammer",
-            "mu": -0.22,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -10,
+            "name": "Rico Hoey",
+            "mu": 0.77,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -13,
             "markets": {
               "win": {
-                "prob": 0.1658,
-                "fairOdds": 6.03,
-                "estimatedSSOdds": 5.43,
+                "prob": 0.4036,
+                "fairOdds": 2.48,
+                "estimatedSSOdds": 2.23,
                 "confidence": "Stark"
               },
               "top5": {
-                "prob": 0.5229,
-                "fairOdds": 1.91,
-                "estimatedSSOdds": 1.72,
+                "prob": 0.8345,
+                "fairOdds": 1.2,
+                "estimatedSSOdds": 1.08,
                 "confidence": "Stark"
               },
               "top10": {
-                "prob": 0.7293,
+                "prob": 0.9481,
+                "fairOdds": 1.05,
+                "estimatedSSOdds": 0.95,
+                "confidence": "Stark"
+              },
+              "top20": {
+                "prob": 0.991,
+                "fairOdds": 1.01,
+                "estimatedSSOdds": 0.91,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Cole Hammer",
+            "mu": -0.2,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -10,
+            "markets": {
+              "win": {
+                "prob": 0.141,
+                "fairOdds": 7.09,
+                "estimatedSSOdds": 6.38,
+                "confidence": "Stark"
+              },
+              "top5": {
+                "prob": 0.5921,
+                "fairOdds": 1.69,
+                "estimatedSSOdds": 1.52,
+                "confidence": "Stark"
+              },
+              "top10": {
+                "prob": 0.8184,
+                "fairOdds": 1.22,
+                "estimatedSSOdds": 1.1,
+                "confidence": "Stark"
+              },
+              "top20": {
+                "prob": 0.9505,
+                "fairOdds": 1.05,
+                "estimatedSSOdds": 0.95,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Adrien Dumont de Chassart",
+            "mu": -0.38,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -9,
+            "markets": {
+              "win": {
+                "prob": 0.0907,
+                "fairOdds": 11.03,
+                "estimatedSSOdds": 9.93,
+                "confidence": "Lutar"
+              },
+              "top5": {
+                "prob": 0.4723,
+                "fairOdds": 2.12,
+                "estimatedSSOdds": 1.91,
+                "confidence": "Stark"
+              },
+              "top10": {
+                "prob": 0.7284,
                 "fairOdds": 1.37,
                 "estimatedSSOdds": 1.23,
                 "confidence": "Stark"
               },
               "top20": {
-                "prob": 0.8954,
-                "fairOdds": 1.12,
-                "estimatedSSOdds": 1.01,
+                "prob": 0.9139,
+                "fairOdds": 1.09,
+                "estimatedSSOdds": 0.98,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "John Pak",
+            "mu": -0.14,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -9,
+            "markets": {
+              "win": {
+                "prob": 0.0756,
+                "fairOdds": 13.23,
+                "estimatedSSOdds": 11.91,
+                "confidence": "Lutar"
+              },
+              "top5": {
+                "prob": 0.4375,
+                "fairOdds": 2.29,
+                "estimatedSSOdds": 2.06,
+                "confidence": "Stark"
+              },
+              "top10": {
+                "prob": 0.7071,
+                "fairOdds": 1.41,
+                "estimatedSSOdds": 1.27,
+                "confidence": "Stark"
+              },
+              "top20": {
+                "prob": 0.9072,
+                "fairOdds": 1.1,
+                "estimatedSSOdds": 0.99,
                 "confidence": "Stark"
               }
             }
           },
           {
             "name": "Travis Trace",
-            "mu": -0.06,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -10,
+            "mu": 0.03,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -9,
             "markets": {
               "win": {
-                "prob": 0.15,
-                "fairOdds": 6.67,
-                "estimatedSSOdds": 6.0,
-                "confidence": "Stark"
+                "prob": 0.0737,
+                "fairOdds": 13.57,
+                "estimatedSSOdds": 12.21,
+                "confidence": "Lutar"
               },
               "top5": {
-                "prob": 0.4934,
-                "fairOdds": 2.03,
-                "estimatedSSOdds": 1.83,
+                "prob": 0.4049,
+                "fairOdds": 2.47,
+                "estimatedSSOdds": 2.22,
                 "confidence": "Stark"
               },
               "top10": {
-                "prob": 0.6997,
-                "fairOdds": 1.43,
-                "estimatedSSOdds": 1.29,
+                "prob": 0.6736,
+                "fairOdds": 1.48,
+                "estimatedSSOdds": 1.33,
                 "confidence": "Stark"
               },
               "top20": {
-                "prob": 0.8788,
+                "prob": 0.8971,
+                "fairOdds": 1.11,
+                "estimatedSSOdds": 1.0,
+                "confidence": "Stark"
+              }
+            }
+          },
+          {
+            "name": "Greyson Sigg",
+            "mu": 0.35,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -9,
+            "markets": {
+              "win": {
+                "prob": 0.0577,
+                "fairOdds": 17.33,
+                "estimatedSSOdds": 15.6,
+                "confidence": "Lutar"
+              },
+              "top5": {
+                "prob": 0.3699,
+                "fairOdds": 2.7,
+                "estimatedSSOdds": 2.43,
+                "confidence": "Stark"
+              },
+              "top10": {
+                "prob": 0.6372,
+                "fairOdds": 1.57,
+                "estimatedSSOdds": 1.41,
+                "confidence": "Stark"
+              },
+              "top20": {
+                "prob": 0.8734,
                 "fairOdds": 1.14,
                 "estimatedSSOdds": 1.03,
                 "confidence": "Stark"
@@ -597,161 +861,33 @@
             }
           },
           {
-            "name": "Rico Hoey",
-            "mu": 0.92,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -12,
-            "markets": {
-              "win": {
-                "prob": 0.1419,
-                "fairOdds": 7.05,
-                "estimatedSSOdds": 6.34,
-                "confidence": "Stark"
-              },
-              "top5": {
-                "prob": 0.4897,
-                "fairOdds": 2.04,
-                "estimatedSSOdds": 1.84,
-                "confidence": "Stark"
-              },
-              "top10": {
-                "prob": 0.7086,
-                "fairOdds": 1.41,
-                "estimatedSSOdds": 1.27,
-                "confidence": "Stark"
-              },
-              "top20": {
-                "prob": 0.8862,
-                "fairOdds": 1.13,
-                "estimatedSSOdds": 1.02,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Adrien Dumont de Chassart",
-            "mu": -0.32,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -8,
-            "markets": {
-              "win": {
-                "prob": 0.0821,
-                "fairOdds": 12.18,
-                "estimatedSSOdds": 10.96,
-                "confidence": "Lutar"
-              },
-              "top5": {
-                "prob": 0.3429,
-                "fairOdds": 2.92,
-                "estimatedSSOdds": 2.63,
-                "confidence": "Stark"
-              },
-              "top10": {
-                "prob": 0.5618,
-                "fairOdds": 1.78,
-                "estimatedSSOdds": 1.6,
-                "confidence": "Stark"
-              },
-              "top20": {
-                "prob": 0.8015,
-                "fairOdds": 1.25,
-                "estimatedSSOdds": 1.12,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "John Pak",
-            "mu": -0.07,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -8,
-            "markets": {
-              "win": {
-                "prob": 0.0639,
-                "fairOdds": 15.65,
-                "estimatedSSOdds": 14.09,
-                "confidence": "Lutar"
-              },
-              "top5": {
-                "prob": 0.302,
-                "fairOdds": 3.31,
-                "estimatedSSOdds": 2.98,
-                "confidence": "Stark"
-              },
-              "top10": {
-                "prob": 0.5128,
-                "fairOdds": 1.95,
-                "estimatedSSOdds": 1.75,
-                "confidence": "Stark"
-              },
-              "top20": {
-                "prob": 0.7588,
-                "fairOdds": 1.32,
-                "estimatedSSOdds": 1.19,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
-            "name": "Greyson Sigg",
-            "mu": 0.38,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -9,
-            "markets": {
-              "win": {
-                "prob": 0.0631,
-                "fairOdds": 15.85,
-                "estimatedSSOdds": 14.27,
-                "confidence": "Lutar"
-              },
-              "top5": {
-                "prob": 0.3052,
-                "fairOdds": 3.28,
-                "estimatedSSOdds": 2.95,
-                "confidence": "Stark"
-              },
-              "top10": {
-                "prob": 0.5205,
-                "fairOdds": 1.92,
-                "estimatedSSOdds": 1.73,
-                "confidence": "Stark"
-              },
-              "top20": {
-                "prob": 0.7578,
-                "fairOdds": 1.32,
-                "estimatedSSOdds": 1.19,
-                "confidence": "Stark"
-              }
-            }
-          },
-          {
             "name": "Adam Svensson",
-            "mu": 0.47,
-            "muSource": "2r form 17% + baseline",
+            "mu": 0.43,
+            "muSource": "3r form 23% + baseline",
             "completedScore": -9,
             "markets": {
               "win": {
-                "prob": 0.0584,
-                "fairOdds": 17.12,
-                "estimatedSSOdds": 15.41,
+                "prob": 0.0515,
+                "fairOdds": 19.42,
+                "estimatedSSOdds": 17.48,
                 "confidence": "Lutar"
               },
               "top5": {
-                "prob": 0.291,
-                "fairOdds": 3.44,
-                "estimatedSSOdds": 3.1,
+                "prob": 0.3414,
+                "fairOdds": 2.93,
+                "estimatedSSOdds": 2.64,
                 "confidence": "Stark"
               },
               "top10": {
-                "prob": 0.5111,
-                "fairOdds": 1.96,
-                "estimatedSSOdds": 1.76,
+                "prob": 0.6169,
+                "fairOdds": 1.62,
+                "estimatedSSOdds": 1.46,
                 "confidence": "Stark"
               },
               "top20": {
-                "prob": 0.7543,
-                "fairOdds": 1.33,
-                "estimatedSSOdds": 1.2,
+                "prob": 0.86,
+                "fairOdds": 1.16,
+                "estimatedSSOdds": 1.04,
                 "confidence": "Stark"
               }
             }
@@ -759,381 +895,253 @@
           {
             "name": "Thomas Ponder",
             "mu": -0.05,
-            "muSource": "2r form 17% + baseline",
+            "muSource": "3r form 23% + baseline",
             "completedScore": -8,
             "markets": {
               "win": {
-                "prob": 0.0581,
-                "fairOdds": 17.21,
-                "estimatedSSOdds": 15.49,
-                "confidence": "Lutar"
+                "prob": 0.0349,
+                "fairOdds": 28.65,
+                "estimatedSSOdds": 25.79,
+                "confidence": "Jämn"
               },
               "top5": {
-                "prob": 0.2926,
-                "fairOdds": 3.42,
-                "estimatedSSOdds": 3.08,
+                "prob": 0.294,
+                "fairOdds": 3.4,
+                "estimatedSSOdds": 3.06,
                 "confidence": "Stark"
               },
               "top10": {
-                "prob": 0.5088,
-                "fairOdds": 1.97,
-                "estimatedSSOdds": 1.77,
+                "prob": 0.5518,
+                "fairOdds": 1.81,
+                "estimatedSSOdds": 1.63,
                 "confidence": "Stark"
               },
               "top20": {
-                "prob": 0.7555,
-                "fairOdds": 1.32,
-                "estimatedSSOdds": 1.19,
+                "prob": 0.8212,
+                "fairOdds": 1.22,
+                "estimatedSSOdds": 1.1,
                 "confidence": "Stark"
               }
             }
           },
           {
             "name": "Noah Goodwin",
-            "mu": 0.21,
-            "muSource": "2r form 17% + baseline",
+            "mu": 0.19,
+            "muSource": "3r form 23% + baseline",
             "completedScore": -7,
             "markets": {
               "win": {
-                "prob": 0.0321,
-                "fairOdds": 31.15,
-                "estimatedSSOdds": 28.04,
-                "confidence": "Jämn"
+                "prob": 0.0116,
+                "fairOdds": 86.21,
+                "estimatedSSOdds": 77.59,
+                "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.1892,
-                "fairOdds": 5.29,
-                "estimatedSSOdds": 4.76,
+                "prob": 0.1533,
+                "fairOdds": 6.52,
+                "estimatedSSOdds": 5.87,
                 "confidence": "Lutar"
               },
               "top10": {
-                "prob": 0.3657,
-                "fairOdds": 2.73,
-                "estimatedSSOdds": 2.46,
+                "prob": 0.3712,
+                "fairOdds": 2.69,
+                "estimatedSSOdds": 2.42,
                 "confidence": "Lutar"
               },
               "top20": {
-                "prob": 0.6172,
-                "fairOdds": 1.62,
-                "estimatedSSOdds": 1.46,
+                "prob": 0.6836,
+                "fairOdds": 1.46,
+                "estimatedSSOdds": 1.31,
                 "confidence": "Stark"
               }
             }
           },
           {
             "name": "Davis Riley",
-            "mu": -0.29,
-            "muSource": "2r form 17% + baseline",
+            "mu": -0.27,
+            "muSource": "3r form 23% + baseline",
             "completedScore": -6,
             "markets": {
               "win": {
-                "prob": 0.0289,
-                "fairOdds": 34.6,
-                "estimatedSSOdds": 31.14,
-                "confidence": "Jämn"
+                "prob": 0.0096,
+                "fairOdds": 104.17,
+                "estimatedSSOdds": 93.75,
+                "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.1829,
-                "fairOdds": 5.47,
-                "estimatedSSOdds": 4.92,
-                "confidence": "Lutar"
+                "prob": 0.1169,
+                "fairOdds": 8.55,
+                "estimatedSSOdds": 7.7,
+                "confidence": "Jämn"
               },
               "top10": {
-                "prob": 0.3617,
-                "fairOdds": 2.76,
-                "estimatedSSOdds": 2.48,
+                "prob": 0.3044,
+                "fairOdds": 3.29,
+                "estimatedSSOdds": 2.96,
                 "confidence": "Lutar"
               },
               "top20": {
-                "prob": 0.6209,
-                "fairOdds": 1.61,
-                "estimatedSSOdds": 1.45,
+                "prob": 0.6106,
+                "fairOdds": 1.64,
+                "estimatedSSOdds": 1.48,
                 "confidence": "Stark"
               }
             }
           },
           {
-            "name": "Takumi Kanaya",
-            "mu": -0.01,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -5,
+            "name": "Luke Potter",
+            "mu": 1.23,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -7,
             "markets": {
               "win": {
-                "prob": 0.0134,
-                "fairOdds": 74.63,
-                "estimatedSSOdds": 67.17,
+                "prob": 0.0066,
+                "fairOdds": 151.52,
+                "estimatedSSOdds": 136.37,
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0974,
-                "fairOdds": 10.27,
-                "estimatedSSOdds": 9.24,
+                "prob": 0.0831,
+                "fairOdds": 12.03,
+                "estimatedSSOdds": 10.83,
                 "confidence": "Jämn"
               },
               "top10": {
-                "prob": 0.2277,
-                "fairOdds": 4.39,
-                "estimatedSSOdds": 3.95,
+                "prob": 0.2445,
+                "fairOdds": 4.09,
+                "estimatedSSOdds": 3.68,
                 "confidence": "Jämn"
               },
               "top20": {
-                "prob": 0.4654,
-                "fairOdds": 2.15,
-                "estimatedSSOdds": 1.94,
+                "prob": 0.5463,
+                "fairOdds": 1.83,
+                "estimatedSSOdds": 1.65,
+                "confidence": "Lutar"
+              }
+            }
+          },
+          {
+            "name": "Brandon Hoelzer",
+            "mu": 1.23,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -7,
+            "markets": {
+              "win": {
+                "prob": 0.0056,
+                "fairOdds": 178.57,
+                "estimatedSSOdds": 160.71,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0852,
+                "fairOdds": 11.74,
+                "estimatedSSOdds": 10.57,
+                "confidence": "Jämn"
+              },
+              "top10": {
+                "prob": 0.2478,
+                "fairOdds": 4.04,
+                "estimatedSSOdds": 3.64,
+                "confidence": "Jämn"
+              },
+              "top20": {
+                "prob": 0.538,
+                "fairOdds": 1.86,
+                "estimatedSSOdds": 1.67,
+                "confidence": "Lutar"
+              }
+            }
+          },
+          {
+            "name": "Vince Whaley",
+            "mu": 1.23,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -7,
+            "markets": {
+              "win": {
+                "prob": 0.0054,
+                "fairOdds": 185.19,
+                "estimatedSSOdds": 166.67,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0853,
+                "fairOdds": 11.72,
+                "estimatedSSOdds": 10.55,
+                "confidence": "Jämn"
+              },
+              "top10": {
+                "prob": 0.2478,
+                "fairOdds": 4.04,
+                "estimatedSSOdds": 3.64,
+                "confidence": "Jämn"
+              },
+              "top20": {
+                "prob": 0.5408,
+                "fairOdds": 1.85,
+                "estimatedSSOdds": 1.67,
                 "confidence": "Lutar"
               }
             }
           },
           {
             "name": "Bronson Burgoon",
-            "mu": 0.52,
-            "muSource": "2r form 17% + baseline",
+            "mu": 0.48,
+            "muSource": "3r form 23% + baseline",
             "completedScore": -6,
             "markets": {
               "win": {
-                "prob": 0.0112,
-                "fairOdds": 89.29,
-                "estimatedSSOdds": 80.36,
+                "prob": 0.0053,
+                "fairOdds": 188.68,
+                "estimatedSSOdds": 169.81,
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0948,
-                "fairOdds": 10.55,
-                "estimatedSSOdds": 9.5,
+                "prob": 0.0727,
+                "fairOdds": 13.76,
+                "estimatedSSOdds": 12.38,
                 "confidence": "Jämn"
               },
               "top10": {
-                "prob": 0.2227,
-                "fairOdds": 4.49,
-                "estimatedSSOdds": 4.04,
+                "prob": 0.215,
+                "fairOdds": 4.65,
+                "estimatedSSOdds": 4.19,
                 "confidence": "Jämn"
               },
               "top20": {
-                "prob": 0.4585,
-                "fairOdds": 2.18,
-                "estimatedSSOdds": 1.96,
-                "confidence": "Lutar"
-              }
-            }
-          },
-          {
-            "name": "John Marshall Butler",
-            "mu": 0.12,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -5,
-            "markets": {
-              "win": {
-                "prob": 0.0105,
-                "fairOdds": 95.24,
-                "estimatedSSOdds": 85.72,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0801,
-                "fairOdds": 12.48,
-                "estimatedSSOdds": 11.23,
-                "confidence": "Jämn"
-              },
-              "top10": {
-                "prob": 0.2025,
-                "fairOdds": 4.94,
-                "estimatedSSOdds": 4.45,
-                "confidence": "Jämn"
-              },
-              "top20": {
-                "prob": 0.4354,
-                "fairOdds": 2.3,
-                "estimatedSSOdds": 2.07,
-                "confidence": "Lutar"
-              }
-            }
-          },
-          {
-            "name": "Thomas Rosenmueller",
-            "mu": 0.19,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -5,
-            "markets": {
-              "win": {
-                "prob": 0.0097,
-                "fairOdds": 103.09,
-                "estimatedSSOdds": 92.78,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0827,
-                "fairOdds": 12.09,
-                "estimatedSSOdds": 10.88,
-                "confidence": "Jämn"
-              },
-              "top10": {
-                "prob": 0.1958,
-                "fairOdds": 5.11,
-                "estimatedSSOdds": 4.6,
-                "confidence": "Jämn"
-              },
-              "top20": {
-                "prob": 0.426,
-                "fairOdds": 2.35,
-                "estimatedSSOdds": 2.12,
+                "prob": 0.5009,
+                "fairOdds": 2.0,
+                "estimatedSSOdds": 1.8,
                 "confidence": "Lutar"
               }
             }
           },
           {
             "name": "Taylor Montgomery",
-            "mu": 0.26,
-            "muSource": "2r form 17% + baseline",
+            "mu": 0.24,
+            "muSource": "3r form 23% + baseline",
             "completedScore": -5,
             "markets": {
               "win": {
-                "prob": 0.0092,
-                "fairOdds": 108.7,
-                "estimatedSSOdds": 97.83,
+                "prob": 0.0025,
+                "fairOdds": 400.0,
+                "estimatedSSOdds": 360.0,
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0789,
-                "fairOdds": 12.67,
-                "estimatedSSOdds": 11.4,
-                "confidence": "Jämn"
-              },
-              "top10": {
-                "prob": 0.1924,
-                "fairOdds": 5.2,
-                "estimatedSSOdds": 4.68,
-                "confidence": "Jämn"
-              },
-              "top20": {
-                "prob": 0.4177,
-                "fairOdds": 2.39,
-                "estimatedSSOdds": 2.15,
-                "confidence": "Lutar"
-              }
-            }
-          },
-          {
-            "name": "Luke Potter",
-            "mu": 1.33,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -7,
-            "markets": {
-              "win": {
-                "prob": 0.0076,
-                "fairOdds": 131.58,
-                "estimatedSSOdds": 118.42,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0719,
-                "fairOdds": 13.91,
-                "estimatedSSOdds": 12.52,
-                "confidence": "Jämn"
-              },
-              "top10": {
-                "prob": 0.1771,
-                "fairOdds": 5.65,
-                "estimatedSSOdds": 5.09,
-                "confidence": "Jämn"
-              },
-              "top20": {
-                "prob": 0.3896,
-                "fairOdds": 2.57,
-                "estimatedSSOdds": 2.31,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Vince Whaley",
-            "mu": 1.33,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -7,
-            "markets": {
-              "win": {
-                "prob": 0.0073,
-                "fairOdds": 136.99,
-                "estimatedSSOdds": 123.29,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.07,
-                "fairOdds": 14.29,
-                "estimatedSSOdds": 12.86,
-                "confidence": "Jämn"
-              },
-              "top10": {
-                "prob": 0.1756,
-                "fairOdds": 5.69,
-                "estimatedSSOdds": 5.12,
-                "confidence": "Jämn"
-              },
-              "top20": {
-                "prob": 0.3906,
-                "fairOdds": 2.56,
-                "estimatedSSOdds": 2.3,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Joey Savoie",
-            "mu": 0.31,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -5,
-            "markets": {
-              "win": {
-                "prob": 0.0071,
-                "fairOdds": 140.85,
-                "estimatedSSOdds": 126.77,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0687,
-                "fairOdds": 14.56,
-                "estimatedSSOdds": 13.1,
+                "prob": 0.0413,
+                "fairOdds": 24.21,
+                "estimatedSSOdds": 21.79,
                 "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.1784,
-                "fairOdds": 5.61,
-                "estimatedSSOdds": 5.05,
+                "prob": 0.1476,
+                "fairOdds": 6.78,
+                "estimatedSSOdds": 6.1,
                 "confidence": "Jämn"
               },
               "top20": {
-                "prob": 0.3907,
-                "fairOdds": 2.56,
-                "estimatedSSOdds": 2.3,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Brandon Hoelzer",
-            "mu": 1.33,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -7,
-            "markets": {
-              "win": {
-                "prob": 0.0063,
-                "fairOdds": 158.73,
-                "estimatedSSOdds": 142.86,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0693,
-                "fairOdds": 14.43,
-                "estimatedSSOdds": 12.99,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.1771,
-                "fairOdds": 5.65,
-                "estimatedSSOdds": 5.09,
-                "confidence": "Jämn"
-              },
-              "top20": {
-                "prob": 0.3965,
+                "prob": 0.3972,
                 "fairOdds": 2.52,
                 "estimatedSSOdds": 2.27,
                 "confidence": "Jämn"
@@ -1141,673 +1149,801 @@
             }
           },
           {
-            "name": "Dylan Wu",
-            "mu": 0.53,
-            "muSource": "2r form 17% + baseline",
+            "name": "John Marshall Butler",
+            "mu": 0.11,
+            "muSource": "3r form 23% + baseline",
             "completedScore": -5,
             "markets": {
               "win": {
-                "prob": 0.0063,
-                "fairOdds": 158.73,
-                "estimatedSSOdds": 142.86,
+                "prob": 0.0023,
+                "fairOdds": 434.78,
+                "estimatedSSOdds": 391.3,
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0585,
-                "fairOdds": 17.09,
-                "estimatedSSOdds": 15.38,
+                "prob": 0.044,
+                "fairOdds": 22.73,
+                "estimatedSSOdds": 20.46,
                 "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.1551,
-                "fairOdds": 6.45,
-                "estimatedSSOdds": 5.81,
+                "prob": 0.1536,
+                "fairOdds": 6.51,
+                "estimatedSSOdds": 5.86,
                 "confidence": "Jämn"
               },
               "top20": {
-                "prob": 0.3631,
-                "fairOdds": 2.75,
-                "estimatedSSOdds": 2.48,
-                "confidence": "Jämn"
+                "prob": 0.4084,
+                "fairOdds": 2.45,
+                "estimatedSSOdds": 2.21,
+                "confidence": "Lutar"
               }
             }
           },
           {
-            "name": "A.J. Ewart",
-            "mu": 0.08,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -4,
-            "markets": {
-              "win": {
-                "prob": 0.006,
-                "fairOdds": 166.67,
-                "estimatedSSOdds": 150.0,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0531,
-                "fairOdds": 18.83,
-                "estimatedSSOdds": 16.95,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.1403,
-                "fairOdds": 7.13,
-                "estimatedSSOdds": 6.42,
-                "confidence": "Jämn"
-              },
-              "top20": {
-                "prob": 0.3423,
-                "fairOdds": 2.92,
-                "estimatedSSOdds": 2.63,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Jackson Van Paris",
-            "mu": 0.65,
-            "muSource": "2r form 17% + baseline",
+            "name": "Takumi Kanaya",
+            "mu": -0.01,
+            "muSource": "3r form 23% + baseline",
             "completedScore": -5,
             "markets": {
               "win": {
-                "prob": 0.0048,
-                "fairOdds": 208.33,
-                "estimatedSSOdds": 187.5,
+                "prob": 0.0022,
+                "fairOdds": 454.55,
+                "estimatedSSOdds": 409.1,
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0497,
-                "fairOdds": 20.12,
-                "estimatedSSOdds": 18.11,
+                "prob": 0.0485,
+                "fairOdds": 20.62,
+                "estimatedSSOdds": 18.56,
                 "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.1364,
-                "fairOdds": 7.33,
-                "estimatedSSOdds": 6.6,
+                "prob": 0.1736,
+                "fairOdds": 5.76,
+                "estimatedSSOdds": 5.18,
                 "confidence": "Jämn"
               },
               "top20": {
-                "prob": 0.331,
-                "fairOdds": 3.02,
-                "estimatedSSOdds": 2.72,
-                "confidence": "Jämn"
+                "prob": 0.4399,
+                "fairOdds": 2.27,
+                "estimatedSSOdds": 2.04,
+                "confidence": "Lutar"
               }
             }
           },
           {
-            "name": "John VanDerLaan",
+            "name": "Joey Savoie",
             "mu": 0.29,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -4,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -5,
             "markets": {
               "win": {
-                "prob": 0.0045,
-                "fairOdds": 222.22,
-                "estimatedSSOdds": 200.0,
+                "prob": 0.0021,
+                "fairOdds": 476.19,
+                "estimatedSSOdds": 428.57,
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0438,
-                "fairOdds": 22.83,
-                "estimatedSSOdds": 20.55,
+                "prob": 0.0403,
+                "fairOdds": 24.81,
+                "estimatedSSOdds": 22.33,
                 "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.1216,
-                "fairOdds": 8.22,
-                "estimatedSSOdds": 7.4,
+                "prob": 0.1371,
+                "fairOdds": 7.29,
+                "estimatedSSOdds": 6.56,
                 "confidence": "Jämn"
               },
               "top20": {
-                "prob": 0.3064,
-                "fairOdds": 3.26,
-                "estimatedSSOdds": 2.93,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Justin Biwer",
-            "mu": 0.34,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -4,
-            "markets": {
-              "win": {
-                "prob": 0.0043,
-                "fairOdds": 232.56,
-                "estimatedSSOdds": 209.3,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0424,
-                "fairOdds": 23.58,
-                "estimatedSSOdds": 21.22,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.1206,
-                "fairOdds": 8.29,
-                "estimatedSSOdds": 7.46,
-                "confidence": "Jämn"
-              },
-              "top20": {
-                "prob": 0.3021,
-                "fairOdds": 3.31,
-                "estimatedSSOdds": 2.98,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Jimmy Stanger",
-            "mu": 0.55,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -4,
-            "markets": {
-              "win": {
-                "prob": 0.0038,
-                "fairOdds": 263.16,
-                "estimatedSSOdds": 236.84,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0346,
-                "fairOdds": 28.9,
-                "estimatedSSOdds": 26.01,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.0955,
-                "fairOdds": 10.47,
-                "estimatedSSOdds": 9.42,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 0.2584,
-                "fairOdds": 3.87,
-                "estimatedSSOdds": 3.48,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Danny Walker",
-            "mu": 0.39,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -4,
-            "markets": {
-              "win": {
-                "prob": 0.0037,
-                "fairOdds": 270.27,
-                "estimatedSSOdds": 243.24,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0393,
-                "fairOdds": 25.45,
-                "estimatedSSOdds": 22.91,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.1136,
-                "fairOdds": 8.8,
-                "estimatedSSOdds": 7.92,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 0.2971,
-                "fairOdds": 3.37,
-                "estimatedSSOdds": 3.03,
+                "prob": 0.3841,
+                "fairOdds": 2.6,
+                "estimatedSSOdds": 2.34,
                 "confidence": "Jämn"
               }
             }
           },
           {
             "name": "Ryan Voois",
-            "mu": 1.42,
-            "muSource": "2r form 17% + baseline",
+            "mu": 1.31,
+            "muSource": "3r form 23% + baseline",
             "completedScore": -6,
             "markets": {
               "win": {
-                "prob": 0.0033,
-                "fairOdds": 303.03,
-                "estimatedSSOdds": 272.73,
+                "prob": 0.002,
+                "fairOdds": 500.0,
+                "estimatedSSOdds": 450.0,
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0357,
-                "fairOdds": 28.01,
-                "estimatedSSOdds": 25.21,
+                "prob": 0.0403,
+                "fairOdds": 24.81,
+                "estimatedSSOdds": 22.33,
                 "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.1091,
-                "fairOdds": 9.17,
-                "estimatedSSOdds": 8.25,
+                "prob": 0.1418,
+                "fairOdds": 7.05,
+                "estimatedSSOdds": 6.34,
+                "confidence": "Jämn"
+              },
+              "top20": {
+                "prob": 0.3926,
+                "fairOdds": 2.55,
+                "estimatedSSOdds": 2.29,
+                "confidence": "Jämn"
+              }
+            }
+          },
+          {
+            "name": "Thomas Rosenmueller",
+            "mu": 0.18,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -5,
+            "markets": {
+              "win": {
+                "prob": 0.002,
+                "fairOdds": 500.0,
+                "estimatedSSOdds": 450.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0444,
+                "fairOdds": 22.52,
+                "estimatedSSOdds": 20.27,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.1532,
+                "fairOdds": 6.53,
+                "estimatedSSOdds": 5.88,
+                "confidence": "Jämn"
+              },
+              "top20": {
+                "prob": 0.4067,
+                "fairOdds": 2.46,
+                "estimatedSSOdds": 2.21,
+                "confidence": "Lutar"
+              }
+            }
+          },
+          {
+            "name": "Jackson Van Paris",
+            "mu": 0.6,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -5,
+            "markets": {
+              "win": {
+                "prob": 0.002,
+                "fairOdds": 500.0,
+                "estimatedSSOdds": 450.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0339,
+                "fairOdds": 29.5,
+                "estimatedSSOdds": 26.55,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.1195,
+                "fairOdds": 8.37,
+                "estimatedSSOdds": 7.53,
                 "confidence": "Svag"
               },
               "top20": {
-                "prob": 0.2846,
-                "fairOdds": 3.51,
-                "estimatedSSOdds": 3.16,
+                "prob": 0.3482,
+                "fairOdds": 2.87,
+                "estimatedSSOdds": 2.58,
+                "confidence": "Jämn"
+              }
+            }
+          },
+          {
+            "name": "Dylan Wu",
+            "mu": 0.48,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -5,
+            "markets": {
+              "win": {
+                "prob": 0.0017,
+                "fairOdds": 588.24,
+                "estimatedSSOdds": 529.42,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0339,
+                "fairOdds": 29.5,
+                "estimatedSSOdds": 26.55,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.1293,
+                "fairOdds": 7.73,
+                "estimatedSSOdds": 6.96,
+                "confidence": "Jämn"
+              },
+              "top20": {
+                "prob": 0.3698,
+                "fairOdds": 2.7,
+                "estimatedSSOdds": 2.43,
                 "confidence": "Jämn"
               }
             }
           },
           {
             "name": "Matthew Watkins",
-            "mu": 1.42,
-            "muSource": "2r form 17% + baseline",
+            "mu": 1.31,
+            "muSource": "3r form 23% + baseline",
             "completedScore": -6,
             "markets": {
               "win": {
-                "prob": 0.0033,
-                "fairOdds": 303.03,
-                "estimatedSSOdds": 272.73,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0367,
-                "fairOdds": 27.25,
-                "estimatedSSOdds": 24.53,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.109,
-                "fairOdds": 9.17,
-                "estimatedSSOdds": 8.25,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 0.2856,
-                "fairOdds": 3.5,
-                "estimatedSSOdds": 3.15,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Trent Phillips",
-            "mu": 0.48,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -4,
-            "markets": {
-              "win": {
-                "prob": 0.003,
-                "fairOdds": 333.33,
-                "estimatedSSOdds": 300.0,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0359,
-                "fairOdds": 27.86,
-                "estimatedSSOdds": 25.07,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.1023,
-                "fairOdds": 9.78,
-                "estimatedSSOdds": 8.8,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 0.269,
-                "fairOdds": 3.72,
-                "estimatedSSOdds": 3.35,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Ben Martin",
-            "mu": 0.73,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -4,
-            "markets": {
-              "win": {
-                "prob": 0.0029,
-                "fairOdds": 344.83,
-                "estimatedSSOdds": 310.35,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0291,
-                "fairOdds": 34.36,
-                "estimatedSSOdds": 30.92,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.0864,
-                "fairOdds": 11.57,
-                "estimatedSSOdds": 10.41,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 0.2392,
-                "fairOdds": 4.18,
-                "estimatedSSOdds": 3.76,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Nicolo Galletti",
-            "mu": 0.58,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -4,
-            "markets": {
-              "win": {
-                "prob": 0.0028,
-                "fairOdds": 357.14,
-                "estimatedSSOdds": 321.43,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.032,
-                "fairOdds": 31.25,
-                "estimatedSSOdds": 28.12,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.0968,
-                "fairOdds": 10.33,
-                "estimatedSSOdds": 9.3,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 0.2579,
-                "fairOdds": 3.88,
-                "estimatedSSOdds": 3.49,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Carson Bacha",
-            "mu": 0.66,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -4,
-            "markets": {
-              "win": {
-                "prob": 0.0024,
-                "fairOdds": 416.67,
-                "estimatedSSOdds": 375.0,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0271,
-                "fairOdds": 36.9,
-                "estimatedSSOdds": 33.21,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.0881,
-                "fairOdds": 11.35,
-                "estimatedSSOdds": 10.21,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 0.2467,
-                "fairOdds": 4.05,
-                "estimatedSSOdds": 3.65,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Hank Lebioda",
-            "mu": 0.54,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -3,
-            "markets": {
-              "win": {
-                "prob": 0.0016,
-                "fairOdds": 625.0,
-                "estimatedSSOdds": 562.5,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0166,
-                "fairOdds": 60.24,
-                "estimatedSSOdds": 54.22,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.0598,
-                "fairOdds": 16.72,
-                "estimatedSSOdds": 15.05,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 0.1892,
-                "fairOdds": 5.29,
-                "estimatedSSOdds": 4.76,
-                "confidence": "Svag"
-              }
-            }
-          },
-          {
-            "name": "Tim Widing",
-            "mu": 1.5,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -5,
-            "markets": {
-              "win": {
-                "prob": 0.0015,
-                "fairOdds": 666.67,
-                "estimatedSSOdds": 600.0,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0181,
-                "fairOdds": 55.25,
-                "estimatedSSOdds": 49.73,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.0622,
-                "fairOdds": 16.08,
-                "estimatedSSOdds": 14.47,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 0.1948,
-                "fairOdds": 5.13,
-                "estimatedSSOdds": 4.62,
-                "confidence": "Svag"
-              }
-            }
-          },
-          {
-            "name": "Carl Yuan",
-            "mu": 1.5,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -5,
-            "markets": {
-              "win": {
                 "prob": 0.0014,
                 "fairOdds": 714.29,
                 "estimatedSSOdds": 642.86,
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0208,
-                "fairOdds": 48.08,
-                "estimatedSSOdds": 43.27,
+                "prob": 0.0406,
+                "fairOdds": 24.63,
+                "estimatedSSOdds": 22.17,
                 "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.0624,
-                "fairOdds": 16.03,
-                "estimatedSSOdds": 14.43,
-                "confidence": "Svag"
+                "prob": 0.1422,
+                "fairOdds": 7.03,
+                "estimatedSSOdds": 6.33,
+                "confidence": "Jämn"
               },
               "top20": {
-                "prob": 0.1959,
-                "fairOdds": 5.1,
-                "estimatedSSOdds": 4.59,
-                "confidence": "Svag"
-              }
-            }
-          },
-          {
-            "name": "Chan Kim",
-            "mu": 0.42,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -3,
-            "markets": {
-              "win": {
-                "prob": 0.0014,
-                "fairOdds": 714.29,
-                "estimatedSSOdds": 642.86,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0205,
-                "fairOdds": 48.78,
-                "estimatedSSOdds": 43.9,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.0685,
-                "fairOdds": 14.6,
-                "estimatedSSOdds": 13.14,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 0.2079,
-                "fairOdds": 4.81,
-                "estimatedSSOdds": 4.33,
+                "prob": 0.3932,
+                "fairOdds": 2.54,
+                "estimatedSSOdds": 2.29,
                 "confidence": "Jämn"
               }
             }
           },
           {
             "name": "Drew Goodman",
-            "mu": 1.5,
-            "muSource": "2r form 17% + baseline",
+            "mu": 1.38,
+            "muSource": "3r form 23% + baseline",
             "completedScore": -5,
             "markets": {
               "win": {
-                "prob": 0.0013,
-                "fairOdds": 769.23,
-                "estimatedSSOdds": 692.31,
+                "prob": 0.0011,
+                "fairOdds": 909.09,
+                "estimatedSSOdds": 818.18,
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0191,
-                "fairOdds": 52.36,
-                "estimatedSSOdds": 47.12,
+                "prob": 0.0169,
+                "fairOdds": 59.17,
+                "estimatedSSOdds": 53.25,
                 "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.0613,
-                "fairOdds": 16.31,
-                "estimatedSSOdds": 14.68,
+                "prob": 0.0715,
+                "fairOdds": 13.99,
+                "estimatedSSOdds": 12.59,
                 "confidence": "Svag"
               },
               "top20": {
-                "prob": 0.1922,
-                "fairOdds": 5.2,
-                "estimatedSSOdds": 4.68,
+                "prob": 0.2499,
+                "fairOdds": 4.0,
+                "estimatedSSOdds": 3.6,
+                "confidence": "Jämn"
+              }
+            }
+          },
+          {
+            "name": "A.J. Ewart",
+            "mu": 0.07,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -4,
+            "markets": {
+              "win": {
+                "prob": 0.0009,
+                "fairOdds": 1111.11,
+                "estimatedSSOdds": 1000.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0198,
+                "fairOdds": 50.51,
+                "estimatedSSOdds": 45.46,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0847,
+                "fairOdds": 11.81,
+                "estimatedSSOdds": 10.63,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.2865,
+                "fairOdds": 3.49,
+                "estimatedSSOdds": 3.14,
+                "confidence": "Jämn"
+              }
+            }
+          },
+          {
+            "name": "Trent Phillips",
+            "mu": 0.45,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -4,
+            "markets": {
+              "win": {
+                "prob": 0.0007,
+                "fairOdds": 1428.57,
+                "estimatedSSOdds": 1285.71,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0183,
+                "fairOdds": 54.64,
+                "estimatedSSOdds": 49.18,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0729,
+                "fairOdds": 13.72,
+                "estimatedSSOdds": 12.35,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.2518,
+                "fairOdds": 3.97,
+                "estimatedSSOdds": 3.57,
+                "confidence": "Jämn"
+              }
+            }
+          },
+          {
+            "name": "Ben Martin",
+            "mu": 0.68,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -4,
+            "markets": {
+              "win": {
+                "prob": 0.0007,
+                "fairOdds": 1428.57,
+                "estimatedSSOdds": 1285.71,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0128,
+                "fairOdds": 78.12,
+                "estimatedSSOdds": 70.31,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0616,
+                "fairOdds": 16.23,
+                "estimatedSSOdds": 14.61,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.224,
+                "fairOdds": 4.46,
+                "estimatedSSOdds": 4.01,
+                "confidence": "Jämn"
+              }
+            }
+          },
+          {
+            "name": "Carl Yuan",
+            "mu": 1.38,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -5,
+            "markets": {
+              "win": {
+                "prob": 0.0006,
+                "fairOdds": 1666.67,
+                "estimatedSSOdds": 1500.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0158,
+                "fairOdds": 63.29,
+                "estimatedSSOdds": 56.96,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0721,
+                "fairOdds": 13.87,
+                "estimatedSSOdds": 12.48,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.2511,
+                "fairOdds": 3.98,
+                "estimatedSSOdds": 3.58,
+                "confidence": "Jämn"
+              }
+            }
+          },
+          {
+            "name": "Tim Widing",
+            "mu": 1.38,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -5,
+            "markets": {
+              "win": {
+                "prob": 0.0006,
+                "fairOdds": 1666.67,
+                "estimatedSSOdds": 1500.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0161,
+                "fairOdds": 62.11,
+                "estimatedSSOdds": 55.9,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0738,
+                "fairOdds": 13.55,
+                "estimatedSSOdds": 12.2,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.2513,
+                "fairOdds": 3.98,
+                "estimatedSSOdds": 3.58,
+                "confidence": "Jämn"
+              }
+            }
+          },
+          {
+            "name": "Jimmy Stanger",
+            "mu": 0.51,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -4,
+            "markets": {
+              "win": {
+                "prob": 0.0005,
+                "fairOdds": 2000.0,
+                "estimatedSSOdds": 1800.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0187,
+                "fairOdds": 53.48,
+                "estimatedSSOdds": 48.13,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0689,
+                "fairOdds": 14.51,
+                "estimatedSSOdds": 13.06,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.2446,
+                "fairOdds": 4.09,
+                "estimatedSSOdds": 3.68,
+                "confidence": "Jämn"
+              }
+            }
+          },
+          {
+            "name": "Danny Walker",
+            "mu": 0.36,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -4,
+            "markets": {
+              "win": {
+                "prob": 0.0005,
+                "fairOdds": 2000.0,
+                "estimatedSSOdds": 1800.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0141,
+                "fairOdds": 70.92,
+                "estimatedSSOdds": 63.83,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0684,
+                "fairOdds": 14.62,
+                "estimatedSSOdds": 13.16,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.2516,
+                "fairOdds": 3.97,
+                "estimatedSSOdds": 3.57,
+                "confidence": "Jämn"
+              }
+            }
+          },
+          {
+            "name": "John VanDerLaan",
+            "mu": 0.27,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -4,
+            "markets": {
+              "win": {
+                "prob": 0.0005,
+                "fairOdds": 2000.0,
+                "estimatedSSOdds": 1800.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0189,
+                "fairOdds": 52.91,
+                "estimatedSSOdds": 47.62,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0798,
+                "fairOdds": 12.53,
+                "estimatedSSOdds": 11.28,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.2629,
+                "fairOdds": 3.8,
+                "estimatedSSOdds": 3.42,
+                "confidence": "Jämn"
+              }
+            }
+          },
+          {
+            "name": "Chandler Blanchet",
+            "mu": -0.03,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -3,
+            "markets": {
+              "win": {
+                "prob": 0.0005,
+                "fairOdds": 2000.0,
+                "estimatedSSOdds": 1800.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0085,
+                "fairOdds": 117.65,
+                "estimatedSSOdds": 105.89,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0452,
+                "fairOdds": 22.12,
+                "estimatedSSOdds": 19.91,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.1851,
+                "fairOdds": 5.4,
+                "estimatedSSOdds": 4.86,
+                "confidence": "Svag"
+              }
+            }
+          },
+          {
+            "name": "Nicolo Galletti",
+            "mu": 0.54,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -4,
+            "markets": {
+              "win": {
+                "prob": 0.0004,
+                "fairOdds": 2500.0,
+                "estimatedSSOdds": 2250.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0156,
+                "fairOdds": 64.1,
+                "estimatedSSOdds": 57.69,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0641,
+                "fairOdds": 15.6,
+                "estimatedSSOdds": 14.04,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.2408,
+                "fairOdds": 4.15,
+                "estimatedSSOdds": 3.74,
+                "confidence": "Jämn"
+              }
+            }
+          },
+          {
+            "name": "Brendon Jelley",
+            "mu": 1.46,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -4,
+            "markets": {
+              "win": {
+                "prob": 0.0003,
+                "fairOdds": 3333.33,
+                "estimatedSSOdds": 3000.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0075,
+                "fairOdds": 133.33,
+                "estimatedSSOdds": 120.0,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0346,
+                "fairOdds": 28.9,
+                "estimatedSSOdds": 26.01,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.1484,
+                "fairOdds": 6.74,
+                "estimatedSSOdds": 6.07,
+                "confidence": "Svag"
+              }
+            }
+          },
+          {
+            "name": "Filip Jakubcik",
+            "mu": 1.46,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -4,
+            "markets": {
+              "win": {
+                "prob": 0.0002,
+                "fairOdds": 5000.0,
+                "estimatedSSOdds": 4500.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0054,
+                "fairOdds": 185.19,
+                "estimatedSSOdds": 166.67,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0323,
+                "fairOdds": 30.96,
+                "estimatedSSOdds": 27.86,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.1414,
+                "fairOdds": 7.07,
+                "estimatedSSOdds": 6.36,
+                "confidence": "Svag"
+              }
+            }
+          },
+          {
+            "name": "Will Gordon",
+            "mu": 1.46,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -4,
+            "markets": {
+              "win": {
+                "prob": 0.0002,
+                "fairOdds": 5000.0,
+                "estimatedSSOdds": 4500.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0073,
+                "fairOdds": 136.99,
+                "estimatedSSOdds": 123.29,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0341,
+                "fairOdds": 29.33,
+                "estimatedSSOdds": 26.4,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.1436,
+                "fairOdds": 6.96,
+                "estimatedSSOdds": 6.26,
+                "confidence": "Svag"
+              }
+            }
+          },
+          {
+            "name": "Bryan Lee",
+            "mu": 1.46,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -4,
+            "markets": {
+              "win": {
+                "prob": 0.0002,
+                "fairOdds": 5000.0,
+                "estimatedSSOdds": 4500.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0058,
+                "fairOdds": 172.41,
+                "estimatedSSOdds": 155.17,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0308,
+                "fairOdds": 32.47,
+                "estimatedSSOdds": 29.22,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.1412,
+                "fairOdds": 7.08,
+                "estimatedSSOdds": 6.37,
+                "confidence": "Svag"
+              }
+            }
+          },
+          {
+            "name": "Jackson Chandler",
+            "mu": 1.54,
+            "muSource": "3r form 23% + baseline",
+            "completedScore": -3,
+            "markets": {
+              "win": {
+                "prob": 0.0002,
+                "fairOdds": 5000.0,
+                "estimatedSSOdds": 4500.0,
+                "confidence": "Svag"
+              },
+              "top5": {
+                "prob": 0.0016,
+                "fairOdds": 625.0,
+                "estimatedSSOdds": 562.5,
+                "confidence": "Svag"
+              },
+              "top10": {
+                "prob": 0.0135,
+                "fairOdds": 74.07,
+                "estimatedSSOdds": 66.66,
+                "confidence": "Svag"
+              },
+              "top20": {
+                "prob": 0.0768,
+                "fairOdds": 13.02,
+                "estimatedSSOdds": 11.72,
                 "confidence": "Svag"
               }
             }
           },
           {
             "name": "Caleb VanArragon",
-            "mu": 0.38,
-            "muSource": "2r form 17% + baseline",
+            "mu": 0.35,
+            "muSource": "3r form 23% + baseline",
             "completedScore": -3,
             "markets": {
               "win": {
-                "prob": 0.0013,
-                "fairOdds": 769.23,
-                "estimatedSSOdds": 692.31,
+                "prob": 0.0002,
+                "fairOdds": 5000.0,
+                "estimatedSSOdds": 4500.0,
                 "confidence": "Svag"
               },
               "top5": {
-                "prob": 0.0223,
-                "fairOdds": 44.84,
-                "estimatedSSOdds": 40.36,
+                "prob": 0.0089,
+                "fairOdds": 112.36,
+                "estimatedSSOdds": 101.12,
                 "confidence": "Svag"
               },
               "top10": {
-                "prob": 0.0748,
-                "fairOdds": 13.37,
-                "estimatedSSOdds": 12.03,
+                "prob": 0.0391,
+                "fairOdds": 25.58,
+                "estimatedSSOdds": 23.02,
                 "confidence": "Svag"
               },
               "top20": {
-                "prob": 0.2167,
-                "fairOdds": 4.61,
-                "estimatedSSOdds": 4.15,
-                "confidence": "Jämn"
-              }
-            }
-          },
-          {
-            "name": "Max McGreevy",
-            "mu": -0.01,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -2,
-            "markets": {
-              "win": {
-                "prob": 0.0013,
-                "fairOdds": 769.23,
-                "estimatedSSOdds": 692.31,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.02,
-                "fairOdds": 50.0,
-                "estimatedSSOdds": 45.0,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.0617,
-                "fairOdds": 16.21,
-                "estimatedSSOdds": 14.59,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 0.1908,
-                "fairOdds": 5.24,
-                "estimatedSSOdds": 4.72,
-                "confidence": "Svag"
-              }
-            }
-          },
-          {
-            "name": "Chandler Blanchet",
-            "mu": 0.06,
-            "muSource": "2r form 17% + baseline",
-            "completedScore": -2,
-            "markets": {
-              "win": {
-                "prob": 0.0013,
-                "fairOdds": 769.23,
-                "estimatedSSOdds": 692.31,
-                "confidence": "Svag"
-              },
-              "top5": {
-                "prob": 0.0193,
-                "fairOdds": 51.81,
-                "estimatedSSOdds": 46.63,
-                "confidence": "Svag"
-              },
-              "top10": {
-                "prob": 0.0622,
-                "fairOdds": 16.08,
-                "estimatedSSOdds": 14.47,
-                "confidence": "Svag"
-              },
-              "top20": {
-                "prob": 0.1875,
-                "fairOdds": 5.33,
-                "estimatedSSOdds": 4.8,
+                "prob": 0.157,
+                "fairOdds": 6.37,
+                "estimatedSSOdds": 5.73,
                 "confidence": "Svag"
               }
             }
@@ -1816,234 +1952,234 @@
         "topByMarket": {
           "win": [
             {
-              "name": "Cole Hammer",
-              "prob": 0.1658,
-              "fairOdds": 6.03,
-              "confidence": "Stark",
-              "estimatedSSOdds": 5.43
-            },
-            {
-              "name": "Travis Trace",
-              "prob": 0.15,
-              "fairOdds": 6.67,
-              "confidence": "Stark",
-              "estimatedSSOdds": 6.0
-            },
-            {
               "name": "Rico Hoey",
-              "prob": 0.1419,
-              "fairOdds": 7.05,
+              "prob": 0.4036,
+              "fairOdds": 2.48,
               "confidence": "Stark",
-              "estimatedSSOdds": 6.34
+              "estimatedSSOdds": 2.23
+            },
+            {
+              "name": "Cole Hammer",
+              "prob": 0.141,
+              "fairOdds": 7.09,
+              "confidence": "Stark",
+              "estimatedSSOdds": 6.38
             },
             {
               "name": "Adrien Dumont de Chassart",
-              "prob": 0.0821,
-              "fairOdds": 12.18,
+              "prob": 0.0907,
+              "fairOdds": 11.03,
               "confidence": "Lutar",
-              "estimatedSSOdds": 10.96
+              "estimatedSSOdds": 9.93
             },
             {
               "name": "John Pak",
-              "prob": 0.0639,
-              "fairOdds": 15.65,
+              "prob": 0.0756,
+              "fairOdds": 13.23,
               "confidence": "Lutar",
-              "estimatedSSOdds": 14.09
+              "estimatedSSOdds": 11.91
+            },
+            {
+              "name": "Travis Trace",
+              "prob": 0.0737,
+              "fairOdds": 13.57,
+              "confidence": "Lutar",
+              "estimatedSSOdds": 12.21
             },
             {
               "name": "Greyson Sigg",
-              "prob": 0.0631,
-              "fairOdds": 15.85,
+              "prob": 0.0577,
+              "fairOdds": 17.33,
               "confidence": "Lutar",
-              "estimatedSSOdds": 14.27
+              "estimatedSSOdds": 15.6
             },
             {
               "name": "Adam Svensson",
-              "prob": 0.0584,
-              "fairOdds": 17.12,
+              "prob": 0.0515,
+              "fairOdds": 19.42,
               "confidence": "Lutar",
-              "estimatedSSOdds": 15.41
+              "estimatedSSOdds": 17.48
             },
             {
               "name": "Thomas Ponder",
-              "prob": 0.0581,
-              "fairOdds": 17.21,
-              "confidence": "Lutar",
-              "estimatedSSOdds": 15.49
+              "prob": 0.0349,
+              "fairOdds": 28.65,
+              "confidence": "Jämn",
+              "estimatedSSOdds": 25.79
             }
           ],
           "top5": [
             {
-              "name": "Cole Hammer",
-              "prob": 0.5229,
-              "fairOdds": 1.91,
-              "confidence": "Stark",
-              "estimatedSSOdds": 1.72
-            },
-            {
-              "name": "Travis Trace",
-              "prob": 0.4934,
-              "fairOdds": 2.03,
-              "confidence": "Stark",
-              "estimatedSSOdds": 1.83
-            },
-            {
               "name": "Rico Hoey",
-              "prob": 0.4897,
-              "fairOdds": 2.04,
+              "prob": 0.8345,
+              "fairOdds": 1.2,
               "confidence": "Stark",
-              "estimatedSSOdds": 1.84
+              "estimatedSSOdds": 1.08
+            },
+            {
+              "name": "Cole Hammer",
+              "prob": 0.5921,
+              "fairOdds": 1.69,
+              "confidence": "Stark",
+              "estimatedSSOdds": 1.52
             },
             {
               "name": "Adrien Dumont de Chassart",
-              "prob": 0.3429,
-              "fairOdds": 2.92,
+              "prob": 0.4723,
+              "fairOdds": 2.12,
               "confidence": "Stark",
-              "estimatedSSOdds": 2.63
-            },
-            {
-              "name": "Greyson Sigg",
-              "prob": 0.3052,
-              "fairOdds": 3.28,
-              "confidence": "Stark",
-              "estimatedSSOdds": 2.95
+              "estimatedSSOdds": 1.91
             },
             {
               "name": "John Pak",
-              "prob": 0.302,
-              "fairOdds": 3.31,
+              "prob": 0.4375,
+              "fairOdds": 2.29,
               "confidence": "Stark",
-              "estimatedSSOdds": 2.98
+              "estimatedSSOdds": 2.06
             },
             {
-              "name": "Thomas Ponder",
-              "prob": 0.2926,
-              "fairOdds": 3.42,
+              "name": "Travis Trace",
+              "prob": 0.4049,
+              "fairOdds": 2.47,
               "confidence": "Stark",
-              "estimatedSSOdds": 3.08
+              "estimatedSSOdds": 2.22
+            },
+            {
+              "name": "Greyson Sigg",
+              "prob": 0.3699,
+              "fairOdds": 2.7,
+              "confidence": "Stark",
+              "estimatedSSOdds": 2.43
             },
             {
               "name": "Adam Svensson",
-              "prob": 0.291,
-              "fairOdds": 3.44,
+              "prob": 0.3414,
+              "fairOdds": 2.93,
               "confidence": "Stark",
-              "estimatedSSOdds": 3.1
+              "estimatedSSOdds": 2.64
+            },
+            {
+              "name": "Thomas Ponder",
+              "prob": 0.294,
+              "fairOdds": 3.4,
+              "confidence": "Stark",
+              "estimatedSSOdds": 3.06
             }
           ],
           "top10": [
             {
+              "name": "Rico Hoey",
+              "prob": 0.9481,
+              "fairOdds": 1.05,
+              "confidence": "Stark",
+              "estimatedSSOdds": 0.95
+            },
+            {
               "name": "Cole Hammer",
-              "prob": 0.7293,
+              "prob": 0.8184,
+              "fairOdds": 1.22,
+              "confidence": "Stark",
+              "estimatedSSOdds": 1.1
+            },
+            {
+              "name": "Adrien Dumont de Chassart",
+              "prob": 0.7284,
               "fairOdds": 1.37,
               "confidence": "Stark",
               "estimatedSSOdds": 1.23
             },
             {
-              "name": "Rico Hoey",
-              "prob": 0.7086,
+              "name": "John Pak",
+              "prob": 0.7071,
               "fairOdds": 1.41,
               "confidence": "Stark",
               "estimatedSSOdds": 1.27
             },
             {
               "name": "Travis Trace",
-              "prob": 0.6997,
-              "fairOdds": 1.43,
+              "prob": 0.6736,
+              "fairOdds": 1.48,
               "confidence": "Stark",
-              "estimatedSSOdds": 1.29
-            },
-            {
-              "name": "Adrien Dumont de Chassart",
-              "prob": 0.5618,
-              "fairOdds": 1.78,
-              "confidence": "Stark",
-              "estimatedSSOdds": 1.6
+              "estimatedSSOdds": 1.33
             },
             {
               "name": "Greyson Sigg",
-              "prob": 0.5205,
-              "fairOdds": 1.92,
+              "prob": 0.6372,
+              "fairOdds": 1.57,
               "confidence": "Stark",
-              "estimatedSSOdds": 1.73
-            },
-            {
-              "name": "John Pak",
-              "prob": 0.5128,
-              "fairOdds": 1.95,
-              "confidence": "Stark",
-              "estimatedSSOdds": 1.75
+              "estimatedSSOdds": 1.41
             },
             {
               "name": "Adam Svensson",
-              "prob": 0.5111,
-              "fairOdds": 1.96,
+              "prob": 0.6169,
+              "fairOdds": 1.62,
               "confidence": "Stark",
-              "estimatedSSOdds": 1.76
+              "estimatedSSOdds": 1.46
             },
             {
               "name": "Thomas Ponder",
-              "prob": 0.5088,
-              "fairOdds": 1.97,
+              "prob": 0.5518,
+              "fairOdds": 1.81,
               "confidence": "Stark",
-              "estimatedSSOdds": 1.77
+              "estimatedSSOdds": 1.63
             }
           ],
           "top20": [
             {
-              "name": "Cole Hammer",
-              "prob": 0.8954,
-              "fairOdds": 1.12,
+              "name": "Rico Hoey",
+              "prob": 0.991,
+              "fairOdds": 1.01,
               "confidence": "Stark",
-              "estimatedSSOdds": 1.01
+              "estimatedSSOdds": 0.91
             },
             {
-              "name": "Rico Hoey",
-              "prob": 0.8862,
-              "fairOdds": 1.13,
+              "name": "Cole Hammer",
+              "prob": 0.9505,
+              "fairOdds": 1.05,
               "confidence": "Stark",
-              "estimatedSSOdds": 1.02
+              "estimatedSSOdds": 0.95
+            },
+            {
+              "name": "Adrien Dumont de Chassart",
+              "prob": 0.9139,
+              "fairOdds": 1.09,
+              "confidence": "Stark",
+              "estimatedSSOdds": 0.98
+            },
+            {
+              "name": "John Pak",
+              "prob": 0.9072,
+              "fairOdds": 1.1,
+              "confidence": "Stark",
+              "estimatedSSOdds": 0.99
             },
             {
               "name": "Travis Trace",
-              "prob": 0.8788,
+              "prob": 0.8971,
+              "fairOdds": 1.11,
+              "confidence": "Stark",
+              "estimatedSSOdds": 1.0
+            },
+            {
+              "name": "Greyson Sigg",
+              "prob": 0.8734,
               "fairOdds": 1.14,
               "confidence": "Stark",
               "estimatedSSOdds": 1.03
             },
             {
-              "name": "Adrien Dumont de Chassart",
-              "prob": 0.8015,
-              "fairOdds": 1.25,
+              "name": "Adam Svensson",
+              "prob": 0.86,
+              "fairOdds": 1.16,
               "confidence": "Stark",
-              "estimatedSSOdds": 1.12
-            },
-            {
-              "name": "John Pak",
-              "prob": 0.7588,
-              "fairOdds": 1.32,
-              "confidence": "Stark",
-              "estimatedSSOdds": 1.19
-            },
-            {
-              "name": "Greyson Sigg",
-              "prob": 0.7578,
-              "fairOdds": 1.32,
-              "confidence": "Stark",
-              "estimatedSSOdds": 1.19
+              "estimatedSSOdds": 1.04
             },
             {
               "name": "Thomas Ponder",
-              "prob": 0.7555,
-              "fairOdds": 1.32,
+              "prob": 0.8212,
+              "fairOdds": 1.22,
               "confidence": "Stark",
-              "estimatedSSOdds": 1.19
-            },
-            {
-              "name": "Adam Svensson",
-              "prob": 0.7543,
-              "fairOdds": 1.33,
-              "confidence": "Stark",
-              "estimatedSSOdds": 1.2
+              "estimatedSSOdds": 1.1
             }
           ],
           "cut": []
@@ -2066,13 +2202,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:28+00:00",
-          "headline": "Scheffler dominerar Hero World Challenge – två slag före Young på -22",
+          "generatedAt": "2026-12-12T21:59:02+00:00",
+          "headline": "Scheffler dominerar på Bahamas – Young två slag efter",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Scottie Scheffler dominerade Hero World Challenge med imponerande marginal och slutade på 22 under par, två slag före Cameron Young som tangerade andraplatsen. Trion Si Woo Kim, Xander Schauffele och Sam Burns delade tredjeplats på 14 under par, men ingen av dem kunde matcha Schefflers konstans genom turneringen. Avståndet mellan toppsju och resten av fältet visar på världselitans påtagliga överläge — redan på åttonde plats fanns Jacob Bridgeman på tolv under par, åtta slag bakom vinnaren."
+              "b": "Scottie Scheffler dominerade Hero World Challenge med en komfortabel två slag bred ledning över Cameron Young på -22, vilket reflekterar överlägsen konsistens genom hela veckan. Young gjorde ett starkt försök att haka i och slutade på -20, men kunde aldrig helt komma ifatt världsettan. Tredjeplaceringen delades mellan Si Woo Kim, Xander Schauffele och Sam Burns på -14, där alla tre hade möjligheter men saknade den slutgiltiga sparkraft som krävdes för att utmana Scheffler. Resultatet bekräftar återigen Schefflers position som världens främste spelare inför säsongens slutspurt."
             },
             {
               "icon": "list.number",
@@ -2197,13 +2333,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:31+00:00",
-          "headline": "Scheffler dominerar – Young förblir klar tvåa två slag bakom",
+          "generatedAt": "2026-12-12T21:59:05+00:00",
+          "headline": "Scheffler dominerar i Bahamas – två slag före Young på -22",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Scottie Scheffler dominerade Hero World Challenge med två slag före näraste förföljare Cameron Young, vilket återigen demonstrerar amerikarens överlägenhet i ett starkt fält. Young håll sig med två slag före trion Si Woo Kim, Xander Schauffele och Sam Burns på -14, där särskilt Schauffeles placering visar att världsrankingens två-tre återigen konkurrerar på högsta nivå. Schefflers två slag stor seger på Albany Golf Club avslutar ytterligare ett dominantår för amerikanaren innan den nya säsongen slår till för fullt."
+              "b": "Scottie Scheffler dominerade Hero World Challenge med en överlägsen två slag bred seger på 22 under par, vilket vittnar om en närmast felsfri prestationshelg. Cameron Young förblev närmare än någon annan på andra plats, men kunde inte minska ett gap som växte under slutet av turneringen. Kim, Schauffele och Burns utgjorde en tätt knuten jaktgrupp på 14 under par, men var aldrig i närheten av att hota Schefflers ledning när det räknades som mest."
             },
             {
               "icon": "list.number",
@@ -2328,13 +2464,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:35+00:00",
-          "headline": "Scheffler dominerar med -22 – Young förblir tvåa två slag bakom",
+          "generatedAt": "2026-12-12T21:59:07+00:00",
+          "headline": "Scheffler slår undan konkurrenterna – två slag före Young i Bahamas",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Scottie Scheffler dominerade Hero World Challenge och slutade på imponerande -22, två slag före Cameron Young som jagade hela vägen men inte kunde minska klyftan tillräckligt. Tredjeplats delades mellan Si Woo Kim, Xander Schauffele och Sam Burns på -14, där Schauffele och Burns hade möjlighet att närma sig men Schefflers stabila spel gjorde att det räckte långt ifrån. Segern bekräftar återigen SchefflersPosition som världstoppen innan säsongens slutspurt, medan Young visar återigen att han är en seriös utmanare på de största scenerna."
+              "b": "Scottie Scheffler dominerade Hero World Challenge med en seger på imponerande -22, två slag före Cameron Young som slutade tvåa. Schefflers överklass på gröna visade sig genom konsekvent precision under hela veckan, medan Young höll sig konkurrenskraftig men saknade det där extra för att matcha världsettans prestation. Si Woo Kim, Xander Schauffele och Sam Burns delade tredje plats åtta slag efter vinnaren, en klyfta som speglar Schefflers överlägsna form snarare än någon dramatisk kollaps från konkurrenterna."
             },
             {
               "icon": "list.number",
@@ -2459,13 +2595,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:38+00:00",
-          "headline": "Scheffler dominerar från start till målgång – Young tvåa på två slag",
+          "generatedAt": "2026-12-12T21:59:10+00:00",
+          "headline": "Scheffler dominerar – två slag före Young i Bahamas",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Scottie Scheffler dominerade Hero World Challenge med två slag före Cameron Young på -22, en marginal som speglar världsettan's fortsatt övertygande form. Bakom de två amerikanska toppscorerna var det tätt mellan Kim, Schauffele och Burns på -14, medan Fitzpatrick och Spaun rundade av topp-sju på -13. Schefflers två slag stora ledning demonstrerar den skillnad som skiljer honom från fältet på denna nivå – Young hade en solid turnering men kunde aldrig etablera ett verkligt hot mot amerikanen."
+              "b": "Scottie Scheffler dominerade Hero World Challenge med två slag före Cameron Young, som skiljde sig från chasers-gruppen bestående av Si Woo Kim, Xander Schauffele och Sam Burns på -14. Schefflers två-slag-seger visar återigen hans överlägsna form under säsongen, medan Young behöll andraplaceringen trots att han inte kunde minska avståndet under slutrundan. Fitzpatrick och Spaun rundade av topp sex, men låg långt efter ledaren och kunde aldrig utgöra något verkligt hot för segern."
             },
             {
               "icon": "list.number",
@@ -2605,13 +2741,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:41+00:00",
-          "headline": "Thitikul dominerar CME-finalen – Stark slutar elfte på -16",
+          "generatedAt": "2026-12-12T21:59:13+00:00",
+          "headline": "Thitikul krossar Tour Championship – Stark topp 11 på hemmaplan",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en imponerande slutnotering på -24, två slag före japanskan Aki Iwai. Thailändskan höll ett starkt grepp om tävlingen genom 72 hål och demonstrerade konsekvent precision både från tee och på grönerna. Maja Stark slutade på en delad elfteplats på -16, vilket var en solid prestation i ett starkt internationellt fält där japanska och sydkoreanska spelare visade särskild styrka."
+              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med ett övertygande två slag före Aki Iwai, vilket bekräftar thailändskan som tävlingens starkaste aktör genom hela veckan med en slutresultat på -24. Tredjeplaceringen till Nelly Korda på -20 visar att amerikanskans försök att hämta in ledningen aldrig riktigt lyckades, medan flera spelare klustrade sig runt -16 till -19 utan att utgöra något verkligt hot mot Thitikuls dominans. Maja Stark återfinns på en delad elfteplats på -16, vilket representerar en solidi slutplacering för svenskan i ett starkt internationellt fält dominerat av östasiatiska spelare."
             },
             {
               "icon": "list.number",
@@ -2741,13 +2877,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:44+00:00",
-          "headline": "Thitikul dominerar CME-finalen – Stark slutar elfte på -16",
+          "generatedAt": "2026-12-12T21:59:16+00:00",
+          "headline": "Thitikul vann CME-slutspelet – Stark elfte med -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med slutresultatet -24, fyra slag före Aki Iwai och sex slag före Nelly Kord. Den thailändska spelaren visade en konsekvent styrka genom hela veckan och tog klart segern utan större dramatik i slutskedet. Maja Stark placerade sig respektabelt på elfte plats med -16, tolv slag efter vinnaren, och bekräftade sin utveckling på LPGA-touren under säsongen."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en imponerande slutsiffra på -24, två slag före japanskan Aki Iwai. Thitikul höll kontrollen genom hela veckan och visade stabiliteten som förväntas av en världselitspelare i slutspurten av säsongen. Nelly Kord slutade på delad tredje plats med -20, medan en grupp på tre spelare — Pajaree Anannarukarn, Yan Liu och Alison Lee — delade femte platsen på -19. Maja Stark representerade Sverige väl med elfte plats och -16, vilket återigen bekräftar hennes etablering på högsta nivå efter en framgångsrik säsong på LPGA Tour."
             },
             {
               "icon": "list.number",
@@ -2877,13 +3013,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:47+00:00",
-          "headline": "Thitikul dominerar CME-finalen – Stark elfte på -16",
+          "generatedAt": "2026-12-12T21:59:20+00:00",
+          "headline": "Thitikul rundar alla på -24 medan Stark skördar sin bästa LPGA-säsong på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul avslutade CME Group Tour Championship med ett bestämt kommando över konkurrenterna, två slag före japanskan Aki Iwai på -24. Amerikanskan Nelly Korda placerade sig på tredje plats fem slag bakom vinnaren, vilket vittnar om Thitikuls konsistenta spel genom turneringen. Maja Stark repräsenterade Sverige väl med en elfte plats på -16, åtta slag bakom ledningen, medan flera österasiatiska spelare – framför allt från Thailand, Japan och Sydkorea – utgjorde huvuddelen av de tätplacerade."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en imponerande slutsiffra på -24, två slag före japanskan Aki Iwai. Nelly Kord slutade på -20 och ledde en större jagad av amerikanska och asiatiska spelare, medan thailändskan Pajaree Anannarukarn, Yan Liu och Alison Lee delade tredje plats på -19. Maja Stark etablerade sig i elitskiktet genom att slutföra på -16 och placera sig på elfte plats tillsammans med Rio Takeda, Somi Lee, Arpichaya Yubol och Ina Yoon — en stark presttion som säkerställer hennes position i världstoppen för svenskt damgolf framöver."
             },
             {
               "icon": "list.number",
@@ -3013,13 +3149,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:50+00:00",
-          "headline": "Thitikul dominerar CME-finalen – Stark åtta slag bakom på delad elfte plats",
+          "generatedAt": "2026-12-12T21:59:23+00:00",
+          "headline": "Thitikul dominerar CME-finalen – Stark slutar elfte på -16",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Jeeno Thitikul dominerade CME Group Tour Championship genom att leverera en kraftfull sluttspurt på -24, två slag före japankan Aki Iwai. Den thailändska spelaren höll kontrollen från start till målgång och lämnade ingen plats för dramatik. Nelly Kord och ett stort drev av asiatiska spelare följde på respektabel avstånd, där Maja Stark placerade sig elfte på -16 och blev bästa svenska i ett starkt internationellt fält dominerat av spelare från Östasien."
+              "b": "Jeeno Thitikul dominerade CME Group Tour Championship med en imponerande slutnotering på -24, två slag före japanska Aki Iwai. Nelly Kord slutade på tredje plats på -20 och missade därmed en framskjuten position som flera andra amerikanska favoriter gjorde under denna asiatisk-dominerade turnering. Maja Stark gjorde ett solitt slutspel och placerade sig på elfte plats på -16, vilket vittnar om stabilitet snarare än spektakulär prestanda i ett starkt fält där tio spelare pressades inom två slag från ledningen."
             },
             {
               "icon": "list.number",
@@ -3164,13 +3300,13 @@
         "onsdag": {
           "kind": "preview",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:54+00:00",
-          "headline": "Blomme jagar sitt första DP World Tour-seger på Mauritius Open",
+          "generatedAt": "2026-12-12T21:59:26+00:00",
+          "headline": "Blomme jagar sitt genombrott när Mauritius Open drar igång på DP World Tour",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "AfrAsia Bank Mauritius Open lockar ett solidt fält på DP World Tour med stark representation från südafrikansk golf – inte mindre än sex spelare från regionen finns bland de tjugo högsta seedade. Grant Forrest från Skottland toppar listan och utgör favoriten tillsammans med landsmannen Ryan Lumsden, medan österrikaren Philipp Katich och fransmannen Oihan Guillamoundeguy är intressanta namn att följa. Adam Blomme är den högst rankade svensken på placeringen och får stöd av Sebastian Söderberg och David Nyfjall, en trio som bör kunna prestera väl på en bana där precision från tee ofta belönas."
+              "b": "AfrAsia Bank Mauritius Open lockar ett starkt afrikanskt kontingent med flera sydafrikaner högst upp på seedlistan – Grant Forrest från Skottland toppar fältlistan före lokala favoriter som Dean Burmester och George Coetzee. Adam Blomme är den högst placerade svensken på 20:e plats och representerar landet tillsammans med Sebastian Söderberg och David Nyfjall, där särskilt Blommes form på DP World Tour blir intressant att följa. Turnering på exotisk plats brukar ge överraskningar, och det är värt att notera att kurvan kan vändas på både framträdande namn och outsiders beroende på hur den mauritian banan spelar denna vecka."
             },
             {
               "icon": "flag.fill",
@@ -3280,13 +3416,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:01:57+00:00",
-          "headline": "Forrest dominerar på -17 när svenskarna ännu väntar på genombrott",
+          "generatedAt": "2026-12-12T21:59:29+00:00",
+          "headline": "Forrest sprintar iväg – Blomme, Söderberg och Nyfjall jagar från mittfältet",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Grant Forrest leder efter första omgången med imponerande 17 slag under par, två slag före sydafrikanen Malan Potgieter och fransmannen Oihan Guillamoundeguy. Skotten har hittat en form på Констант Spring Club som är svår att matcha, med ett golfarbetat som håller både längd och precision. Bakom topptrion finns ett tätt fält med flera spelare på 13-15 slag under par, där sydafrikaner dominerar och tydligtvis trivs väl på öppna mauritiska gräsmattorna. Svenskarna tycks hittills inte ha nått in i topptipsen, men första omgångens utveckling ger vägledning för hur banan spelar och vad som krävs för att konkurrera på denna DP World Tour-etapp."
+              "b": "Grant Forrest leder öppningsrundan med imponerande 17 slag under par, två slag före sydafrikanen Malan Potgieter och fransmannen Oihan Guillamoundeguy. Skotten har hittat en dominant form på Old Course Golf Club, men jagarna från södra Afrika och Europa ligger tätt och kan ta igen skilnaden snabbt — särskilt i ett fält där flera spelare redan noterar resultat omkring 12-13 under par. Svenska Adam Blomme, Sebastian Söderberg och David Nyfjall är ännu inte noterade i topplistan efter dagens spel, men måste prestera betydligt bättre under resterande rundar för att konkurrera om slutplaceringen."
             },
             {
               "icon": "list.number",
@@ -3416,13 +3552,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:02:01+00:00",
-          "headline": "Forrest sprinter mot seger – Potgieter och Guillamoundeguy jagar på -16",
+          "generatedAt": "2026-12-12T21:59:32+00:00",
+          "headline": "Forrest sträcker på Mauritius – två slag före Potgieter och Guillamoundeguy",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Grant Forrest från Skottland leder på 17 under par efter två rundor och har byggt ett komfortabelt försprång på en slag före sydafrikanen Malan Potgieter och fransmannen Oihan Guillamoundeguy. Forrest har visat konsekvent spel både från tee och på gräset, medan förföljarna utgörs av en blandning av spelare som hållit höga scoringsstandard på Mauritius Golf Club. Svenska starterna Adam Blomme, Sebastian Söderberg och David Nyfjall ligger för närvarande utanför topp 20 och behöver starka avslutningsomgångar för att konkurrera om slutet positioner. Fredagens tredje rond kommer att visa vilka spelare som kan upprätthålla sitt tempo eller om ledningen kommer utmanas av jämnare resultat från tätgruppen."
+              "b": "Grant Forrest från Skottland leder efter två rundor med imponerande 17 slag under par, en stroke före sydafrikanen Malan Potgieter och fransmannen Oihan Guillamoundeguy. Forrest har hittat en konsekvent nivå som ännu ingen konkurrent lyckats matcha, medan det finns ett tätt förföljande från flera håll – särskilt från det sydafrikanska kontingentet som fyller nästan halva topp 15. Svenskarna Adam Blomme, Sebastian Söderberg och David Nyfjall befinner sig långt från lederingen och kommer att behöva väsentliga rundor framöver för att spela sig in i kampen."
             },
             {
               "icon": "list.number",
@@ -3552,13 +3688,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:02:05+00:00",
-          "headline": "Forrest sprinter i Mauritius – två slag före Potgieter och Guillamoundeguy",
+          "generatedAt": "2026-12-12T21:59:35+00:00",
+          "headline": "Forrest sträcker sig till -17 medan Blomme och Söderberg jagar från mittfältet",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Grant Forrest leder från Skottland med 17 slag under par, två slag före sydafrikanen Malan Potgieter och fransmannen Oihan Guillamoundeguy. Forrest har byggt sitt försprång genom konsekvent spel medan konkurrenterna bakom honom är många och tätt samlade – hela sju spelare delar tolfte plats på 12 slag under par, vilket signalerar en öppen turnering. Svenska namn saknas i topplaceringar efter tre rundor, och slutspurten på söndag blir avgörande för både ledande Forrest och jagande PacketKemp från södern som söker sin första DP World Tour-seger."
+              "b": "Grant Forrest leder AfrAsia Bank Mauritius Open med -17 efter tre rundor och har ett solitt försprång på en slag före sydafrikanen Malan Potgieter och fransmannen Oihan Guillamoundeguy. Skotten har visat stabilitet genom hela turneringen och möter ingen nämnvärd press från jaktgruppen, där Austin Bautista följer på -15. Bland svenskarna syns ingen representation i topp 15, vilket innebär att Adam Blomme, Sebastian Söderberg och David Nyfjall ligger betydligt längre ned på leaderboarden inför finalrundan. Forrest bör vara stark favorit att försöka säkra sin första DP World Tour-seger på söndagen."
             },
             {
               "icon": "list.number",
@@ -3688,13 +3824,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:02:09+00:00",
-          "headline": "Forrest styr Mauritius Open – två slag före Potgieter och Guillamoundeguy",
+          "generatedAt": "2026-12-12T21:59:38+00:00",
+          "headline": "Forrest styr från toppen på -17 medan svenskarna kämpar långt efter",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Grant Forrest kommanderar från ledningen med -17 efter trettionde hål och har byggt ett komfortabelt försprång på en slag före sydafrikanska Malan Potgieter och fransmannen Oihan Guillamoundeguy. Forrest har visat stabil golf genom hela turneringen medan jagarna bakom honom – framför allt Potgieter som pressar hårt från två slag tillbaka – ännu inte lyckats sätta samma kontinuerlig press. Ingen av de tre svenska startfälten har etablerat sig bland topkontendenter; detta blir en fortsatt styrkeprövning mellan Forrest och främst sydafrikansk golfkraft där flera män från regionen klustrar runt -12. I den avslutande rundan väntar intensiv matchning om topplaceringen, då Forrest behöver försvara sitt läge medan utmanarna från topp fem måste ta större risker för att kamma hem."
+              "b": "Grant Forrest leder Mauritius Open med ett slag före Potgieter och Guillamoundeguy efter tre rundor, med en konsekvent rond i R4 som förutsättning för seger. En bred jakt består av flera sydafrikaner och två franskt slutande spelare som håller sig inom fem slag, vilket gör turneringen öppen men ger Forrest favoritposition framför final. Svenska starterna Adam Blomme, Sebastian Söderberg och David Nyfjall är inte nämnda i topplaceringarna, vilket indikerar att de ligger långt från slutstriden om segern."
             },
             {
               "icon": "list.number",
@@ -5774,13 +5910,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:02:15+00:00",
-          "headline": "Niemann och Hisatsune delar segern – Noren långt bak på Australian Open",
+          "generatedAt": "2026-12-12T21:59:43+00:00",
+          "headline": "Niemann och Hisatsune delar segern – svenska laget utan topplaceringar",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Joaquín Niemann och Ryo Hisatsune delade segern efter en spännande slutsprint på Capital.com Australian Open, båda på totalt -14. Niemann pressade hårt i slutomgångarna men kunde inte distansera japanesen, vars konsistens säkrade en delad topp. Alex Noren var ensam svensk representant i topplaceringen och slutade delad fjortonde på -8, vilket vittnar om ett anständigt avslutande men långt från en medaljtävling. Med flera australiska namn högt upp på leaderboarden – Min Woo Lee, Leishman och Smylie på tredje och fjärde platserna – dominerade hemmarepubliken en tävling där den inhemska fördelen syntes tydligt."
+              "b": "Joaquín Niemann från Chile delar ledningen tillsammans med japanen Ryo Hisatsune på 14 under par, efter en stark avslutning på Australian Open. Niemann och Hisatsune tog en slagen före australiensaren Min Woo Lee på 13 under par, medan det svenska intresset representerades av Alex Noren som slutade på en delad 14:e plats på 8 under par. Det blev en australiensisk dominans på leaderboard med flera hemmaåkare högt upp, men Niemann och Hisatsunes överlägsenhet i slutet gjorde att ingen av dem kunde närma sig de två ledande."
             },
             {
               "icon": "list.number",
@@ -5910,13 +6046,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:02:19+00:00",
-          "headline": "Niemann och Hisatsune delar segern – svenska trion utan topplacering i Australien",
+          "generatedAt": "2026-12-12T21:59:46+00:00",
+          "headline": "Niemann och Hisatsune delar segern – Noren, Söderberg och Wallin långt efter",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Joaquín Niemann och Ryo Hisatsune delade segern efter ett tight avslut på Capital.com Australian Open, båda på 14 under par. Niemann imponerade under slutrundorna med consistent golf medan Hisatsune höll sig i täten genom hela veckan. Min Woo Lee som tredje man på 13 under par hade möjlighet att påverka slutstriden men kunde inte helt matcha ledarna ned på banan. Alex Noren representerade Sverige väl genom att ta en delad 14:e plats på åtta under par, en solid insats i ett starkt internationellt fält."
+              "b": "Joaquín Niemann från Chile delar ledningen tillsammans med japanen Ryo Hisatsune på 14 under par efter en stark afslutning. Australiensaren Min Woo Lee följer två slag bakom på 13 under par, medan svensken Alex Noren etablerar sig bland toppkandidaterna på delad 14:e plats med åtta under par. Niemann och Hisatsune separerade sig från konkurrenterna under slutrundan genom konsekvent spel från tee, och återstår att se vilken av de två som lyckas hålla ihop pressade nerslaget när tävlingen avgörs."
             },
             {
               "icon": "list.number",
@@ -6046,13 +6182,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:02:22+00:00",
-          "headline": "Niemann och Hisatsune delar segern – Noren utanför topplaceringen på australisk gräs",
+          "generatedAt": "2026-12-12T21:59:49+00:00",
+          "headline": "Niemann och Hisatsune delar segern på -14 i australiensisk thriller",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Joaquín Niemann och Ryo Hisatsune delade segern efter ett tight avslut på -14, där den chilenske världstoaen och japanen höll på toppen genom sista rundorna. Min Woo Lee blev solida tredje på -13, men gapet till ledningen var alltför stort för att jaga igen. Alex Noren representerade Sverige väl och slutade delad 14:e på -8, en solid placering i ett starkt fält, medan Söderberg och Wallin inte nådde de övre delarna av leaderboarden."
+              "b": "Joaquín Niemann från Chile delade segern med Japans Ryo Hisatsune på 14 under par efter en intensiv slutspurt, där båda två höll nivån genom finalrundorna. Min Woo Lee från Australien slutade tre slag bakom på tredje plats, vilket visar på att de lokala spelarna konkurrerade väl hemma. Alex Noren representerade Sverige väl genom att nå topp 15 på åtta under par, en placering som bekräftar hans fortsatta stabilitet på DP World Tour trots att han inte kunde blanda sig i topstriden."
             },
             {
               "icon": "list.number",
@@ -6182,13 +6318,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:02:25+00:00",
-          "headline": "Niemann och Hisatsune delar segern i Australien – Noren långt efter på hemmaplan",
+          "generatedAt": "2026-12-12T21:59:52+00:00",
+          "headline": "Niemann och Hisatsune delar segern – Noren långt bak i Australien",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "Joaquín Niemann från Chile delar ledningen tillsammans med Japans Ryo Hisatsune på -14 slag efter en stark avslutande runda, medan australiensaren Min Woo Lee följer på -13 och utgör det närmaste hotet om inte slutspelet redan är avslutat. Alex Noren presterade solid och slutade på delt sjunde plats tillsammans med flera andra på -8, vilket representerar en anständig resultatmässig prestation för svensken i en starkt besatt turneringsfält. De australiensiska hemmahoppen Elvis Smylie och Karl Vilips hamnade båda på andra sidan av toppscorerarna, medan övriga svenska startande inte nådde topp-15."
+              "b": "Joaquín Niemann från Chile delar ledningen tillsammans med Japans Ryo Hisatsune på 14 under par efter en dominant turnering, medan australiensaren Min Woo Lee följer på tre slag efter. Alex Noren är den enda svenska representanten i topp 15 och slutade delad 13:e plats på åtta under par, vilket placerar honom bland chaserna men långt från slagkampen i toppen. Niemann och Hisatsune skilde sig endast på ett slag från varandra under slutspurten, vilket tyder på en ytterst jämn avslutning där små marginalier avgjorde turneringen. Sebastian Söderberg och Adam Wallin slutade längre ned på leaderboarden, vilket inte räckte för att konkurrera om de övre placeringarna."
             },
             {
               "icon": "list.number",
@@ -6333,13 +6469,13 @@
         "torsdag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:02:29+00:00",
-          "headline": "Puig kraftsamlar till -8-seger – Lagergren utanför topplistan på Nedbank",
+          "generatedAt": "2026-12-12T21:59:55+00:00",
+          "headline": "Puig solöar till seger – Lagergren utanför topplaceringen på Nedbank Golf Challenge",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "David Puig tog sig hem som solitär ledare på åtta under par efter en dominant prestation på Gary Player CC, vilket gav spanjoren sitt andra DP World Tour-seger. Justin Rose följde på ett slag efter och visade att erfarenheten fortfarande räknas på världselitens golfbanor. En stor jaktgrupp på sex spelare delade tredjeplats två slag bakom vinnaren — bland dem Bryson DeChambeau, som fortsätter att leverera konsekvent på DP World Tour denna säsong. Joakim Lagergren placerade sig utanför topplaceringarna, men säsongen fortsätter för svensken när touren nu övergår till afrikaniska etappen."
+              "b": "David Puig tog en dominant seger med åtta slag under par, två slag före engelsmannen Justin Rose som slutade på -7. Spanjoren håller sig konsekvent nära topp av DP World Tour-ordningen genom att leverera stability över längre perioder, medan Rose visar att form kan återkomma när det räknas. Ett flertal spelare samlades på -4, där bland andra världsstjärnorna DeChambeau och Clark delade placeringarna utan att kunna närmå sig Puigs prestations. Joakim Lagergren placerade sig på -1, vilket är ett resultat som inte räcker till för att påverka toppen men visar att svensken kan hålla sig konkurrenskraftig i DP World Tour-sammanhang."
             },
             {
               "icon": "list.number",
@@ -6469,13 +6605,13 @@
         "fredag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:02:33+00:00",
-          "headline": "Puig solerar på åtta under – Lagergren saknas från topplistan",
+          "generatedAt": "2026-12-12T21:59:59+00:00",
+          "headline": "Puig solär undan – Lagergren missade topp tio på Nedbank Golf Challenge",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "David Puig tog en övertygande seger på Nedbank Golf Challenge efter en konsekvent turnering där spanjoren håll sig en slagskugga framför Justin Rose genom slutspurten. En stor pakett jagare – Davis Bryant, Joost Luiten och ett gäng spelare på minus fyra – höll sig inom räckhåll men kunde aldrig pressade Puig tillräckligt för att tvinga ett dramatiskt slut. Joakim Lagergren motsvarade inte förväntningarna i det sörafrikanska gräset och slutade långt från topp 20, vilket avslutar en svagare höst för svensken på DP World Tour."
+              "b": "David Puig från Spanien tog överraskande segern med åtta slag under par, en stroke före Justin Rose som avslutade starkt på -7. Spanjoren höll sig konsekvent i toppen under finaldagen och gav inte mycket tillfälle för chaserna att ta sig fram. Bakom Rose följde ett stort jaktfält med Joost Luiten på -6 och fyra spelare på -4, där svenska Joakim Lagergren dock inte nådde topp 15. Puigs segrar på europiska touren bekräftar att han utvecklas till en seriös spelare på DP World Tour, medan Rose visade att hans form är på väg tillbaka efter en svagare period."
             },
             {
               "icon": "list.number",
@@ -6605,13 +6741,13 @@
         "lordag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:02:36+00:00",
-          "headline": "Puig jagades men höll - Rose sexa på -7 medan Lagergren missade topplaceringen",
+          "generatedAt": "2026-12-12T22:00:03+00:00",
+          "headline": "Puig vinner Nedbank Golf Challenge – Lagergren utanför topplistan på sörafrika-gräset",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "David Puig skördade en överlägsen seger med åtta slag under par, två slag före Justin Rose som slutade på sju under. Puig höll kontrollen genom hela veckan och lämnade ingen plats för några rivaler att ta ikapp, medan Rose fick nöja sig med andraplats trots en solid avslutning. Det var en relativt spretig topp-15 med flera spelare samlade på fyra under par, där nordiska representanter som Kristoffer Reitan från Norge gjorde gott ifrån sig på delad sjunde plats. Joakim Lagergren fick inte samma framgång och hamnade långt från ledningen i detta DP World Tour-arrangemang."
+              "b": "David Puig vann Nedbank Golf Challenge efter en solid avslutande rond, två slag före utmanaren Justin Rose. Spanjoren höll kontrollen genom hela veckan och visade stark greenjämtning när det räknades, medan Rose aldrig helt lyckades sätta press på ledaren trots en fin slutspurt. Bakom toppduon fanns ett tätt fält med sex spelare på -4, varav Bryson DeChambeau och Wyndham Clark representerade det amerikanska intresset. Joakim Lagergren placerade sig utanför topplaceringarna och missade därmed att bidra till svenska framgångar på DP World Tour denna vecka."
             },
             {
               "icon": "list.number",
@@ -6741,13 +6877,13 @@
         "sondag": {
           "kind": "daily",
           "locked": false,
-          "generatedAt": "2026-12-12T21:02:40+00:00",
-          "headline": "PuigSegrar på Södersluttningen – Lagergren Utanför Topplistan",
+          "generatedAt": "2026-12-12T22:00:06+00:00",
+          "headline": "Puig solot på topp medan Lagergren miste slutstriden",
           "insights": [
             {
               "icon": "newspaper",
               "h": "Reportage",
-              "b": "David Puig avslutar Nedbank Golf Challenge som segrare med åtta slag under par, en stroke före Justin Rose som skickligt försvarade sig på andraplats. En relativt splittrad leaderboard bakom de två ledande visar att kursen på Gary Player CC krävde precision snarare än dramaturgi – sex spelare delade tredjeplats på sex slag under par. Joakim Lagergren fick inte med sig någon placering bland de femton främsta och slutförde därmed utan poäng på DP World Tour-tabellen från denna Zuid Afrika-klassiker."
+              "b": "David Puig tog överlägsen seger med åtta slag under par, två slag före Justin Rose som slutade tvåa. En stor konkurrensklunga följde på fyra slag under par med niederländaren Joost Luiten i spetsen, vilket tydde på att Puigs konsistenta spel och greenjobb skilde honom från fältet under tävlingen. Joakim Lagergren nådde inte topp 15 på South Africa Open, men turneringen visade återigen att långspelsformatet gynnar både etablerade stjärnor som DeChambeau och Rose samt pålitliga tourspelare som Ferguson och Clark."
             },
             {
               "icon": "list.number",
